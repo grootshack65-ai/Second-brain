@@ -1,0 +1,25 @@
+---
+type: index
+updated: 2026-12-18
+---
+
+# Home
+
+## Me
+- [[profile]] - who I am
+- [[how-claude-should-help]] - how I want AI to talk to me
+- [[study]] - how I study best
+
+## Projects (have a deadline)
+- [[echo-personal-project]] - MYP personal project, the Echo app
+- [[resource-curse-project]] - I&S presentation, Norway vs. Nigeria
+
+## Areas (ongoing)
+- [[laptop-cleanup]] - making my Windows laptop faster for gaming
+- [[pyp-debates]] - debates I run for PYP classes
+
+## People
+- [[kiyan]]
+
+## Inbox
+Anything new goes in `00-Inbox/` first. Sort it into a folder later.
