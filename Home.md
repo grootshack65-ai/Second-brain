@@ -23,6 +23,11 @@ updated: 2026-12-18
 
 ## Knowledge
 - [[00-world-topics-index]] - 50 big world topics, from the start to today
+- [[00-trading-index]] - Trading stocks (503 topics)
+- [[00-medicine-index]] - Medicine (501 topics)
+- [[00-health-index]] - Health (522 topics)
+- [[00-games-index]] - Games (500 topics)
+- [[00-history-index]] - History (500 topics)
 
 ## Inbox
 Anything new goes in `00-Inbox/` first. Sort it into a folder later.
