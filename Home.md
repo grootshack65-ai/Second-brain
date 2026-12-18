@@ -21,5 +21,8 @@ updated: 2026-12-18
 ## People
 - [[kiyan]]
 
+## Knowledge
+- [[00-world-topics-index]] - 50 big world topics, from the start to today
+
 ## Inbox
 Anything new goes in `00-Inbox/` first. Sort it into a folder later.

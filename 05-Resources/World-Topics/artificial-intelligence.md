@@ -1,0 +1,49 @@
+---
+type: topic
+area: technology
+tags: [topic, tech, ai]
+updated: 2026-12-18
+---
+
+# Artificial intelligence (AI)
+
+**In one line:** Getting computers to do things that normally need human thinking, like understanding language, spotting patterns and making decisions.
+
+## How it started
+People imagined thinking machines for centuries, but AI as a real field began after computers were invented. In 1950 Alan Turing asked "Can machines think?" and suggested a test: if you can't tell a machine from a person in a text chat, maybe it's thinking. In 1956 a summer workshop at Dartmouth College in the US gave the field its name.
+
+## Timeline
+- **1950** - Turing's paper and the "Turing test".
+- **1956** - Dartmouth workshop. The phrase "artificial intelligence" is born.
+- **1966** - ELIZA, a simple chatbot that copied a therapist's style. People got attached to it even though it understood nothing.
+- **1970s and late 1980s** - Two "AI winters". Promises were too big, results too small, so money dried up.
+- **1997** - IBM's Deep Blue beats chess world champion Garry Kasparov.
+- **2012** - A neural network called AlexNet wins an image contest by a huge margin. "Deep learning" (many layers of fake neurons trained on lots of data) takes off.
+- **2016** - DeepMind's AlphaGo beats Lee Sedol at Go, a game thought too hard for computers.
+- **2017** - Google researchers publish the "Transformer" design. Almost every modern chatbot is built on it.
+- **2020** - AlphaFold predicts protein shapes, a 50-year-old biology problem. Its makers later shared the 2024 Nobel Prize in Chemistry.
+- **Nov 2022** - ChatGPT launches and reaches 100 million users in about two months.
+- **2023-2025** - Race between OpenAI, Google, Anthropic (Claude), Meta, DeepSeek and others. AI starts writing code, passing exams and using tools.
+- **2024** - The EU passes the AI Act, the first big set of AI laws.
+
+## Where it is now (December 2026)
+- 2026 was the year AI "agents" did more real work: tools that don't just answer, but carry out multi-step jobs.
+- New flagship models this year included OpenAI's GPT-6 Astra and Google's Gemini 4 Argon.
+- Anthropic released its most powerful Mythos-class models in June 2026. Access was paused for a few weeks because of US export rules, then restored on 1 July.
+- More EU AI Act rules started applying in December 2026.
+- AI is now strong enough at maths that a research group claimed an AI system proved an old geometry problem (not yet checked by others).
+- Big worries: jobs, cheating at school, fake images and videos, security, and how much electricity data centres use.
+
+## Words to know
+- **Model** - the trained AI "brain".
+- **Training data** - the examples it learns from.
+- **Agent** - an AI that can take actions, not just talk.
+- **Hallucination** - when AI confidently makes something up.
+
+## Links
+[[computers]] · [[robotics]] · [[quantum-computing]] · [[cybersecurity]] · [[mathematics]]
+
+## Sources
+- https://www.fullstack.com/blog/the-top-ai-news-of-2026-the-biggest-stories-for-business
+- https://www.thehansindia.com/tech/upcoming-ai-updates-in-december-2026-google-openai-and-more-1147442
+- https://www.aitoolsrecap.com/Month/December.aspx
