@@ -11,6 +11,12 @@ This folder is Groot's second brain. Read `Home.md` first, then `01-Me/profile.m
 - Any website or search tool may be used for research.
 - Ask Groot first before opening or collecting anything from a person's personal accounts (their social media profiles, private pages, personal emails or contact details).
 
+## If a run stops early (usage limit reached)
+- When usage comes back, carry on with the same research from where it stopped, so nothing is left out.
+- Finished pages say `status: researched`. Pages that didn't get done still say `to-research`, so `python scripts/sync_indexes.py --next ...` lists them first next time.
+- Before starting new pages, check `git status` and `git log` for half-done work from the stopped run (pages written but not checked, logged, uploaded or pushed) and finish it first.
+- Commit and push after each batch of pages, so a stop loses as little as possible.
+
 ## Keep it live (every session)
 Whenever Claude learns or searches anything for Groot:
 1. Put the new facts in the matching topic note (create one from `Templates/` if none exists) and mark it `status: researched` once it has a full page.
