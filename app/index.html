@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second brain</title>
+<meta name="claude:search" content="A personal second brain app for browsing linked notes. You search notes, click between linked pages, see backlinks, explore a graph of how notes connect and track research progress. It looks like a note-taking app with a folder sidebar, a reading pane and a link graph, similar to Obsidian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#131317);--side:light-dark(#f1efe9,#1b1b21);--panel:light-dark(#ffffff,#1f1f26);--ink:light-dark(#17161b,#ecebf0);--mute:light-dark(#68656f,#a19fab);--line:light-dark(#e2dfd7,#2e2e37);--acc:#e4572e;--acc2:light-dark(#127475,#3fb8af);--soft:light-dark(#fdeee8,#3a2219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{display:grid;grid-template-rows:auto 1fr;height:100vh}
+.top{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg)}
+.brand{font-weight:700;font-size:17px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:8px 0 0 var(--acc2)}
+.menu{display:none;border:1px solid var(--line);background:var(--panel);border-radius:8px;min-height:40px;padding:0 12px}
+.search{position:relative;flex:1;max-width:520px;margin-left:auto}
+.search input{width:100%;min-height:40px;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:0 12px 0 34px;font-size:16px}
+.search svg{position:absolute;left:11px;top:12px;opacity:.55}
+.results{position:absolute;top:46px;left:0;right:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgb(0 0 0/.18);max-height:60vh;overflow:auto;z-index:20}
+.results button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 12px;border-bottom:1px solid var(--line)}
+.results button:hover,.results button.on{background:var(--soft)}
+.results small{display:block;color:var(--mute);font-size:12px}
+.tabs{display:flex;gap:4px;background:var(--side);border-radius:10px;padding:3px}
+.tabs button{border:0;background:none;border-radius:8px;padding:0 12px;min-height:34px;font-weight:600;color:var(--mute)}
+.tabs button[aria-selected=true]{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgb(0 0 0/.1)}
+.main{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:0}
+</style>
+<div class="app">
+<header class="top">
+<button class="menu" id="menu" aria-label="Show folders">Folders</button>
+<div class="brand"><i></i>Second brain</div>
+<div class="search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="Search notes  (Ctrl+K)" autocomplete="off" aria-label="Search notes"><div class="results" id="res" hidden></div></div>
+<nav class="tabs" role="tablist"><button role="tab" id="t-notes" aria-selected="true">Notes</button><button role="tab" id="t-graph" aria-selected="false">Graph</button><button role="tab" id="t-progress" aria-selected="false">Progress</button></nav>
+</header>
+
+<style>
+.side{border-right:1px solid var(--line);background:var(--side);overflow:auto;padding:10px 8px 30px}
+.side label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);padding:4px 8px 10px}
+.side input[type=checkbox]{width:16px;height:16px;accent-color:var(--acc)}
+.tree details{margin-left:10px}
+.tree>details{margin-left:0}
+.tree summary{list-style:none;cursor:pointer;padding:5px 8px;border-radius:6px;font-weight:600;font-size:13.5px;display:flex;gap:6px;align-items:center}
+.tree summary::before{content:"";width:6px;height:6px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+.tree details[open]>summary::before{transform:rotate(45deg)}
+.tree summary span{margin-left:auto;font-weight:500;color:var(--mute);font-size:12px}
+.tree a{display:block;padding:4px 8px 4px 22px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tree a.stub{color:var(--mute)}
+.tree a:hover{background:var(--line)}
+.tree a.cur{background:var(--soft);color:var(--acc);font-weight:600}
+</style>
+<div class="main">
+<aside class="side" id="side">
+<label><input type="checkbox" id="stubs"> Show starter pages</label>
+<div class="tree" id="tree"><p style="padding:8px;color:var(--mute)" id="loading">Loading notes…</p></div>
+</aside>
+
+<style>
+.view{overflow:auto;min-height:0}
+.note{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:28px;max-width:1180px;margin:0 auto;padding:28px 24px 60px}
+.crumb{color:var(--mute);font-size:13px;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.chip{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--side);color:var(--mute)}
+.chip.ok{background:light-dark(#e2f3f2,#16302f);color:var(--acc2);font-weight:600}
+.chip.todo{background:var(--soft);color:var(--acc);font-weight:600}
+.md{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.65;max-width:70ch}
+.md h1{font-family:Manrope,sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.08;margin:.1em 0 .4em;letter-spacing:-.01em}
+.md h2{font-family:Manrope,sans-serif;font-size:21px;margin:1.6em 0 .4em}
+.md h3{font-family:Manrope,sans-serif;font-size:17px;margin:1.3em 0 .3em}
+.md a{color:var(--acc2);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--acc2) 35%,transparent)}
+.md a.wl{color:var(--acc);border-bottom-color:color-mix(in srgb,var(--acc) 35%,transparent);font-weight:600}
+.md a.missing{color:var(--mute);border-bottom-style:dashed}
+.md code{font-size:.85em;background:var(--side);padding:1px 5px;border-radius:4px}
+.md pre{background:var(--side);padding:12px;border-radius:8px;overflow-x:auto}
+.md table{border-collapse:collapse;font-family:Manrope,sans-serif;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+.md th,.md td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left}
+.md blockquote{margin:1em 0;padding:.2em 1em;border-left:3px solid var(--acc);color:var(--mute)}
+.md hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.md li{margin:.2em 0}
+.md .empty{color:var(--mute);font-style:italic}
+.aside h4{font-size:12px;color:var(--mute);margin:0 0 8px;font-weight:700}
+.aside .box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:14px}
+.aside a{display:block;color:var(--ink);text-decoration:none;padding:4px 0;font-size:13.5px;border-bottom:1px solid var(--line)}
+.aside a:last-child{border-bottom:0}
+.aside a:hover{color:var(--acc)}
+.aside p{margin:0;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:var(--panel);font-weight:600;font-size:13.5px;margin:0 6px 6px 0}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+</style>
+<section class="view" id="v-notes">
+<div class="note" id="note"></div>
+</section>
+
+<style>
+.gwrap{position:relative;height:100%;min-height:400px}
+#cv{display:block;width:100%;height:100%;cursor:grab}
+.gbar{position:absolute;top:12px;left:12px;right:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;pointer-events:none}
+.gbar>*{pointer-events:auto}
+.key{display:flex;flex-wrap:wrap;gap:4px 10px;background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:12px}
+.key span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:var(--c)}
+.ginfo{position:absolute;bottom:12px;left:12px;font-size:12px;color:var(--mute)}
+.gtip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 9px;font-size:13px;box-shadow:0 6px 18px rgb(0 0 0/.15);white-space:nowrap}
+</style>
+<section class="view" id="v-graph" hidden>
+<div class="gwrap" id="gwrap">
+<canvas id="cv" role="img" aria-label="Graph of notes and the links between them"></canvas>
+<div class="gbar"><div class="key">
+<span style="--c:#e4572e">Me and projects</span><span style="--c:#3fb8af">World topics</span><span style="--c:#4c78a8">Trading</span><span style="--c:#b279a2">Medicine</span><span style="--c:#59a14f">Health</span><span style="--c:#f2b134">Games</span><span style="--c:#9c755f">History</span><span style="--c:#8f8f99">Other</span>
+</div></div>
+<div class="ginfo" id="ginfo"></div>
+<div class="gtip" id="gtip" hidden></div>
+</div>
+</section>
+
+<style>
+.prog{max-width:1100px;margin:0 auto;padding:28px 24px 60px}
+.prog h1{font-size:clamp(28px,4vw,42px);line-height:1.08;margin:0 0 6px}
+.prog .lead{color:var(--mute);margin:0 0 22px;font-size:16px}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:22px}
+.big div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.big b{display:block;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.big small{color:var(--mute)}
+.big .hl{background:var(--acc);border-color:var(--acc);color:#fff}
+.big .hl small{color:#fff;opacity:.85}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}
+.card h2{font-size:18px;margin:0 0 12px}
+.ar{display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ar:last-child{border-bottom:0}
+.tr{height:12px;background:var(--side);border-radius:6px;overflow:hidden}
+.tr i{display:block;height:100%;background:var(--acc2);border-radius:6px;min-width:3px}
+.ar em{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums;font-size:13px;white-space:nowrap}
+.log{display:grid;gap:0}
+.log div{display:grid;grid-template-columns:96px 80px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.log span{color:var(--mute);font-size:13px}
+@media(max-width:600px){.log div{grid-template-columns:1fr}.big b{font-size:28px}}
+</style>
+<section class="view" id="v-progress" hidden>
+<div class="prog">
+<h1 id="p-title">How much we've learned</h1>
+<p class="lead" id="p-lead"></p>
+<div class="big" id="p-big"></div>
+<div class="card"><h2>By area</h2><div id="p-areas"></div></div>
+<div class="card"><h2>Next to research</h2><div id="p-next"></div></div>
+<div class="card"><h2>Learning log</h2><div class="log" id="p-log"></div></div>
+</div>
+</section>
+</div>
+</div>
+
+<style>
+@media(max-width:820px){
+.menu{display:inline-flex;align-items:center}
+.brand{display:none}
+.main{grid-template-columns:minmax(0,1fr)}
+.side{position:fixed;top:61px;bottom:0;left:0;width:min(320px,86vw);z-index:15;box-shadow:8px 0 30px rgb(0 0 0/.2);transform:translateX(-105%);transition:transform .2s}
+.side.open{transform:none}
+.note{grid-template-columns:minmax(0,1fr);padding:20px 16px 50px}
+.tabs button{padding:0 9px}
+}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:9px;font-size:14px;z-index:30}
+</style>
+<div class="toast" id="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const fmt = (n) => Number(n).toLocaleString('en-IN');
+const store = {get(k, d) { try { const v = localStorage.getItem('sb.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('sb.' + k, JSON.stringify(v)); } catch (e) {} }};
+const VIEWS = ['notes', 'graph', 'progress'];
+const COLORS = {me: '#e4572e', world: '#3fb8af', trading: '#4c78a8', medicine: '#b279a2', health: '#59a14f', games: '#f2b134', history: '#9c755f', other: '#8f8f99'};
+const notes = new Map();
+const back = new Map();
+let V = null;
+let st = {view: 'notes', cur: 'Home', stubs: false};
+
+function group(n) {
+  const p = n.p;
+  if (/^0[1-4]-/.test(p)) return 'me';
+  if (p.includes('World-Topics')) return 'world';
+  if (p.includes('Trading')) return 'trading';
+  if (p.includes('Medicine')) return 'medicine';
+  if (p.includes('Health')) return 'health';
+  if (p.includes('Games')) return 'games';
+  if (p.includes('History')) return 'history';
+  return 'other';
+}
+const isStub = (n) => n.st === 'to-research';
+
+function bodyOf(n) {
+  if (n.b != null) return n.b;
+  return `# ${n.t}\n\nPart of ${n.x ? `[[${n.x}]]` : 'the library'} · ${n.sec || ''}\n\n_Not researched yet._\n\n## In one line\n\n## How it started\n\n## Timeline\n\n## Where it is now\n\n## Words to know\n`;
+}
+
+/* ---------- markdown ---------- */
+function inline(s) {
+  let t = esc(s);
+  const codes = [];
+  t = t.replace(/`([^`]+)`/g, (m, c) => { codes.push(c); return `\u0000${codes.length - 1}\u0000`; });
+  t = t.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, slug, label) => {
+    const n = notes.get(slug.trim());
+    const text = label || (n ? n.t : slug);
+    return n ? `<a href="#${esc(slug.trim())}" class="wl" data-go="${esc(slug.trim())}">${text}</a>` : `<a class="wl missing" title="No note yet">${text}</a>`;
+  });
+  t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  t = t.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  t = t.replace(/(^|[^*\w])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+  t = t.replace(/(^|[^_\w])_([^_\s][^_]*)_/g, '$1<em>$2</em>');
+  t = t.replace(/\u0000(\d+)\u0000/g, (m, i) => `<code>${codes[i]}</code>`);
+  return t;
+}
+function md(src) {
+  const lines = src.replace(/\r/g, '').split('\n');
+  const out = [];
+  let i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (/^```/.test(l)) {
+      const buf = []; i++;
+      while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]);
+      i++; out.push(`<pre><code>${esc(buf.join('\n'))}</code></pre>`); continue;
+    }
+    let m;
+    if ((m = l.match(/^(#{1,4}) (.*)$/))) { out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); i++; continue; }
+    if (/^---+\s*$/.test(l)) { out.push('<hr>'); i++; continue; }
+    if (/^\|/.test(l)) {
+      const rows = [];
+      while (i < lines.length && /^\|/.test(lines[i])) rows.push(lines[i++]);
+      const cells = (r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+      const body = rows.filter((r, k) => !(k === 1 && /^\|[\s:|-]+\|?$/.test(r)));
+      out.push('<table>' + body.map((r, k) => '<tr>' + cells(r).map((c) => k === 0 ? `<th>${inline(c)}</th>` : `<td>${inline(c)}</td>`).join('') + '</tr>').join('') + '</table>');
+      continue;
+    }
+    if (/^>\s?/.test(l)) {
+      const buf = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) buf.push(lines[i++].replace(/^>\s?/, ''));
+      out.push(`<blockquote>${inline(buf.join(' '))}</blockquote>`); continue;
+    }
+    if (/^\s*([-*]|\d+\.) /.test(l)) {
+      const ordered = /^\s*\d+\. /.test(l);
+      const items = [];
+      while (i < lines.length && /^\s*([-*]|\d+\.) /.test(lines[i])) {
+        let item = lines[i++].replace(/^\s*([-*]|\d+\.) /, '');
+        while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s*([-*]|\d+\.) /.test(lines[i])) item += ' ' + lines[i++].trim();
+        item = item.replace(/^\[ \] /, '☐ ').replace(/^\[x\] /i, '☑ ');
+        items.push(`<li>${inline(item)}</li>`);
+      }
+      out.push(ordered ? `<ol>${items.join('')}</ol>` : `<ul>${items.join('')}</ul>`); continue;
+    }
+    if (!l.trim()) { i++; continue; }
+    const buf = [];
+    while (i < lines.length && lines[i].trim() && !/^(#{1,4} |```|\||>|\s*([-*]|\d+\.) |---+\s*$)/.test(lines[i])) buf.push(lines[i++]);
+    out.push(`<p>${inline(buf.join(' '))}</p>`);
+  }
+  return out.join('\n');
+}
+
+/* ---------- tree ---------- */
+function buildTree() {
+  const root = {d: {}, f: []};
+  for (const n of notes.values()) {
+    if (!st.stubs && isStub(n)) continue;
+    let node = root;
+    if (n.p !== '.') for (const part of n.p.split('/')) node = node.d[part] ||= {d: {}, f: []};
+    node.f.push(n);
+  }
+  const count = (node) => node.f.length + Object.values(node.d).reduce((a, c) => a + count(c), 0);
+  const nice = (s) => s.replace(/^\d\d-/, '').replace(/-/g, ' ');
+  const tree = $('#tree');
+  tree.replaceChildren();
+  const fill = (el, node) => {
+    for (const name of Object.keys(node.d).sort()) {
+      const det = document.createElement('details');
+      const sum = document.createElement('summary');
+      sum.textContent = nice(name);
+      const c = document.createElement('span'); c.textContent = fmt(count(node.d[name])); sum.appendChild(c);
+      det.appendChild(sum);
+      let done = false;
+      det.addEventListener('toggle', () => { if (det.open && !done) { done = true; fill(det, node.d[name]); markCur(); } });
+      el.appendChild(det);
+    }
+    node.f.sort((a, b) => (a.s.startsWith('00-') ? -1 : 0) - (b.s.startsWith('00-') ? -1 : 0) || a.t.localeCompare(b.t));
+    for (const n of node.f) {
+      const a = document.createElement('a');
+      a.href = '#' + n.s; a.dataset.go = n.s; a.textContent = n.t;
+      if (isStub(n)) a.className = 'stub';
+      el.appendChild(a);
+    }
+  };
+  fill(tree, root);
+  markCur();
+}
+function markCur() {
+  for (const a of document.querySelectorAll('.tree a')) a.classList.toggle('cur', a.dataset.go === st.cur);
+}
+
+/* ---------- note ---------- */
+function showNote(slug) {
+  const n = notes.get(slug) || notes.get('Home');
+  if (!n) return;
+  st.cur = n.s; store.set('cur', n.s);
+  const chips = [];
+  chips.push(isStub(n) ? '<span class="chip todo">Starter page</span>' : (n.st === 'researched' ? '<span class="chip ok">Researched</span>' : ''));
+  if (n.sec) chips.push(`<span class="chip">${esc(n.sec)}</span>`);
+  if (n.tg && Array.isArray(n.tg)) n.tg.slice(0, 4).forEach((t) => chips.push(`<span class="chip">#${esc(t)}</span>`));
+  if (n.u) chips.push(`<span class="chip">Updated ${esc(n.u)}</span>`);
+  const bl = [...(back.get(n.s) || [])].map((s) => notes.get(s)).filter(Boolean);
+  const out = (n.l || []).filter((s) => notes.has(s)).map((s) => notes.get(s));
+  const list = (arr) => arr.length ? arr.slice(0, 60).map((x) => `<a href="#${esc(x.s)}" data-go="${esc(x.s)}">${esc(x.t)}</a>`).join('') + (arr.length > 60 ? `<p>+ ${arr.length - 60} more</p>` : '') : '<p>None yet</p>';
+  const actions = isStub(n)
+    ? `<button class="btn pri" data-copy="Research the topic &quot;${esc(n.t)}&quot; for my second brain and fill its page.">Copy research request</button>`
+    : '';
+  $('#note').innerHTML = `<article><div class="crumb">${esc(n.p === '.' ? 'Vault' : n.p.replace(/\//g, ' / '))}</div><div class="chips">${chips.join('')}</div><div class="md">${md(bodyOf(n))}</div></article>
+  <aside class="aside"><div>${actions}<button class="btn" id="copymd">Copy text</button></div>
+  <div class="box"><h4>Linked from (${bl.length})</h4>${list(bl)}</div>
+  <div class="box"><h4>Links to (${out.length})</h4>${list(out)}</div></aside>`;
+  $('#copymd').onclick = () => copy(bodyOf(n), 'Note text copied');
+  $('#v-notes').scrollTop = 0;
+  markCur();
+  if (location.hash !== '#' + n.s && st.view === 'notes') history.replaceState(null, '', '#' + n.s);
+  document.title = n.t + ' · Second brain';
+}
+function copy(text, msg) {
+  try { navigator.clipboard.writeText(text).then(() => toast(msg), () => toast('Copy was blocked here')); } catch (e) { toast('Copy was blocked here'); }
+}
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 1800); }
+
+/* ---------- search ---------- */
+let hits = [], hi = 0;
+function search(q) {
+  const res = $('#res');
+  q = q.trim().toLowerCase();
+  if (!q) { res.hidden = true; return; }
+  const scored = [];
+  for (const n of notes.values()) {
+    const t = n.t.toLowerCase();
+    let s = t === q ? 100 : t.startsWith(q) ? 60 : t.includes(q) ? 40 : 0;
+    if (!s && n.b && n.b.toLowerCase().includes(q)) s = 10;
+    if (s) scored.push([s + (isStub(n) ? 0 : 5), n]);
+  }
+  scored.sort((a, b) => b[0] - a[0] || a[1].t.localeCompare(b[1].t));
+  hits = scored.slice(0, 30).map((x) => x[1]); hi = 0;
+  res.innerHTML = hits.length ? hits.map((n, k) => `<button data-go="${esc(n.s)}" class="${k === 0 ? 'on' : ''}">${esc(n.t)}<small>${esc(n.p === '.' ? 'Vault' : n.p.split('/').pop().replace(/^\d\d-/, '').replace(/-/g, ' '))}${isStub(n) ? ' · starter page' : ''}</small></button>`).join('') : '<button disabled>No notes match</button>';
+  res.hidden = false;
+}
+
+/* ---------- graph ---------- */
+let sim = null, gNodes = [], gLinks = [], tf = d3.zoomIdentity, hover = null, gAll = null;
+function graph() {
+  const cv = $('#cv'), wrap = $('#gwrap');
+  const W = wrap.clientWidth, H = wrap.clientHeight, dpr = window.devicePixelRatio || 1;
+  cv.width = W * dpr; cv.height = H * dpr;
+  const ctx = cv.getContext('2d');
+  const wantAll = st.stubs;
+  if (!sim || gAll !== wantAll) {
+    gAll = wantAll;
+    const keep = [...notes.values()].filter((n) => wantAll || !isStub(n));
+    const ids = new Set(keep.map((n) => n.s));
+    gNodes = keep.map((n) => ({id: n.s, t: n.t, g: group(n), stub: isStub(n), deg: 0}));
+    const byId = new Map(gNodes.map((d) => [d.id, d]));
+    gLinks = [];
+    for (const n of keep) for (const l of n.l || []) if (ids.has(l) && l !== n.s) { gLinks.push({source: n.s, target: l}); byId.get(n.s).deg++; byId.get(l).deg++; }
+    if (sim) sim.stop();
+    sim = d3.forceSimulation(gNodes)
+      .force('link', d3.forceLink(gLinks).id((d) => d.id).distance(wantAll ? 18 : 40).strength(0.4))
+      .force('charge', d3.forceManyBody().strength(wantAll ? -8 : -45))
+      .force('x', d3.forceX(0).strength(0.04)).force('y', d3.forceY(0).strength(0.04))
+      .alphaDecay(wantAll ? 0.05 : 0.025);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { sim.stop(); for (let k = 0; k < 200; k++) sim.tick(); }
+    tf = d3.zoomIdentity.translate(W / 2, H / 2).scale(wantAll ? 0.5 : 0.9);
+    d3.select(cv).call(zoom.transform, tf);
+    $('#ginfo').textContent = `${fmt(gNodes.length)} notes · ${fmt(gLinks.length)} links${wantAll ? '' : ' · tick "Show starter pages" to see every topic'}`;
+  }
+  const css = getComputedStyle(document.documentElement);
+  const line = css.getPropertyValue('--line').trim() || '#ccc';
+  const ink = css.getPropertyValue('--ink').trim() || '#111';
+  const draw = () => {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    ctx.translate(tf.x, tf.y); ctx.scale(tf.k, tf.k);
+    ctx.strokeStyle = line; ctx.lineWidth = 0.6 / tf.k; ctx.globalAlpha = 0.7;
+    ctx.beginPath();
+    for (const l of gLinks) { ctx.moveTo(l.source.x, l.source.y); ctx.lineTo(l.target.x, l.target.y); }
+    ctx.stroke(); ctx.globalAlpha = 1;
+    for (const d of gNodes) {
+      const r = (d.stub ? 1.6 : 3) + Math.sqrt(d.deg) * (d.stub ? 0.3 : 0.9);
+      ctx.beginPath(); ctx.arc(d.x, d.y, r, 0, 6.283);
+      ctx.fillStyle = COLORS[d.g]; ctx.globalAlpha = d.stub ? 0.45 : 1; ctx.fill();
+      if (d.id === st.cur) { ctx.globalAlpha = 1; ctx.lineWidth = 2 / tf.k; ctx.strokeStyle = ink; ctx.stroke(); }
+    }
+    ctx.globalAlpha = 1; ctx.fillStyle = ink; ctx.font = `${12 / tf.k}px Manrope, sans-serif`;
+    for (const d of gNodes) if ((!d.stub && d.deg > (tf.k > 1.6 ? 2 : 10)) || d === hover) ctx.fillText(d.t, d.x + 6 / tf.k, d.y + 4 / tf.k);
+  };
+  graph.draw = draw;
+  sim.on('tick', draw);
+  draw();
+}
+const zoom = d3.zoom().scaleExtent([0.1, 8]).on('zoom', (e) => { tf = e.transform; if (graph.draw) graph.draw(); });
+function nodeAt(ev) {
+  const r = $('#cv').getBoundingClientRect();
+  const [x, y] = tf.invert([ev.clientX - r.left, ev.clientY - r.top]);
+  return sim ? sim.find(x, y, 12 / tf.k) : null;
+}
+
+/* ---------- progress ---------- */
+function progress() {
+  const p = V.progress, t = p.totals;
+  const pct = t.topics ? (100 * t.researched / t.topics) : 0;
+  $('#p-lead').textContent = `${pct.toFixed(1)}% of ${fmt(t.topics)} topics have a full page. Last counted ${p.updated}.`;
+  const big = [['hl', fmt(t.researched), 'topics researched'], ['', fmt(t.words), 'words learned'], ['', fmt(t.log_entries), 'log entries'], ['', fmt(t.personal_notes), 'notes about you']];
+  $('#p-big').innerHTML = big.map(([c, b, s]) => `<div class="${c}"><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
+  $('#p-areas').innerHTML = p.areas.map((a) => { const q = a.total ? 100 * a.researched / a.total : 0; return `<div class="ar"><span>${esc(a.area)}</span><div class="tr"><i style="width:${q.toFixed(2)}%"></i></div><em>${fmt(a.researched)} / ${fmt(a.total)} · ${q.toFixed(q < 10 ? 1 : 0)}%</em></div>`; }).join('');
+  const next = [];
+  for (const g of ['trading', 'medicine', 'health', 'games', 'history']) {
+    const n = [...notes.values()].find((x) => isStub(x) && group(x) === g);
+    if (n) next.push(n);
+  }
+  $('#p-next').innerHTML = next.length ? next.map((n) => `<div class="ar"><a href="#${esc(n.s)}" data-go="${esc(n.s)}" style="color:var(--ink)">${esc(n.t)}</a><span style="color:var(--mute);font-size:13px">${esc(n.sec || '')}</span><button class="btn" data-copy="Research the topic &quot;${esc(n.t)}&quot; for my second brain and fill its page.">Copy request</button></div>`).join('') : '<p>Everything is researched.</p>';
+  $('#p-log').innerHTML = p.log.slice(0, 25).map((e) => `<div><span>${esc(e.date)}</span><span>${esc(e.area)}</span>${esc(e.learned)}</div>`).join('');
+}
+
+/* ---------- views ---------- */
+function setView(v, push) {
+  st.view = v;
+  for (const k of VIEWS) { $('#v-' + k).hidden = k !== v; $('#t-' + k).setAttribute('aria-selected', String(k === v)); }
+  if (v === 'graph') requestAnimationFrame(graph);
+  if (v === 'progress') progress();
+  if (v === 'notes') showNote(st.cur);
+  if (push !== false) history.replaceState(null, '', '#' + (v === 'notes' ? st.cur : v));
+  $('#side').classList.remove('open');
+}
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h === 'graph' || h === 'progress') setView(h, false);
+  else { if (h && notes.has(h)) st.cur = h; setView('notes', false); }
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', (e) => {
+  const go = e.target.closest('[data-go]');
+  if (go) { e.preventDefault(); $('#res').hidden = true; $('#q').value = ''; st.cur = go.dataset.go; setView('notes'); return; }
+  const cp = e.target.closest('[data-copy]');
+  if (cp) { copy(cp.dataset.copy, 'Request copied. Paste it to Claude'); return; }
+  if (!e.target.closest('.search')) $('#res').hidden = true;
+});
+for (const v of VIEWS) $('#t-' + v).addEventListener('click', () => setView(v));
+$('#menu').addEventListener('click', () => $('#side').classList.toggle('open'));
+$('#q').addEventListener('input', (e) => search(e.target.value));
+$('#q').addEventListener('keydown', (e) => {
+  const btns = [...document.querySelectorAll('#res button[data-go]')];
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!btns.length) return; hi = (hi + (e.key === 'ArrowDown' ? 1 : -1) + btns.length) % btns.length; btns.forEach((b, k) => b.classList.toggle('on', k === hi)); btns[hi].scrollIntoView({block: 'nearest'}); }
+  if (e.key === 'Enter' && btns[hi]) btns[hi].click();
+  if (e.key === 'Escape') { $('#res').hidden = true; e.target.blur(); }
+});
+document.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); $('#q').focus(); $('#q').select(); } });
+$('#stubs').addEventListener('change', (e) => { st.stubs = e.target.checked; store.set('stubs', st.stubs); buildTree(); if (st.view === 'graph') graph(); });
+window.addEventListener('hashchange', route);
+const cv = $('#cv');
+d3.select(cv).call(zoom);
+cv.addEventListener('mousemove', (e) => {
+  const d = nodeAt(e); const tip = $('#gtip');
+  if (d !== hover) { hover = d; if (graph.draw) graph.draw(); }
+  if (d) { const r = $('#gwrap').getBoundingClientRect(); tip.textContent = d.t; tip.style.left = (e.clientX - r.left + 12) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; tip.hidden = false; cv.style.cursor = 'pointer'; }
+  else { tip.hidden = true; cv.style.cursor = 'grab'; }
+});
+cv.addEventListener('click', (e) => { const d = nodeAt(e); if (d) { st.cur = d.id; setView('notes'); } });
+const gro = new ResizeObserver(() => { if (st.view === 'graph' && sim) graph(); });
+gro.observe($('#gwrap'));
+
+/* ---------- load ---------- */
+async function load() {
+  const status = $('#loading');
+  try {
+    const res = await fetch('vault.json');
+    const reader = res.body.getReader();
+    const chunks = []; let got = 0;
+    for (;;) { const {done, value} = await reader.read(); if (done) break; chunks.push(value); got += value.length; status.textContent = `Loading notes… ${Math.round(got / 1024)} KB`; }
+    const buf = new Uint8Array(got); let o = 0; for (const c of chunks) { buf.set(c, o); o += c.length; }
+    V = JSON.parse(new TextDecoder().decode(buf));
+  } catch (e) { status.textContent = 'The notes could not load. Try reloading the page.'; return; }
+  for (const n of V.notes) notes.set(n.s, n);
+  for (const n of V.notes) for (const l of n.l || []) { if (!back.has(l)) back.set(l, new Set()); back.get(l).add(n.s); }
+  const saved = window.claude?.hot?.data || {};
+  st.stubs = saved.stubs ?? store.get('stubs', false);
+  st.cur = saved.cur || store.get('cur', 'Home');
+  $('#stubs').checked = st.stubs;
+  buildTree();
+  if (location.hash) route(); else setView(saved.view || 'notes');
+  window.claude?.hot?.snapshot?.(() => ({view: st.view, cur: st.cur, stubs: st.stubs}));
+}
+if (window.claude?.hot?.ready) window.claude.hot.ready(load); else load();
+}
+</script>
+</body>
+</html>
