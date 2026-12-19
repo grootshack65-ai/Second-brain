@@ -17,10 +17,24 @@
   },
   {
     "date": "2026-12-19",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 15,
+    "problems": "Some background and India-link facts written without a source link"
+  },
+  {
+    "date": "2026-12-19",
     "agent": "research-trading",
     "status": "ok",
     "items": 7,
     "problems": "Demat Oct 2026 file blocked; used Aug 2026 figure"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 7,
+    "problems": ""
   },
   {
     "date": "2026-12-19",
@@ -31,10 +45,24 @@
   },
   {
     "date": "2026-12-19",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 7,
+    "problems": "Pages run a bit over 450 words"
+  },
+  {
+    "date": "2026-12-19",
     "agent": "research-lead",
     "status": "ok",
     "items": 50,
     "problems": ""
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "First attempt hit the 5-hour usage limit; reran after reset"
   },
   {
     "date": "2026-12-19",
@@ -45,6 +73,13 @@
   },
   {
     "date": "2026-12-19",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 7,
+    "problems": "Pages run a bit over 450 words"
+  },
+  {
+    "date": "2026-12-19",
     "agent": "research-health",
     "status": "ok",
     "items": 7,
@@ -52,10 +87,24 @@
   },
   {
     "date": "2026-12-19",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 7,
+    "problems": "Crisil thali cost site blocked; left out"
+  },
+  {
+    "date": "2026-12-19",
     "agent": "research-games",
     "status": "ok",
     "items": 7,
     "problems": "GTA VI rating given for the series, not confirmed for VI itself"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 7,
+    "problems": ""
   },
   {
     "date": "2026-12-19",

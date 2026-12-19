@@ -2,10 +2,10 @@
   "updated": "2026-12-19",
   "totals": {
     "topics": 4029,
-    "researched": 130,
-    "words": 47013,
+    "researched": 180,
+    "words": 73104,
     "personal_notes": 9,
-    "log_entries": 23
+    "log_entries": 29
   },
   "areas": [
     {
@@ -17,38 +17,38 @@
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 13,
-      "words": 4859
+      "researched": 20,
+      "words": 8490
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 13,
-      "words": 4830
+      "researched": 20,
+      "words": 8813
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 13,
-      "words": 4425
+      "researched": 20,
+      "words": 8175
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 13,
-      "words": 4795
+      "researched": 20,
+      "words": 8623
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 13,
-      "words": 5043
+      "researched": 20,
+      "words": 9123
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 15,
-      "words": 6962
+      "researched": 30,
+      "words": 13781
     }
   ],
   "sections": [
@@ -146,7 +146,7 @@
       "area": "Trading Stocks",
       "section": "Market basics",
       "total": 50,
-      "researched": 9
+      "researched": 16
     },
     {
       "area": "Trading Stocks",
@@ -182,7 +182,7 @@
       "area": "Medicine",
       "section": "History of medicine",
       "total": 50,
-      "researched": 8
+      "researched": 15
     },
     {
       "area": "Medicine",
@@ -278,7 +278,7 @@
       "area": "Health",
       "section": "Nutrition",
       "total": 50,
-      "researched": 9
+      "researched": 16
     },
     {
       "area": "Health",
@@ -338,7 +338,7 @@
       "area": "Games",
       "section": "Game history",
       "total": 50,
-      "researched": 7
+      "researched": 14
     },
     {
       "area": "Games",
@@ -410,7 +410,7 @@
       "area": "History",
       "section": "Prehistory and ancient world",
       "total": 50,
-      "researched": 7
+      "researched": 14
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 15
+      "researched": 30
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,42 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-19",
+      "area": "world",
+      "learned": "researched 15 pages: Lula won a fourth term on 25 Oct 2026; Belgium PM De Wever resigned on 12 Dec 2026 over budget cuts; Bulgaria adopted the euro on 1 Jan 2026",
+      "notes": 15
+    },
+    {
+      "date": "2026-12-19",
+      "area": "games",
+      "learned": "researched 7 pages: Nintendo sold 26.35M Switch 2 consoles by 30 Sep 2026; Tim Sweeney compared today's market to the 1983 crash; Donkey Kong turned 45 on 9 Jul 2026",
+      "notes": 7
+    },
+    {
+      "date": "2026-12-19",
+      "area": "health",
+      "learned": "researched 7 pages: ICMR's SAMPADA survey (Nov 2026) found anaemia in 46% of girls aged 10-19; about two-thirds of teens low in B12; goitre in schoolchildren fell from 23.5% (2003) to 10.3% (2024-25)",
+      "notes": 7
+    },
+    {
+      "date": "2026-12-19",
+      "area": "history",
+      "learned": "researched 7 pages: Iraq Museum reopened on 10 Dec 2026; Catalhoyuk DNA shows family links ran through mothers; scans suggest homes at Gobekli Tepe",
+      "notes": 7
+    },
+    {
+      "date": "2026-12-19",
+      "area": "medicine",
+      "learned": "researched 7 pages: Uzbek-Indian expedition copied 45 rare Ibn Sina manuscripts (Dec 2026); Par\u00e9 dropped boiling oil for wounds in 1537; al-Razi ran an early two-group test on meningitis",
+      "notes": 7
+    },
+    {
+      "date": "2026-12-19",
+      "area": "trading",
+      "learned": "researched 7 pages: Nifty closed 25,728.55 on 18 Dec 2026, about 1.5% down for the year; Nasdaq started nearly 23-hour trading on 6 Dec 2026; SEBI closing auction now 3:30-3:40 pm",
+      "notes": 7
+    },
     {
       "date": "2026-12-19",
       "area": "world",
@@ -626,7 +662,7 @@
     },
     {
       "date": "2026-12-19",
-      "entries": 16
+      "entries": 22
     }
   ]
 }

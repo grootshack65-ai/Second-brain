@@ -8,37 +8,37 @@
   {
     "area": "Trading Stocks",
     "total": 503,
-    "researched": 13,
-    "words": 4859
+    "researched": 20,
+    "words": 8490
   },
   {
     "area": "Medicine",
     "total": 501,
-    "researched": 13,
-    "words": 4830
+    "researched": 20,
+    "words": 8813
   },
   {
     "area": "Health",
     "total": 520,
-    "researched": 13,
-    "words": 4425
+    "researched": 20,
+    "words": 8175
   },
   {
     "area": "Games",
     "total": 500,
-    "researched": 13,
-    "words": 4795
+    "researched": 20,
+    "words": 8623
   },
   {
     "area": "History",
     "total": 500,
-    "researched": 13,
-    "words": 5043
+    "researched": 20,
+    "words": 9123
   },
   {
     "area": "World Encyclopedia",
     "total": 1005,
-    "researched": 15,
-    "words": 6962
+    "researched": 30,
+    "words": 13781
   }
 ]

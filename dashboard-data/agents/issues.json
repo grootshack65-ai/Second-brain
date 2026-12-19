@@ -61,5 +61,19 @@
     "problem": "Rattle star count could not be re-checked: gh api refused for repos outside this session's scope",
     "fix": "Left as reported from the GitHub search API",
     "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-lead",
+    "problem": "Second daily research run hit the 5-hour usage limit before agents started",
+    "fix": "Reran all 6 agents after the limit reset; all 50 pages done",
+    "fixed": true
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-world",
+    "problem": "Some country background and India-link facts have no source link",
+    "fix": "Check and add sources on a later pass",
+    "fixed": false
   }
 ]
