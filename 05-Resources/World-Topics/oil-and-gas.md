@@ -30,6 +30,7 @@ People used oil from natural seeps for thousands of years, for waterproofing boa
 - OPEC kept cutting its forecast for how much more oil the world would use in 2026. By December it expected growth of only about 0.1 million barrels a day.
 - OPEC still says demand will keep rising to 2050, while the International Energy Agency expects it to level off around 2030. They disagree a lot.
 - [[electric-vehicles]] are now cutting into oil demand.
+- 2026-12-19 (agent update): Iran struck at least eight oil tankers across the Middle East on 17 Dec, a record for one day in the war. Brent settled near $90.01 on 18 Dec, up more than 5% for the week. Sources: https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll , https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/ . [[Agents/reports/2026-12-19]]
 
 ## Why it matters for your project
 Oil can make a country rich (Norway) or cause trouble (Nigeria). See [[resource-curse]] and [[resource-curse-project]].

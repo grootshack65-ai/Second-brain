@@ -76,5 +76,29 @@
     "area": "me",
     "learned": "Vault created from Claude's memory",
     "notes": 2
+  },
+  {
+    "date": "2026-12-19",
+    "area": "news",
+    "learned": "Record tanker attacks in the Gulf; UN fails to pick Guterres's successor; UNIFIL to leave Lebanon in 2027; Bengal mine toll 42",
+    "notes": 3
+  },
+  {
+    "date": "2026-12-19",
+    "area": "github",
+    "learned": "Screen-clicking AI agents and Anthropic's Rattle language lead new repos",
+    "notes": 2
+  },
+  {
+    "date": "2026-12-19",
+    "area": "markets",
+    "learned": "Fri 18 Dec: Nasdaq +1.92%, Nifty +0.27%; Brent near $90; gold down on rate-hike bets",
+    "notes": 2
+  },
+  {
+    "date": "2026-12-19",
+    "area": "weather",
+    "learned": "M7.1 quake off Hokkaido/Kurils; Kanlaon at Alert Level 2; dense fog over north India",
+    "notes": 1
   }
 ]

@@ -5,10 +5,10 @@
     "role": "Checks everything, stores it, pushes to GitHub",
     "reports_to": "Groot",
     "order": 1,
-    "last_run": "",
-    "status": "not run yet",
-    "items": 0,
-    "runs": 0,
+    "last_run": "2026-12-19",
+    "status": "partial",
+    "items": 5,
+    "runs": 1,
     "ok_runs": 0,
     "problems": 0
   },
@@ -18,11 +18,11 @@
     "role": "Runs the scouts, fixes problems, writes the daily report",
     "reports_to": "Admin",
     "order": 2,
-    "last_run": "",
-    "status": "not run yet",
-    "items": 0,
-    "runs": 0,
-    "ok_runs": 0,
+    "last_run": "2026-12-19",
+    "status": "ok",
+    "items": 4,
+    "runs": 1,
+    "ok_runs": 1,
     "problems": 0
   },
   {
@@ -31,12 +31,12 @@
     "role": "World news via World Monitor and news sites",
     "reports_to": "Manager",
     "order": 3,
-    "last_run": "",
-    "status": "not run yet",
-    "items": 0,
-    "runs": 0,
+    "last_run": "2026-12-19",
+    "status": "partial",
+    "items": 12,
+    "runs": 1,
     "ok_runs": 0,
-    "problems": 0
+    "problems": 1
   },
   {
     "agent": "github-trends",
@@ -44,12 +44,12 @@
     "role": "Repos gaining stars fast, and what they do",
     "reports_to": "Manager",
     "order": 4,
-    "last_run": "",
-    "status": "not run yet",
-    "items": 0,
-    "runs": 0,
+    "last_run": "2026-12-19",
+    "status": "partial",
+    "items": 10,
+    "runs": 1,
     "ok_runs": 0,
-    "problems": 0
+    "problems": 2
   },
   {
     "agent": "markets",
@@ -57,12 +57,12 @@
     "role": "Nasdaq, S&P 500, Dow, Nifty, Sensex and more",
     "reports_to": "Manager",
     "order": 5,
-    "last_run": "",
-    "status": "not run yet",
-    "items": 0,
-    "runs": 0,
-    "ok_runs": 0,
-    "problems": 0
+    "last_run": "2026-12-19",
+    "status": "ok",
+    "items": 11,
+    "runs": 1,
+    "ok_runs": 1,
+    "problems": 1
   },
   {
     "agent": "weather",
@@ -70,11 +70,11 @@
     "role": "Weather alerts, earthquakes, storms, floods",
     "reports_to": "Manager",
     "order": 6,
-    "last_run": "",
-    "status": "not run yet",
-    "items": 0,
-    "runs": 0,
+    "last_run": "2026-12-19",
+    "status": "partial",
+    "items": 5,
+    "runs": 1,
     "ok_runs": 0,
-    "problems": 0
+    "problems": 2
   }
 ]

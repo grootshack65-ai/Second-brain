@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "date": "2026-12-19",
+    "agent": "weather",
+    "status": "partial",
+    "items": 5,
+    "sources": 20,
+    "problems": 3,
+    "note": "USGS/GDACS blocked at first; re-run gave 8 M5+ quakes; no red/orange GDACS found"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "news",
+    "status": "partial",
+    "items": 12,
+    "sources": 36,
+    "problems": 5,
+    "note": "World Monitor and thehindu.com unreachable; checklist passed, not re-run"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "markets",
+    "status": "ok",
+    "items": 11,
+    "sources": 17,
+    "problems": 5,
+    "note": "All 11 markets, Fri 18 Dec close; gold/Bitcoin have no settle"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "manager",
+    "status": "ok",
+    "items": 4,
+    "sources": 0,
+    "problems": 0,
+    "note": "Checked 4 scouts, re-ran weather and github-trends once, wrote report"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "github-trends",
+    "status": "partial",
+    "items": 10,
+    "sources": 38,
+    "problems": 5,
+    "note": "github.com/trending blocked; re-run added 16-17 Dec trending copies; first stars.json snapshot (50 repos)"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "admin",
+    "status": "partial",
+    "items": 5,
+    "sources": 5,
+    "problems": 3,
+    "note": "Checker: 5 facts, 2 small fixes applied; Rattle stars not re-checkable"
+  }
+]

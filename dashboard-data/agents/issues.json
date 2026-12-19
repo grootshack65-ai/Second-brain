@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "date": "2026-12-19",
+    "agent": "weather",
+    "problem": "USGS and GDACS feeds blocked (proxy 403, WebFetch permission timed out); M5+ quake list had only 3 entries and GDACS colour levels were unconfirmed",
+    "fix": "Manager re-ran the scout once with a search-then-fetch tip; quake table now has 8 M5+ quakes from a USGS stored copy (to 22:55 UTC 18 Dec) plus GDACS; GDACS items for 18-19 Dec all Green; M7.1's GDACS colour still unconfirmed",
+    "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "github-trends",
+    "problem": "github.com/trending blocked, so no real 'stars today'; 'gained today' was an average since creation; first stars.json snapshot",
+    "fix": "Manager re-ran the scout once; added real trending figures from gitstock.org copies (daily 17 Dec, weekly 16 Dec) and star counts for 20 more repos; 'gained today' still an average and clearly labelled",
+    "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "github-trends",
+    "problem": "Summary JSON 'sources' was a list instead of a number",
+    "fix": "Re-run set it to a count (38)",
+    "fixed": true
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "weather",
+    "problem": "Summary JSON 'sources' was a list instead of a number",
+    "fix": "Re-run set it to a count (20)",
+    "fixed": true
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "markets",
+    "problem": "Summary JSON 'sources' is a list instead of a number; gold has no settle price (midday readings) and Bitcoin has no close; USD/INR both sources carry the same PTI report",
+    "fix": "Not re-run: all gaps are clearly stated in the file; dashboard counts the list length",
+    "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "news",
+    "problem": "worldmonitor.app and thehindu.com could not be fetched (permission timed out); Duterte story has one source; bank FDI bill second source is an aggregator",
+    "fix": "Not re-run: 12 stories with 36 links passes the checklist; gaps noted in the file",
+    "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "admin-check",
+    "problem": "UNIFIL vote '13-0' left out the Russia and China abstentions",
+    "fix": "Added abstentions to the report (news file already had them)",
+    "fixed": true
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "admin-check",
+    "problem": "'First failure since 1961' and Monday caretaker meeting not confirmed by the checker's source",
+    "fix": "Report now attributes both to Al Jazeera",
+    "fixed": true
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "admin-check",
+    "problem": "Rattle star count could not be re-checked: gh api refused for repos outside this session's scope",
+    "fix": "Left as reported from the GitHub search API",
+    "fixed": false
+  }
+]

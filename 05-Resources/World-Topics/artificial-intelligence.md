@@ -33,6 +33,7 @@ People imagined thinking machines for centuries, but AI as a real field began af
 - More EU AI Act rules started applying in December 2026.
 - AI is now strong enough at maths that a research group claimed an AI system proved an old geometry problem (not yet checked by others).
 - Big worries: jobs, cheating at school, fake images and videos, security, and how much electricity data centres use.
+- 2026-12-19 (agent update): On GitHub, AI agents that see your screen and click for you are the fastest-growing kind of project (freefall, opensky). Anthropic released Rattle, a research language for proving code correct, which passed 12,000 stars in under two days. Sources: https://github.com/walidboulanouar/freefall , https://github.com/anthropics/rattle . [[Agents/reports/2026-12-19]]
 
 ## Words to know
 - **Model** - the trained AI "brain".

@@ -21,3 +21,7 @@ Every session where we learn or search something gets an entry here. Newest firs
 - 2026-12-18 | energy | One in four new cars sold in 2025 was electric; solar led energy growth; fusion milestones | [[electric-vehicles]], [[renewable-energy]], [[nuclear-energy]]
 - 2026-12-18 | all | 50 world topics written | [[00-world-topics-index]]
 - 2026-12-18 | me | Vault created from Claude's memory | [[profile]], [[how-claude-should-help]]
+- 2026-12-19 | news | Record tanker attacks in the Gulf; UN fails to pick Guterres's successor; UNIFIL to leave Lebanon in 2027; Bengal mine toll 42 | [[Agents/news/2026-12-19]], [[oil-and-gas]], [[united-nations]]
+- 2026-12-19 | github | Screen-clicking AI agents and Anthropic's Rattle language lead new repos | [[Agents/github-trends/2026-12-19]], [[artificial-intelligence]]
+- 2026-12-19 | markets | Fri 18 Dec: Nasdaq +1.92%, Nifty +0.27%; Brent near $90; gold down on rate-hike bets | [[Agents/markets/2026-12-19]], [[stock-markets-in-2026]]
+- 2026-12-19 | weather | M7.1 quake off Hokkaido/Kurils; Kanlaon at Alert Level 2; dense fog over north India | [[Agents/weather/2026-12-19]]

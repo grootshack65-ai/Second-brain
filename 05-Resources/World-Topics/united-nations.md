@@ -33,6 +33,7 @@ After World War I, the **League of Nations** (1920) tried to prevent war, but it
 - Candidates included Rebeca Grynspan (Costa Rica), María Fernanda Espinosa (Ecuador), Rafael Grossi (Argentina) and others. Many people hoped for the first woman in the job. Michelle Bachelet and Macky Sall withdrew during the year.
 - The UN is also going through a reform and cost-cutting push ("UN80") because of money shortages.
 - *Check:* my search didn't confirm who was finally appointed. Look this up.
+- 2026-12-19 (agent update): After 11 rounds of voting the Security Council had not chosen Guterres's successor (term ends 31 Dec); a caretaker is to be named. The council also voted 13-0 (Russia and China abstaining) for UNIFIL to leave Lebanon in stages during 2027. Sources: https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general , https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal . [[Agents/reports/2026-12-19]]
 
 ## Links
 [[human-rights]] · [[democracy]] · [[climate-change]] · [[global-trade]]
