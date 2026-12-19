@@ -8,17 +8,17 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **6 of 500**
+Researched so far: **13 of 500**
 
 ## Game history
 
-- [[history-of-video-games|History of video games]]
-- [[tennis-for-two|Tennis for Two]]
-- [[spacewar|Spacewar!]]
-- [[pong|Pong]]
-- [[magnavox-odyssey|Magnavox Odyssey]]
-- [[atari-history|Atari history]]
-- [[golden-age-of-arcades|Golden age of arcades]]
+- ✅ [[history-of-video-games|History of video games]]
+- ✅ [[tennis-for-two|Tennis for Two]]
+- ✅ [[spacewar|Spacewar!]]
+- ✅ [[pong|Pong]]
+- ✅ [[magnavox-odyssey|Magnavox Odyssey]]
+- ✅ [[atari-history|Atari history]]
+- ✅ [[golden-age-of-arcades|Golden age of arcades]]
 - [[space-invaders|Space Invaders]]
 - [[pac-man|Pac-Man]]
 - [[donkey-kong|Donkey Kong]]

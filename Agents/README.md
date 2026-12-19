@@ -17,7 +17,14 @@ Groot (boss)
            ├── GitHub scout    - repos gaining stars fast, and what they do
            ├── Markets scout   - Nasdaq, S&P 500, Dow, Nifty 50, Sensex, movers
            └── Weather scout   - weather alerts, earthquakes, storms, floods
+Groot (boss)
+ └── Research lead    - daily: picks 50 starter pages, runs 6 researchers side by side, checks and stores
+      ├── World researcher (15 pages)   ├── Games researcher (7)
+      ├── Health researcher (7)         ├── History researcher (7)
+      └── Medicine researcher (7)       └── Trading researcher (7)
 ```
+
+The control room is updated after every run of any agent, so it is always live.
 
 ## Daily flow
 1. **Manager** starts the 4 scouts at the same time. Each follows its file in this folder and writes `Agents/<scout>/YYYY-MM-DD.md`.

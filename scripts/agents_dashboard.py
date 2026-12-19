@@ -15,6 +15,13 @@ TEAM = [
     {"agent": "github-trends", "name": "GitHub scout", "role": "Repos gaining stars fast, and what they do", "reports_to": "Manager", "order": 4},
     {"agent": "markets", "name": "Markets scout", "role": "Nasdaq, S&P 500, Dow, Nifty, Sensex and more", "reports_to": "Manager", "order": 5},
     {"agent": "weather", "name": "Weather scout", "role": "Weather alerts, earthquakes, storms, floods", "reports_to": "Manager", "order": 6},
+    {"agent": "research-lead", "name": "Research lead", "role": "Daily research: picks 50 starter pages, runs 6 research agents, checks and stores them", "reports_to": "Groot", "order": 7},
+    {"agent": "research-world", "name": "World researcher", "role": "Fills World Encyclopedia pages (15 a day)", "reports_to": "Research lead", "order": 8},
+    {"agent": "research-games", "name": "Games researcher", "role": "Fills games pages (7 a day)", "reports_to": "Research lead", "order": 9},
+    {"agent": "research-health", "name": "Health researcher", "role": "Fills health pages (7 a day)", "reports_to": "Research lead", "order": 10},
+    {"agent": "research-history", "name": "History researcher", "role": "Fills history pages (7 a day)", "reports_to": "Research lead", "order": 11},
+    {"agent": "research-medicine", "name": "Medicine researcher", "role": "Fills medicine pages (7 a day)", "reports_to": "Research lead", "order": 12},
+    {"agent": "research-trading", "name": "Trading researcher", "role": "Fills trading pages (7 a day)", "reports_to": "Research lead", "order": 13},
 ]
 
 

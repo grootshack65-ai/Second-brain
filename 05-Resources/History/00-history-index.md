@@ -8,17 +8,17 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **6 of 500**
+Researched so far: **13 of 500**
 
 ## Prehistory and ancient world
 
-- [[human-origins-in-africa|Human origins in Africa]]
-- [[stone-tools|Stone tools]]
-- [[discovery-of-fire|Discovery of fire]]
-- [[cave-paintings|Cave paintings]]
-- [[out-of-africa-migration|Out of Africa migration]]
-- [[neanderthals|Neanderthals]]
-- [[denisovans|Denisovans]]
+- ✅ [[human-origins-in-africa|Human origins in Africa]]
+- ✅ [[stone-tools|Stone tools]]
+- ✅ [[discovery-of-fire|Discovery of fire]]
+- ✅ [[cave-paintings|Cave paintings]]
+- ✅ [[out-of-africa-migration|Out of Africa migration]]
+- ✅ [[neanderthals|Neanderthals]]
+- ✅ [[denisovans|Denisovans]]
 - [[last-ice-age|Last Ice Age]]
 - [[neolithic-revolution|Neolithic Revolution]]
 - [[gobekli-tepe|Gobekli Tepe]]

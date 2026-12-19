@@ -8,18 +8,18 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **6 of 522**
+Researched so far: **13 of 522**
 
 ## Nutrition
 
 - ✅ [[nutrition-basics|Nutrition basics]]
-- [[macronutrients|Macronutrients]]
-- [[carbohydrates|Carbohydrates]]
-- [[protein|Protein]]
-- [[fats|Fats]]
-- [[fibre|Fibre]]
-- [[vitamins|Vitamins]]
-- [[minerals|Minerals]]
+- ✅ [[macronutrients|Macronutrients]]
+- ✅ [[carbohydrates|Carbohydrates]]
+- ✅ [[protein|Protein]]
+- ✅ [[fats|Fats]]
+- ✅ [[fibre|Fibre]]
+- ✅ [[vitamins|Vitamins]]
+- ✅ [[minerals|Minerals]]
 - [[iron|Iron]]
 - [[calcium|Calcium]]
 - [[vitamin-d|Vitamin D]]

@@ -1,6 +1,42 @@
 [
   {
     "date": "2026-12-19",
+    "area": "world",
+    "learned": "researched 15 pages: UN says Afghanistan has 48.6M people, Taliban says 37.2M; Tarique Rahman became Bangladesh PM on 17 Feb 2026; Andorra signed an EU association deal in Oct 2026",
+    "notes": 15
+  },
+  {
+    "date": "2026-12-19",
+    "area": "games",
+    "learned": "researched 7 pages: only 53 PDP-1 computers were ever sold; Atari moved its legal home to Luxembourg in July 2026; US arcades took about $8B in 1982",
+    "notes": 7
+  },
+  {
+    "date": "2026-12-19",
+    "area": "health",
+    "learned": "researched 7 pages: Supreme Court told FSSAI on 26 Nov 2026 to bring front-of-pack warning labels; Indian homes eat about 40% less millets than a decade ago; average salt intake is about 11 g a day, over double WHO's 5 g limit",
+    "notes": 7
+  },
+  {
+    "date": "2026-12-19",
+    "area": "history",
+    "learned": "researched 7 pages: oldest known cave art is at least 67,800 years old (Muna, Indonesia); fire-making at Barnham, England, about 400,000 years ago; first Denisovan arm bone found in Yunnan, China (Sep 2026)",
+    "notes": 7
+  },
+  {
+    "date": "2026-12-19",
+    "area": "medicine",
+    "learned": "researched 7 pages: aloe found in Egyptian embalming material for the first time (Oct 2026); 'First, do no harm' isn't in the original oath; China's 2026 rules ban 'side effects unclear' on traditional medicine labels",
+    "notes": 7
+  },
+  {
+    "date": "2026-12-19",
+    "area": "trading",
+    "learned": "researched 7 pages: NSE listed on BSE on 24 Sep 2026; Jio Platforms became India's largest IPO (listed 28 Oct 2026); BSE-listed companies passed \u20b9500 lakh crore on 5 Nov 2026",
+    "notes": 7
+  },
+  {
+    "date": "2026-12-19",
     "area": "trading",
     "learned": "SEBI study: 87.7% of individual F&O traders lost money in FY26 (\u20b991,685 crore in total); options caused 92% of losses",
     "notes": 2

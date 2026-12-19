@@ -8,18 +8,18 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **6 of 503**
+Researched so far: **13 of 503**
 
 ## Market basics
 
 - ✅ [[how-the-stock-market-works|How the stock market works]]
-- [[what-is-a-share|What is a share]]
-- [[stock-exchanges|Stock exchanges]]
-- [[primary-vs-secondary-market|Primary vs secondary market]]
-- [[ipos|IPOs]]
-- [[market-capitalisation|Market capitalisation]]
-- [[large-cap-mid-cap-small-cap|Large cap mid cap small cap]]
-- [[stock-indices|Stock indices]]
+- ✅ [[what-is-a-share|What is a share]]
+- ✅ [[stock-exchanges|Stock exchanges]]
+- ✅ [[primary-vs-secondary-market|Primary vs secondary market]]
+- ✅ [[ipos|IPOs]]
+- ✅ [[market-capitalisation|Market capitalisation]]
+- ✅ [[large-cap-mid-cap-small-cap|Large cap mid cap small cap]]
+- ✅ [[stock-indices|Stock indices]]
 - [[nifty-50|Nifty 50]]
 - [[sensex|Sensex]]
 - [[s-p-500|S&P 500]]

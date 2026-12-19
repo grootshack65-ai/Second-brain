@@ -8,25 +8,25 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **0 of 1006**
+Researched so far: **15 of 1006**
 
 ## Countries
 
-- [[afghanistan|Afghanistan]]
-- [[albania|Albania]]
-- [[algeria|Algeria]]
-- [[andorra|Andorra]]
-- [[angola|Angola]]
-- [[antigua-and-barbuda|Antigua and Barbuda]]
-- [[argentina|Argentina]]
-- [[armenia|Armenia]]
-- [[australia|Australia]]
-- [[austria|Austria]]
-- [[azerbaijan|Azerbaijan]]
-- [[bahamas|Bahamas]]
-- [[bahrain|Bahrain]]
-- [[bangladesh|Bangladesh]]
-- [[barbados|Barbados]]
+- ✅ [[afghanistan|Afghanistan]]
+- ✅ [[albania|Albania]]
+- ✅ [[algeria|Algeria]]
+- ✅ [[andorra|Andorra]]
+- ✅ [[angola|Angola]]
+- ✅ [[antigua-and-barbuda|Antigua and Barbuda]]
+- ✅ [[argentina|Argentina]]
+- ✅ [[armenia|Armenia]]
+- ✅ [[australia|Australia]]
+- ✅ [[austria|Austria]]
+- ✅ [[azerbaijan|Azerbaijan]]
+- ✅ [[bahamas|Bahamas]]
+- ✅ [[bahrain|Bahrain]]
+- ✅ [[bangladesh|Bangladesh]]
+- ✅ [[barbados|Barbados]]
 - [[belarus|Belarus]]
 - [[belgium|Belgium]]
 - [[belize|Belize]]

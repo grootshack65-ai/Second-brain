@@ -10,6 +10,55 @@
   },
   {
     "date": "2026-12-19",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 15,
+    "problems": ""
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 7,
+    "problems": "Demat Oct 2026 file blocked; used Aug 2026 figure"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 7,
+    "problems": ""
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": ""
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 7,
+    "problems": "Denisova 25 result is from a preprint; marked on page"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 7,
+    "problems": ""
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 7,
+    "problems": "GTA VI rating given for the series, not confirmed for VI itself"
+  },
+  {
+    "date": "2026-12-19",
     "agent": "news",
     "status": "partial",
     "items": 12,

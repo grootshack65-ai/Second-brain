@@ -7,6 +7,10 @@ This folder is Groot's second brain. Read `Home.md` first, then `01-Me/profile.m
 - Write plainly. Avoid the usual signs of AI writing (filler intros, "delve", rule-of-three lists, overuse of dashes, fake enthusiasm).
 - For school work, use simple everyday words. Explain any technical word you can't avoid.
 
+## Searching the web
+- Any website or search tool may be used for research.
+- Ask Groot first before opening or collecting anything from a person's personal accounts (their social media profiles, private pages, personal emails or contact details).
+
 ## Keep it live (every session)
 Whenever Claude learns or searches anything for Groot:
 1. Put the new facts in the matching topic note (create one from `Templates/` if none exists) and mark it `status: researched` once it has a full page.
@@ -14,7 +18,8 @@ Whenever Claude learns or searches anything for Groot:
 3. Run `python scripts/progress.py` to refresh `progress.json` and `dashboard-data/`.
 4. Re-upload the files in `dashboard-data/` to the progress dashboard (Claude artifact "Second brain progress", slug `8bb7fa52-0b18-4c63-9a47-f294c6492c7b`) and update each dataset's file link and `updated` time.
 5. Run `python scripts/build_app.py` and update the app (Claude artifact "Second brain", slug `fb923a2a-09c6-4adb-8cde-2aa62844a40b`) with the new `app/vault.json`.
-6. Commit and push to GitHub.
+6. Update the agent control room (Claude artifact "Agent control room", slug `c382509a-ee54-421e-ba3a-7d36d3e6b635`) every time any agent runs: add each run to `Agents/status/runs.json` (and problems to `issues.json`), run `python scripts/agents_dashboard.py`, upload the files in `dashboard-data/agents/` and update each dataset's file link and `updated` time. It should always be live.
+7. Commit and push to GitHub.
 
 ## The app
 `app/index.html` is Groot's own second-brain app: folder tree, search (Ctrl+K), rendered notes with clickable [[links]], backlinks, a link graph and a progress view. It reads `app/vault.json`, which `scripts/build_app.py` makes from the notes. To run it on a computer: `cd app` then `python -m http.server`, and open http://localhost:8000.

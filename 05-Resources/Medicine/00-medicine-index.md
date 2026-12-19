@@ -8,17 +8,17 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **6 of 501**
+Researched so far: **13 of 501**
 
 ## History of medicine
 
-- [[medicine-in-ancient-egypt|Medicine in ancient Egypt]]
-- [[ayurveda|Ayurveda]]
-- [[sushruta-and-the-sushruta-samhita|Sushruta and the Sushruta Samhita]]
-- [[charaka-samhita|Charaka Samhita]]
-- [[traditional-chinese-medicine|Traditional Chinese medicine]]
-- [[hippocrates|Hippocrates]]
-- [[the-hippocratic-oath|The Hippocratic Oath]]
+- ✅ [[medicine-in-ancient-egypt|Medicine in ancient Egypt]]
+- ✅ [[ayurveda|Ayurveda]]
+- ✅ [[sushruta-and-the-sushruta-samhita|Sushruta and the Sushruta Samhita]]
+- ✅ [[charaka-samhita|Charaka Samhita]]
+- ✅ [[traditional-chinese-medicine|Traditional Chinese medicine]]
+- ✅ [[hippocrates|Hippocrates]]
+- ✅ [[the-hippocratic-oath|The Hippocratic Oath]]
 - [[galen|Galen]]
 - [[islamic-golden-age-medicine|Islamic Golden Age medicine]]
 - [[ibn-sina-and-the-canon-of-medicine|Ibn Sina and the Canon of Medicine]]
