@@ -22,8 +22,6 @@ def main():
             quota[k.strip()] = int(v)
     files = {p.stem: p for p in ROOT.rglob("*.md") if ".git" not in p.parts}
     for idx in sorted((ROOT / "05-Resources").glob("*/00-*-index.md")):
-        if idx.stem == "00-world-topics-index":
-            continue
         area = idx.stem[3:].replace("-index", "")
         n_want = quota.get(area, want)
         lines = idx.read_text(encoding="utf-8").splitlines()

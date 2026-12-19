@@ -26,6 +26,8 @@ Groot (boss)
 
 The control room is updated after every run of any agent, so it is always live.
 
+**Status (19 Dec 2026):** the daily team briefing above is paused, so usage goes to filling the second brain. The only daily brief is from the **GitHub gem hunter** (`github-gems.md`), which reports straight to Groot every day at 4 PM.
+
 ## Daily flow
 1. **Manager** starts the 4 scouts at the same time. Each follows its file in this folder and writes `Agents/<scout>/YYYY-MM-DD.md`.
 2. **Manager** checks each scout's file against `manager.md`. If one failed or is thin, it re-runs that scout once with the problem spelled out, and logs the problem and the fix.

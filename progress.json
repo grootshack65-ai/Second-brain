@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-19",
   "totals": {
-    "topics": 3579,
+    "topics": 4029,
     "researched": 130,
     "words": 47013,
     "personal_notes": 9,
@@ -10,7 +10,7 @@
   "areas": [
     {
       "area": "World Topics",
-      "total": 50,
+      "total": 500,
       "researched": 50,
       "words": 16099
     },
@@ -57,6 +57,60 @@
       "section": "All",
       "total": 50,
       "researched": 50
+    },
+    {
+      "area": "World Topics",
+      "section": "Big ideas in society",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "Big questions and mysteries",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "Careers and the future of jobs",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "Future and emerging tech",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "Global challenges",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "How the world works",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "Media and the internet society",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "Regions and world affairs",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "World Topics",
+      "section": "World institutions and agreements",
+      "total": 50,
+      "researched": 0
     },
     {
       "area": "Trading Stocks",
