@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **30 of 1006**
+Researched so far: **40 of 1006**
 
 ## Countries
 
@@ -42,16 +42,16 @@ Researched so far: **30 of 1006**
 - ✅ [[burundi|Burundi]]
 - ✅ [[cabo-verde|Cabo Verde]]
 - ✅ [[cambodia|Cambodia]]
-- [[cameroon|Cameroon]]
-- [[canada|Canada]]
-- [[central-african-republic|Central African Republic]]
-- [[chad|Chad]]
-- [[chile|Chile]]
-- [[china|China]]
-- [[colombia|Colombia]]
-- [[comoros|Comoros]]
-- [[democratic-republic-of-the-congo|Democratic Republic of the Congo]]
-- [[republic-of-the-congo|Republic of the Congo]]
+- ✅ [[cameroon|Cameroon]]
+- ✅ [[canada|Canada]]
+- ✅ [[central-african-republic|Central African Republic]]
+- ✅ [[chad|Chad]]
+- ✅ [[chile|Chile]]
+- ✅ [[china|China]]
+- ✅ [[colombia|Colombia]]
+- ✅ [[comoros|Comoros]]
+- ✅ [[democratic-republic-of-the-congo|Democratic Republic of the Congo]]
+- ✅ [[republic-of-the-congo|Republic of the Congo]]
 - [[costa-rica|Costa Rica]]
 - [[cote-d-ivoire|Cote d'Ivoire]]
 - [[croatia|Croatia]]

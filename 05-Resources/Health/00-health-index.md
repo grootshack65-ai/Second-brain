@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **20 of 522**
+Researched so far: **26 of 522**
 
 ## Nutrition
 
@@ -28,12 +28,12 @@ Researched so far: **20 of 522**
 - ✅ [[zinc|Zinc]]
 - ✅ [[hydration|Hydration]]
 - ✅ [[balanced-meals|Balanced meals]]
-- [[indian-thali-and-nutrition|Indian thali and nutrition]]
-- [[breakfast|Breakfast]]
-- [[healthy-snacks|Healthy snacks]]
-- [[fruits-and-vegetables|Fruits and vegetables]]
-- [[whole-grains|Whole grains]]
-- [[millets|Millets]]
+- ✅ [[indian-thali-and-nutrition|Indian thali and nutrition]]
+- ✅ [[breakfast|Breakfast]]
+- ✅ [[healthy-snacks|Healthy snacks]]
+- ✅ [[fruits-and-vegetables|Fruits and vegetables]]
+- ✅ [[whole-grains|Whole grains]]
+- ✅ [[millets|Millets]]
 - [[pulses-and-lentils|Pulses and lentils]]
 - [[dairy|Dairy]]
 - [[eggs|Eggs]]

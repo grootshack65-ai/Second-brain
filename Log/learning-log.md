@@ -1,6 +1,6 @@
 ---
 type: log
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Learning log
@@ -8,6 +8,13 @@ updated: 2026-12-19
 Every session where we learn or search something gets an entry here. Newest first. Format: `- YYYY-MM-DD | area | what was learned | notes changed`
 
 ## Entries
+- 2026-12-20 | world | researched 10 pages: Colombia's Abelardo de la Espriella won by under 1 point in June 2026; Modi and Carney concluded an India-Canada trade deal on 11-12 Dec 2026; Kabila openly allied with M23 in Oct 2026 | [[cameroon]], [[canada]], [[central-african-republic]], [[chad]], [[chile]], [[china]], [[colombia]], [[comoros]], [[democratic-republic-of-the-congo]], [[republic-of-the-congo]]
+- 2026-12-20 | world-topics | researched 10 pages: SOFI 2026 says more hungry people now live in Africa than Asia; UNHCR counted 117.8M displaced at end-2025, the first fall in years; NFHS-6 puts India's child marriage rate at 20.1% | [[climate-migration]], [[refugee-crises]], [[global-hunger]], [[plastic-pollution-crisis]], [[air-pollution-crisis]], [[energy-poverty]], [[housing-crisis]], [[homelessness]], [[child-marriage]], [[gender-equality]]
+- 2026-12-20 | games | researched 6 pages: Super Mario Galaxy Movie passed $1B in 2026; Ocarina of Time remake sold 5.2M in 4 days (Nov 2026); Dog Artiaga won his third Classic Tetris title | [[super-mario-bros]], [[the-legend-of-zelda-origins]], [[tetris-history]], [[game-boy-history]], [[console-wars-1990s]], [[sega-vs-nintendo]]
+- 2026-12-20 | health | researched 6 pages: Crisil veg thali cost Rs 31.4 in Nov 2026, up 11%; Supreme Court ordered FSSAI warning labels on 26 Nov 2026; Britannia fined over a "100% whole wheat" claim | [[indian-thali-and-nutrition]], [[breakfast]], [[healthy-snacks]], [[fruits-and-vegetables]], [[whole-grains]], [[millets]]
+- 2026-12-20 | history | researched 6 pages: Sahura's real burial chamber found at Abusir in Dec 2026; Grand Egyptian Museum drew over 5M visitors in its first year; Ashurbanipal stele found at Nineveh in June 2026 | [[babylon]], [[hammurabi-s-code]], [[assyrian-empire]], [[ancient-egypt]], [[the-pharaohs]], [[the-pyramids]]
+- 2026-12-20 | medicine | researched 6 pages: Vesalius Museum opened in Leuven in Dec 2026; Jenner's Temple of Vaccinia reopened in May 2026; India's last smallpox case was in Assam on 24 May 1975 | [[andreas-vesalius]], [[william-harvey-and-circulation]], [[invention-of-the-microscope]], [[antonie-van-leeuwenhoek]], [[history-of-smallpox]], [[edward-jenner]]
+- 2026-12-20 | trading | researched 6 pages: NSE pre-open order entry now closes at a random time between 9:08 and 9:10 (since Sep 2026); NSE raised tick sizes for costly shares in Apr 2025; BSE's share of F&O value rose to 44% | [[pre-open-session]], [[order-book]], [[bid-and-ask]], [[spread]], [[liquidity]], [[trading-volume]]
 - 2026-12-19 | github | Bob (3D engine for AI agents), keytremor (MacBook motion sensor guesses typing), Rustyard (Rust app store) | [[2026-12-19]]
 - 2026-12-19 | world | researched 15 pages: Lula won a fourth term on 25 Oct 2026; Belgium PM De Wever resigned on 12 Dec 2026 over budget cuts; Bulgaria adopted the euro on 1 Jan 2026 | [[belarus]], [[belgium]], [[belize]], [[benin]], [[bhutan]], [[bolivia]], [[bosnia-and-herzegovina]], [[botswana]], [[brazil]], [[brunei]], [[bulgaria]], [[burkina-faso]], [[burundi]], [[cabo-verde]], [[cambodia]]
 - 2026-12-19 | games | researched 7 pages: Nintendo sold 26.35M Switch 2 consoles by 30 Sep 2026; Tim Sweeney compared today's market to the 1983 crash; Donkey Kong turned 45 on 9 Jul 2026 | [[space-invaders]], [[pac-man]], [[donkey-kong]], [[video-game-crash-of-1983]], [[home-computers-and-gaming]], [[zx-spectrum-and-commodore-64]], [[rise-of-nintendo]]

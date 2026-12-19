@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **20 of 500**
+Researched so far: **26 of 500**
 
 ## Game history
 
@@ -26,12 +26,12 @@ Researched so far: **20 of 500**
 - ✅ [[home-computers-and-gaming|Home computers and gaming]]
 - ✅ [[zx-spectrum-and-commodore-64|ZX Spectrum and Commodore 64]]
 - ✅ [[rise-of-nintendo|Rise of Nintendo]]
-- [[super-mario-bros|Super Mario Bros.]]
-- [[the-legend-of-zelda-origins|The Legend of Zelda origins]]
-- [[tetris-history|Tetris history]]
-- [[game-boy-history|Game Boy history]]
-- [[console-wars-1990s|Console wars 1990s]]
-- [[sega-vs-nintendo|Sega vs Nintendo]]
+- ✅ [[super-mario-bros|Super Mario Bros.]]
+- ✅ [[the-legend-of-zelda-origins|The Legend of Zelda origins]]
+- ✅ [[tetris-history|Tetris history]]
+- ✅ [[game-boy-history|Game Boy history]]
+- ✅ [[console-wars-1990s|Console wars 1990s]]
+- ✅ [[sega-vs-nintendo|Sega vs Nintendo]]
 - [[sonic-the-hedgehog-origins|Sonic the Hedgehog origins]]
 - [[rise-of-3d-games|Rise of 3D games]]
 - [[doom|Doom]]

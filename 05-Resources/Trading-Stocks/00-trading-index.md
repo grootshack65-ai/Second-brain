@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **20 of 503**
+Researched so far: **26 of 503**
 
 ## Market basics
 
@@ -27,12 +27,12 @@ Researched so far: **20 of 503**
 - ✅ [[dow-jones-industrial-average|Dow Jones Industrial Average]]
 - ✅ [[bull-and-bear-markets|Bull and bear markets]]
 - ✅ [[market-hours-and-sessions|Market hours and sessions]]
-- [[pre-open-session|Pre-open session]]
-- [[order-book|Order book]]
-- [[bid-and-ask|Bid and ask]]
-- [[spread|Spread]]
-- [[liquidity|Liquidity]]
-- [[trading-volume|Trading volume]]
+- ✅ [[pre-open-session|Pre-open session]]
+- ✅ [[order-book|Order book]]
+- ✅ [[bid-and-ask|Bid and ask]]
+- ✅ [[spread|Spread]]
+- ✅ [[liquidity|Liquidity]]
+- ✅ [[trading-volume|Trading volume]]
 - [[market-orders|Market orders]]
 - [[limit-orders|Limit orders]]
 - [[stop-loss-orders|Stop-loss orders]]

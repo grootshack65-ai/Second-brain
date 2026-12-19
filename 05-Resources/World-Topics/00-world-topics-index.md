@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **50 of 500**
+Researched so far: **60 of 500**
 
 ## Core topics
 
@@ -65,16 +65,16 @@ Researched so far: **50 of 500**
 
 ## Global challenges
 
-- [[climate-migration|Climate migration]]
-- [[refugee-crises|Refugee crises]]
-- [[global-hunger|Global hunger]]
-- [[plastic-pollution-crisis|Plastic pollution crisis]]
-- [[air-pollution-crisis|Air pollution crisis]]
-- [[energy-poverty|Energy poverty]]
-- [[housing-crisis|Housing crisis]]
-- [[homelessness|Homelessness]]
-- [[child-marriage|Child marriage]]
-- [[gender-equality|Gender equality]]
+- ✅ [[climate-migration|Climate migration]]
+- ✅ [[refugee-crises|Refugee crises]]
+- ✅ [[global-hunger|Global hunger]]
+- ✅ [[plastic-pollution-crisis|Plastic pollution crisis]]
+- ✅ [[air-pollution-crisis|Air pollution crisis]]
+- ✅ [[energy-poverty|Energy poverty]]
+- ✅ [[housing-crisis|Housing crisis]]
+- ✅ [[homelessness|Homelessness]]
+- ✅ [[child-marriage|Child marriage]]
+- ✅ [[gender-equality|Gender equality]]
 - [[racism-and-discrimination|Racism and discrimination]]
 - [[human-trafficking|Human trafficking]]
 - [[modern-slavery|Modern slavery]]

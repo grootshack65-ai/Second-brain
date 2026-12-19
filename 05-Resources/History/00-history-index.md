@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **20 of 500**
+Researched so far: **26 of 500**
 
 ## Prehistory and ancient world
 
@@ -26,12 +26,12 @@ Researched so far: **20 of 500**
 - ✅ [[mesopotamia|Mesopotamia]]
 - ✅ [[sumer|Sumer]]
 - ✅ [[akkadian-empire|Akkadian Empire]]
-- [[babylon|Babylon]]
-- [[hammurabi-s-code|Hammurabi's Code]]
-- [[assyrian-empire|Assyrian Empire]]
-- [[ancient-egypt|Ancient Egypt]]
-- [[the-pharaohs|The pharaohs]]
-- [[the-pyramids|The pyramids]]
+- ✅ [[babylon|Babylon]]
+- ✅ [[hammurabi-s-code|Hammurabi's Code]]
+- ✅ [[assyrian-empire|Assyrian Empire]]
+- ✅ [[ancient-egypt|Ancient Egypt]]
+- ✅ [[the-pharaohs|The pharaohs]]
+- ✅ [[the-pyramids|The pyramids]]
 - [[tutankhamun|Tutankhamun]]
 - [[hieroglyphs-and-the-rosetta-stone|Hieroglyphs and the Rosetta Stone]]
 - [[indus-valley-civilisation|Indus Valley Civilisation]]

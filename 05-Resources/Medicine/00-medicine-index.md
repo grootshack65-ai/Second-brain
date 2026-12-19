@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **20 of 501**
+Researched so far: **26 of 501**
 
 ## History of medicine
 
@@ -26,12 +26,12 @@ Researched so far: **20 of 501**
 - ✅ [[medieval-hospitals|Medieval hospitals]]
 - ✅ [[the-four-humours-theory|The four humours theory]]
 - ✅ [[barber-surgeons|Barber surgeons]]
-- [[andreas-vesalius|Andreas Vesalius]]
-- [[william-harvey-and-circulation|William Harvey and circulation]]
-- [[invention-of-the-microscope|Invention of the microscope]]
-- [[antonie-van-leeuwenhoek|Antonie van Leeuwenhoek]]
-- [[history-of-smallpox|History of smallpox]]
-- [[edward-jenner|Edward Jenner]]
+- ✅ [[andreas-vesalius|Andreas Vesalius]]
+- ✅ [[william-harvey-and-circulation|William Harvey and circulation]]
+- ✅ [[invention-of-the-microscope|Invention of the microscope]]
+- ✅ [[antonie-van-leeuwenhoek|Antonie van Leeuwenhoek]]
+- ✅ [[history-of-smallpox|History of smallpox]]
+- ✅ [[edward-jenner|Edward Jenner]]
 - [[history-of-anaesthesia|History of anaesthesia]]
 - [[florence-nightingale|Florence Nightingale]]
 - [[mary-seacole|Mary Seacole]]
