@@ -1,54 +1,54 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "totals": {
     "topics": 4029,
-    "researched": 180,
-    "words": 73104,
+    "researched": 230,
+    "words": 100509,
     "personal_notes": 9,
-    "log_entries": 29
+    "log_entries": 37
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 50,
-      "words": 16099
+      "researched": 60,
+      "words": 21876
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 20,
-      "words": 8490
+      "researched": 26,
+      "words": 11783
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 20,
-      "words": 8813
+      "researched": 26,
+      "words": 12107
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 20,
-      "words": 8175
+      "researched": 26,
+      "words": 11547
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 20,
-      "words": 8623
+      "researched": 26,
+      "words": 11674
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 20,
-      "words": 9123
+      "researched": 26,
+      "words": 12215
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 30,
-      "words": 13781
+      "researched": 40,
+      "words": 19307
     }
   ],
   "sections": [
@@ -86,7 +86,7 @@
       "area": "World Topics",
       "section": "Global challenges",
       "total": 50,
-      "researched": 0
+      "researched": 10
     },
     {
       "area": "World Topics",
@@ -146,7 +146,7 @@
       "area": "Trading Stocks",
       "section": "Market basics",
       "total": 50,
-      "researched": 16
+      "researched": 22
     },
     {
       "area": "Trading Stocks",
@@ -182,7 +182,7 @@
       "area": "Medicine",
       "section": "History of medicine",
       "total": 50,
-      "researched": 15
+      "researched": 21
     },
     {
       "area": "Medicine",
@@ -278,7 +278,7 @@
       "area": "Health",
       "section": "Nutrition",
       "total": 50,
-      "researched": 16
+      "researched": 22
     },
     {
       "area": "Health",
@@ -338,7 +338,7 @@
       "area": "Games",
       "section": "Game history",
       "total": 50,
-      "researched": 14
+      "researched": 20
     },
     {
       "area": "Games",
@@ -410,7 +410,7 @@
       "area": "History",
       "section": "Prehistory and ancient world",
       "total": 50,
-      "researched": 14
+      "researched": 20
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 30
+      "researched": 40
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,54 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-20",
+      "area": "world",
+      "learned": "researched 10 pages: Colombia's Abelardo de la Espriella won by under 1 point in June 2026; Modi and Carney concluded an India-Canada trade deal on 11-12 Dec 2026; Kabila openly allied with M23 in Oct 2026",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "world-topics",
+      "learned": "researched 10 pages: SOFI 2026 says more hungry people now live in Africa than Asia; UNHCR counted 117.8M displaced at end-2025, the first fall in years; NFHS-6 puts India's child marriage rate at 20.1%",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "games",
+      "learned": "researched 6 pages: Super Mario Galaxy Movie passed $1B in 2026; Ocarina of Time remake sold 5.2M in 4 days (Nov 2026); Dog Artiaga won his third Classic Tetris title",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "health",
+      "learned": "researched 6 pages: Crisil veg thali cost Rs 31.4 in Nov 2026, up 11%; Supreme Court ordered FSSAI warning labels on 26 Nov 2026; Britannia fined over a \"100% whole wheat\" claim",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "history",
+      "learned": "researched 6 pages: Sahura's real burial chamber found at Abusir in Dec 2026; Grand Egyptian Museum drew over 5M visitors in its first year; Ashurbanipal stele found at Nineveh in June 2026",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "medicine",
+      "learned": "researched 6 pages: Vesalius Museum opened in Leuven in Dec 2026; Jenner's Temple of Vaccinia reopened in May 2026; India's last smallpox case was in Assam on 24 May 1975",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "trading",
+      "learned": "researched 6 pages: NSE pre-open order entry now closes at a random time between 9:08 and 9:10 (since Sep 2026); NSE raised tick sizes for costly shares in Apr 2025; BSE's share of F&O value rose to 44%",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-19",
+      "area": "github",
+      "learned": "Bob (3D engine for AI agents), keytremor (MacBook motion sensor guesses typing), Rustyard (Rust app store)",
+      "notes": 1
+    },
     {
       "date": "2026-12-19",
       "area": "world",
@@ -662,7 +710,11 @@
     },
     {
       "date": "2026-12-19",
-      "entries": 22
+      "entries": 23
+    },
+    {
+      "date": "2026-12-20",
+      "entries": 7
     }
   ]
 }

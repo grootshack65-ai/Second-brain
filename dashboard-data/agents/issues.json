@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-20",
+    "agent": "research-world-topics",
+    "problem": "Two pages cited personal LinkedIn posts (child-marriage, and liquidity in trading), which need Groot's OK",
+    "fix": "Lead removed both; liquidity date now sourced to Mint, child-marriage figure still backed by UNFPA India",
+    "fixed": true
+  },
+  {
     "date": "2026-12-19",
     "agent": "weather",
     "problem": "USGS and GDACS feeds blocked (proxy 403, WebFetch permission timed out); M5+ quake list had only 3 entries and GDACS colour levels were unconfirmed",

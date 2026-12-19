@@ -159,5 +159,61 @@
     "sources": 9,
     "problems": 3,
     "note": "First run; growth is average since creation. Trending page blocked, per-repo API not allowed, READMEs from stored copies."
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "One India link (CAR) unconfirmed, left general; two facts cite MEA official Facebook page"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "Some India figures from secondary sites; one personal LinkedIn source removed by lead"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Pages slightly over 450 words; origin history cited to reference pages"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": ""
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Two unsourced names removed by lead; two facts rest on article titles only"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Pages slightly over 450 words"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "One personal LinkedIn source swapped for Mint; one unconfirmed date removed"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "Checked all 50 pages; removed 2 personal-account sources"
   }
 ]

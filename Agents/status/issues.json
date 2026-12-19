@@ -96,5 +96,12 @@
     "problem": "WebFetch returned stored copies of README pages a few days old",
     "fix": "",
     "fixed": false
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world-topics",
+    "problem": "Two pages cited personal LinkedIn posts (child-marriage, and liquidity in trading), which need Groot's OK",
+    "fix": "Lead removed both; liquidity date now sourced to Mint, child-marriage figure still backed by UNFPA India",
+    "fixed": true
   }
 ]
