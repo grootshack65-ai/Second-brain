@@ -144,6 +144,15 @@
   },
   {
     "date": "2026-12-19",
+    "agent": "github-gems",
+    "status": "partial",
+    "items": 8,
+    "sources": 9,
+    "problems": 3,
+    "note": "First run; growth is average since creation. Trending page blocked, per-repo API not allowed, READMEs from stored copies."
+  },
+  {
+    "date": "2026-12-19",
     "agent": "admin",
     "status": "partial",
     "items": 5,

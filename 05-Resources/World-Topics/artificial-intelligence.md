@@ -31,6 +31,7 @@ People imagined thinking machines for centuries, but AI as a real field began af
 - New flagship models this year included OpenAI's GPT-6 Astra and Google's Gemini 4 Argon.
 - Anthropic released its most powerful Mythos-class models in June 2026. Access was paused for a few weeks because of US export rules, then restored on 1 July.
 - More EU AI Act rules started applying in December 2026.
+- 2026-12-19: New GitHub projects are being built for AI agents to use, like Bob (3D models from scripts) and DroidPod (lets an agent use a real Android phone). See [[2026-12-19]].
 - AI is now strong enough at maths that a research group claimed an AI system proved an old geometry problem (not yet checked by others).
 - Big worries: jobs, cheating at school, fake images and videos, security, and how much electricity data centres use.
 - 2026-12-19 (agent update): On GitHub, AI agents that see your screen and click for you are the fastest-growing kind of project (freefall, opensky). Anthropic released Rattle, a research language for proving code correct, which passed 12,000 stars in under two days. Sources: https://github.com/walidboulanouar/freefall , https://github.com/anthropics/rattle . [[Agents/reports/2026-12-19]]

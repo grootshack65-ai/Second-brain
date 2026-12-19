@@ -150,5 +150,14 @@
     "status": "ok",
     "items": 50,
     "problems": "First attempt hit the 5-hour usage limit; reran after reset"
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "github-gems",
+    "status": "partial",
+    "items": 8,
+    "sources": 9,
+    "problems": 3,
+    "note": "First run; growth is average since creation. Trending page blocked, per-repo API not allowed, READMEs from stored copies."
   }
 ]

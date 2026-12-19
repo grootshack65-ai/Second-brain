@@ -28,6 +28,7 @@ Early computers were shared by trusted researchers, so nobody thought much about
 - Hackers have increasingly gone after water and power systems in Europe and the US.
 - Late 2026 saw a run of attacks, data leaks and outages, including two attacks in one week that made Woolworths, Australia's largest supermarket chain, stop online shopping.
 - Most big breaches still start with simple mistakes: weak passwords, phishing, and updates that weren't installed.
+- 2026-12-19: A new research project, keytremor, showed a MacBook's motion sensor can guess typed letters with no permission pop-up. See [[2026-12-19]].
 
 ## Words to know
 - **Malware** - harmful software. **Ransomware** - malware that locks your files and demands money.

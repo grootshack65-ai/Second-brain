@@ -8,6 +8,7 @@ updated: 2026-12-19
 Every session where we learn or search something gets an entry here. Newest first. Format: `- YYYY-MM-DD | area | what was learned | notes changed`
 
 ## Entries
+- 2026-12-19 | github | Bob (3D engine for AI agents), keytremor (MacBook motion sensor guesses typing), Rustyard (Rust app store) | [[2026-12-19]]
 - 2026-12-19 | world | researched 15 pages: Lula won a fourth term on 25 Oct 2026; Belgium PM De Wever resigned on 12 Dec 2026 over budget cuts; Bulgaria adopted the euro on 1 Jan 2026 | [[belarus]], [[belgium]], [[belize]], [[benin]], [[bhutan]], [[bolivia]], [[bosnia-and-herzegovina]], [[botswana]], [[brazil]], [[brunei]], [[bulgaria]], [[burkina-faso]], [[burundi]], [[cabo-verde]], [[cambodia]]
 - 2026-12-19 | games | researched 7 pages: Nintendo sold 26.35M Switch 2 consoles by 30 Sep 2026; Tim Sweeney compared today's market to the 1983 crash; Donkey Kong turned 45 on 9 Jul 2026 | [[space-invaders]], [[pac-man]], [[donkey-kong]], [[video-game-crash-of-1983]], [[home-computers-and-gaming]], [[zx-spectrum-and-commodore-64]], [[rise-of-nintendo]]
 - 2026-12-19 | health | researched 7 pages: ICMR's SAMPADA survey (Nov 2026) found anaemia in 46% of girls aged 10-19; about two-thirds of teens low in B12; goitre in schoolchildren fell from 23.5% (2003) to 10.3% (2024-25) | [[iron]], [[calcium]], [[vitamin-d]], [[vitamin-b12]], [[iodine]], [[zinc]], [[balanced-meals]]

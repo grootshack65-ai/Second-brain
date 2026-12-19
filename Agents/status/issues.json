@@ -75,5 +75,26 @@
     "problem": "Some country background and India-link facts have no source link",
     "fix": "Check and add sources on a later pass",
     "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "github-gems",
+    "problem": "github.com/trending blocked (403); could not check trending top 25",
+    "fix": "",
+    "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "github-gems",
+    "problem": "Per-repo GitHub API calls (contributors, commits) not allowed in this session",
+    "fix": "",
+    "fixed": false
+  },
+  {
+    "date": "2026-12-19",
+    "agent": "github-gems",
+    "problem": "WebFetch returned stored copies of README pages a few days old",
+    "fix": "",
+    "fixed": false
   }
 ]
