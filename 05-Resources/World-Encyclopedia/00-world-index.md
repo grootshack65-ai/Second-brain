@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **15 of 1006**
+Researched so far: **30 of 1006**
 
 ## Countries
 
@@ -27,21 +27,21 @@ Researched so far: **15 of 1006**
 - ✅ [[bahrain|Bahrain]]
 - ✅ [[bangladesh|Bangladesh]]
 - ✅ [[barbados|Barbados]]
-- [[belarus|Belarus]]
-- [[belgium|Belgium]]
-- [[belize|Belize]]
-- [[benin|Benin]]
-- [[bhutan|Bhutan]]
-- [[bolivia|Bolivia]]
-- [[bosnia-and-herzegovina|Bosnia and Herzegovina]]
-- [[botswana|Botswana]]
-- [[brazil|Brazil]]
-- [[brunei|Brunei]]
-- [[bulgaria|Bulgaria]]
-- [[burkina-faso|Burkina Faso]]
-- [[burundi|Burundi]]
-- [[cabo-verde|Cabo Verde]]
-- [[cambodia|Cambodia]]
+- ✅ [[belarus|Belarus]]
+- ✅ [[belgium|Belgium]]
+- ✅ [[belize|Belize]]
+- ✅ [[benin|Benin]]
+- ✅ [[bhutan|Bhutan]]
+- ✅ [[bolivia|Bolivia]]
+- ✅ [[bosnia-and-herzegovina|Bosnia and Herzegovina]]
+- ✅ [[botswana|Botswana]]
+- ✅ [[brazil|Brazil]]
+- ✅ [[brunei|Brunei]]
+- ✅ [[bulgaria|Bulgaria]]
+- ✅ [[burkina-faso|Burkina Faso]]
+- ✅ [[burundi|Burundi]]
+- ✅ [[cabo-verde|Cabo Verde]]
+- ✅ [[cambodia|Cambodia]]
 - [[cameroon|Cameroon]]
 - [[canada|Canada]]
 - [[central-african-republic|Central African Republic]]

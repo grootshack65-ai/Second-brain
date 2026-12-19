@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **13 of 500**
+Researched so far: **20 of 500**
 
 ## Prehistory and ancient world
 
@@ -19,13 +19,13 @@ Researched so far: **13 of 500**
 - ✅ [[out-of-africa-migration|Out of Africa migration]]
 - ✅ [[neanderthals|Neanderthals]]
 - ✅ [[denisovans|Denisovans]]
-- [[last-ice-age|Last Ice Age]]
-- [[neolithic-revolution|Neolithic Revolution]]
-- [[gobekli-tepe|Gobekli Tepe]]
-- [[catalhoyuk|Catalhoyuk]]
-- [[mesopotamia|Mesopotamia]]
-- [[sumer|Sumer]]
-- [[akkadian-empire|Akkadian Empire]]
+- ✅ [[last-ice-age|Last Ice Age]]
+- ✅ [[neolithic-revolution|Neolithic Revolution]]
+- ✅ [[gobekli-tepe|Gobekli Tepe]]
+- ✅ [[catalhoyuk|Catalhoyuk]]
+- ✅ [[mesopotamia|Mesopotamia]]
+- ✅ [[sumer|Sumer]]
+- ✅ [[akkadian-empire|Akkadian Empire]]
 - [[babylon|Babylon]]
 - [[hammurabi-s-code|Hammurabi's Code]]
 - [[assyrian-empire|Assyrian Empire]]

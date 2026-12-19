@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **13 of 501**
+Researched so far: **20 of 501**
 
 ## History of medicine
 
@@ -19,13 +19,13 @@ Researched so far: **13 of 501**
 - ✅ [[traditional-chinese-medicine|Traditional Chinese medicine]]
 - ✅ [[hippocrates|Hippocrates]]
 - ✅ [[the-hippocratic-oath|The Hippocratic Oath]]
-- [[galen|Galen]]
-- [[islamic-golden-age-medicine|Islamic Golden Age medicine]]
-- [[ibn-sina-and-the-canon-of-medicine|Ibn Sina and the Canon of Medicine]]
-- [[al-razi|Al-Razi]]
-- [[medieval-hospitals|Medieval hospitals]]
-- [[the-four-humours-theory|The four humours theory]]
-- [[barber-surgeons|Barber surgeons]]
+- ✅ [[galen|Galen]]
+- ✅ [[islamic-golden-age-medicine|Islamic Golden Age medicine]]
+- ✅ [[ibn-sina-and-the-canon-of-medicine|Ibn Sina and the Canon of Medicine]]
+- ✅ [[al-razi|Al-Razi]]
+- ✅ [[medieval-hospitals|Medieval hospitals]]
+- ✅ [[the-four-humours-theory|The four humours theory]]
+- ✅ [[barber-surgeons|Barber surgeons]]
 - [[andreas-vesalius|Andreas Vesalius]]
 - [[william-harvey-and-circulation|William Harvey and circulation]]
 - [[invention-of-the-microscope|Invention of the microscope]]

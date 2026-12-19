@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **13 of 522**
+Researched so far: **20 of 522**
 
 ## Nutrition
 
@@ -20,14 +20,14 @@ Researched so far: **13 of 522**
 - ✅ [[fibre|Fibre]]
 - ✅ [[vitamins|Vitamins]]
 - ✅ [[minerals|Minerals]]
-- [[iron|Iron]]
-- [[calcium|Calcium]]
-- [[vitamin-d|Vitamin D]]
-- [[vitamin-b12|Vitamin B12]]
-- [[iodine|Iodine]]
-- [[zinc|Zinc]]
+- ✅ [[iron|Iron]]
+- ✅ [[calcium|Calcium]]
+- ✅ [[vitamin-d|Vitamin D]]
+- ✅ [[vitamin-b12|Vitamin B12]]
+- ✅ [[iodine|Iodine]]
+- ✅ [[zinc|Zinc]]
 - ✅ [[hydration|Hydration]]
-- [[balanced-meals|Balanced meals]]
+- ✅ [[balanced-meals|Balanced meals]]
 - [[indian-thali-and-nutrition|Indian thali and nutrition]]
 - [[breakfast|Breakfast]]
 - [[healthy-snacks|Healthy snacks]]

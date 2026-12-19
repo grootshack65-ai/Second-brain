@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **13 of 500**
+Researched so far: **20 of 500**
 
 ## Game history
 
@@ -19,13 +19,13 @@ Researched so far: **13 of 500**
 - ✅ [[magnavox-odyssey|Magnavox Odyssey]]
 - ✅ [[atari-history|Atari history]]
 - ✅ [[golden-age-of-arcades|Golden age of arcades]]
-- [[space-invaders|Space Invaders]]
-- [[pac-man|Pac-Man]]
-- [[donkey-kong|Donkey Kong]]
-- [[video-game-crash-of-1983|Video game crash of 1983]]
-- [[home-computers-and-gaming|Home computers and gaming]]
-- [[zx-spectrum-and-commodore-64|ZX Spectrum and Commodore 64]]
-- [[rise-of-nintendo|Rise of Nintendo]]
+- ✅ [[space-invaders|Space Invaders]]
+- ✅ [[pac-man|Pac-Man]]
+- ✅ [[donkey-kong|Donkey Kong]]
+- ✅ [[video-game-crash-of-1983|Video game crash of 1983]]
+- ✅ [[home-computers-and-gaming|Home computers and gaming]]
+- ✅ [[zx-spectrum-and-commodore-64|ZX Spectrum and Commodore 64]]
+- ✅ [[rise-of-nintendo|Rise of Nintendo]]
 - [[super-mario-bros|Super Mario Bros.]]
 - [[the-legend-of-zelda-origins|The Legend of Zelda origins]]
 - [[tetris-history|Tetris history]]

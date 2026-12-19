@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **13 of 503**
+Researched so far: **20 of 503**
 
 ## Market basics
 
@@ -20,13 +20,13 @@ Researched so far: **13 of 503**
 - ✅ [[market-capitalisation|Market capitalisation]]
 - ✅ [[large-cap-mid-cap-small-cap|Large cap mid cap small cap]]
 - ✅ [[stock-indices|Stock indices]]
-- [[nifty-50|Nifty 50]]
-- [[sensex|Sensex]]
-- [[s-p-500|S&P 500]]
-- [[nasdaq-composite|Nasdaq Composite]]
-- [[dow-jones-industrial-average|Dow Jones Industrial Average]]
-- [[bull-and-bear-markets|Bull and bear markets]]
-- [[market-hours-and-sessions|Market hours and sessions]]
+- ✅ [[nifty-50|Nifty 50]]
+- ✅ [[sensex|Sensex]]
+- ✅ [[s-p-500|S&P 500]]
+- ✅ [[nasdaq-composite|Nasdaq Composite]]
+- ✅ [[dow-jones-industrial-average|Dow Jones Industrial Average]]
+- ✅ [[bull-and-bear-markets|Bull and bear markets]]
+- ✅ [[market-hours-and-sessions|Market hours and sessions]]
 - [[pre-open-session|Pre-open session]]
 - [[order-book|Order book]]
 - [[bid-and-ask|Bid and ask]]
