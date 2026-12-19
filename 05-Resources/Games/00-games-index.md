@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **26 of 500**
+Researched so far: **32 of 500**
 
 ## Game history
 
@@ -32,12 +32,12 @@ Researched so far: **26 of 500**
 - ✅ [[game-boy-history|Game Boy history]]
 - ✅ [[console-wars-1990s|Console wars 1990s]]
 - ✅ [[sega-vs-nintendo|Sega vs Nintendo]]
-- [[sonic-the-hedgehog-origins|Sonic the Hedgehog origins]]
-- [[rise-of-3d-games|Rise of 3D games]]
-- [[doom|Doom]]
-- [[quake|Quake]]
-- [[rise-of-playstation|Rise of PlayStation]]
-- [[nintendo-64|Nintendo 64]]
+- ✅ [[sonic-the-hedgehog-origins|Sonic the Hedgehog origins]]
+- ✅ [[rise-of-3d-games|Rise of 3D games]]
+- ✅ [[doom|Doom]]
+- ✅ [[quake|Quake]]
+- ✅ [[rise-of-playstation|Rise of PlayStation]]
+- ✅ [[nintendo-64|Nintendo 64]]
 - [[rise-of-pc-gaming|Rise of PC gaming]]
 - [[lan-parties|LAN parties]]
 - [[rise-of-online-gaming|Rise of online gaming]]

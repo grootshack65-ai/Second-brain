@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **40 of 1006**
+Researched so far: **50 of 1006**
 
 ## Countries
 
@@ -52,16 +52,16 @@ Researched so far: **40 of 1006**
 - ✅ [[comoros|Comoros]]
 - ✅ [[democratic-republic-of-the-congo|Democratic Republic of the Congo]]
 - ✅ [[republic-of-the-congo|Republic of the Congo]]
-- [[costa-rica|Costa Rica]]
-- [[cote-d-ivoire|Cote d'Ivoire]]
-- [[croatia|Croatia]]
-- [[cuba|Cuba]]
-- [[cyprus|Cyprus]]
-- [[czechia|Czechia]]
-- [[denmark|Denmark]]
-- [[djibouti|Djibouti]]
-- [[dominica|Dominica]]
-- [[dominican-republic|Dominican Republic]]
+- ✅ [[costa-rica|Costa Rica]]
+- ✅ [[cote-d-ivoire|Cote d'Ivoire]]
+- ✅ [[croatia|Croatia]]
+- ✅ [[cuba|Cuba]]
+- ✅ [[cyprus|Cyprus]]
+- ✅ [[czechia|Czechia]]
+- ✅ [[denmark|Denmark]]
+- ✅ [[djibouti|Djibouti]]
+- ✅ [[dominica|Dominica]]
+- ✅ [[dominican-republic|Dominican Republic]]
 - [[ecuador|Ecuador]]
 - [[egypt|Egypt]]
 - [[el-salvador|El Salvador]]

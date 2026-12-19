@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **60 of 500**
+Researched so far: **70 of 500**
 
 ## Core topics
 
@@ -75,16 +75,16 @@ Researched so far: **60 of 500**
 - ✅ [[homelessness|Homelessness]]
 - ✅ [[child-marriage|Child marriage]]
 - ✅ [[gender-equality|Gender equality]]
-- [[racism-and-discrimination|Racism and discrimination]]
-- [[human-trafficking|Human trafficking]]
-- [[modern-slavery|Modern slavery]]
-- [[terrorism|Terrorism]]
-- [[nuclear-weapons|Nuclear weapons]]
-- [[arms-races-today|Arms races today]]
-- [[cyber-warfare|Cyber warfare]]
-- [[misinformation|Misinformation]]
-- [[fake-news|Fake news]]
-- [[online-radicalisation|Online radicalisation]]
+- ✅ [[racism-and-discrimination|Racism and discrimination]]
+- ✅ [[human-trafficking|Human trafficking]]
+- ✅ [[modern-slavery|Modern slavery]]
+- ✅ [[terrorism|Terrorism]]
+- ✅ [[nuclear-weapons|Nuclear weapons]]
+- ✅ [[arms-races-today|Arms races today]]
+- ✅ [[cyber-warfare|Cyber warfare]]
+- ✅ [[misinformation|Misinformation]]
+- ✅ [[fake-news|Fake news]]
+- ✅ [[online-radicalisation|Online radicalisation]]
 - [[illegal-drug-trade|Illegal drug trade]]
 - [[corruption-worldwide|Corruption worldwide]]
 - [[tax-havens|Tax havens]]

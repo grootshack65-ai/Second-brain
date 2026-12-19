@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **26 of 501**
+Researched so far: **32 of 501**
 
 ## History of medicine
 
@@ -32,12 +32,12 @@ Researched so far: **26 of 501**
 - ✅ [[antonie-van-leeuwenhoek|Antonie van Leeuwenhoek]]
 - ✅ [[history-of-smallpox|History of smallpox]]
 - ✅ [[edward-jenner|Edward Jenner]]
-- [[history-of-anaesthesia|History of anaesthesia]]
-- [[florence-nightingale|Florence Nightingale]]
-- [[mary-seacole|Mary Seacole]]
-- [[john-snow-and-cholera|John Snow and cholera]]
-- [[germ-theory|Germ theory]]
-- [[louis-pasteur|Louis Pasteur]]
+- ✅ [[history-of-anaesthesia|History of anaesthesia]]
+- ✅ [[florence-nightingale|Florence Nightingale]]
+- ✅ [[mary-seacole|Mary Seacole]]
+- ✅ [[john-snow-and-cholera|John Snow and cholera]]
+- ✅ [[germ-theory|Germ theory]]
+- ✅ [[louis-pasteur|Louis Pasteur]]
 - [[robert-koch|Robert Koch]]
 - [[joseph-lister-and-antiseptics|Joseph Lister and antiseptics]]
 - [[discovery-of-x-rays|Discovery of X-rays]]

@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **26 of 500**
+Researched so far: **32 of 500**
 
 ## Prehistory and ancient world
 
@@ -32,12 +32,12 @@ Researched so far: **26 of 500**
 - ✅ [[ancient-egypt|Ancient Egypt]]
 - ✅ [[the-pharaohs|The pharaohs]]
 - ✅ [[the-pyramids|The pyramids]]
-- [[tutankhamun|Tutankhamun]]
-- [[hieroglyphs-and-the-rosetta-stone|Hieroglyphs and the Rosetta Stone]]
-- [[indus-valley-civilisation|Indus Valley Civilisation]]
-- [[harappa|Harappa]]
-- [[mohenjo-daro|Mohenjo-daro]]
-- [[dholavira|Dholavira]]
+- ✅ [[tutankhamun|Tutankhamun]]
+- ✅ [[hieroglyphs-and-the-rosetta-stone|Hieroglyphs and the Rosetta Stone]]
+- ✅ [[indus-valley-civilisation|Indus Valley Civilisation]]
+- ✅ [[harappa|Harappa]]
+- ✅ [[mohenjo-daro|Mohenjo-daro]]
+- ✅ [[dholavira|Dholavira]]
 - [[vedic-period|Vedic period]]
 - [[ancient-china|Ancient China]]
 - [[shang-dynasty|Shang dynasty]]

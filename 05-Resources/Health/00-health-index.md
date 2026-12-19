@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **26 of 522**
+Researched so far: **32 of 522**
 
 ## Nutrition
 
@@ -34,12 +34,12 @@ Researched so far: **26 of 522**
 - ✅ [[fruits-and-vegetables|Fruits and vegetables]]
 - ✅ [[whole-grains|Whole grains]]
 - ✅ [[millets|Millets]]
-- [[pulses-and-lentils|Pulses and lentils]]
-- [[dairy|Dairy]]
-- [[eggs|Eggs]]
-- [[nuts-and-seeds|Nuts and seeds]]
-- [[sugar-and-health|Sugar and health]]
-- [[salt-and-health|Salt and health]]
+- ✅ [[pulses-and-lentils|Pulses and lentils]]
+- ✅ [[dairy|Dairy]]
+- ✅ [[eggs|Eggs]]
+- ✅ [[nuts-and-seeds|Nuts and seeds]]
+- ✅ [[sugar-and-health|Sugar and health]]
+- ✅ [[salt-and-health|Salt and health]]
 - [[processed-foods|Processed foods]]
 - [[ultra-processed-foods|Ultra-processed foods]]
 - [[fast-food|Fast food]]

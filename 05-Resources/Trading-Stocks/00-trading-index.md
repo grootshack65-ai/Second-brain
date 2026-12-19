@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **26 of 503**
+Researched so far: **32 of 503**
 
 ## Market basics
 
@@ -33,12 +33,12 @@ Researched so far: **26 of 503**
 - ✅ [[spread|Spread]]
 - ✅ [[liquidity|Liquidity]]
 - ✅ [[trading-volume|Trading volume]]
-- [[market-orders|Market orders]]
-- [[limit-orders|Limit orders]]
-- [[stop-loss-orders|Stop-loss orders]]
-- [[brokers-and-discount-brokers|Brokers and discount brokers]]
-- [[demat-accounts|Demat accounts]]
-- [[trading-accounts|Trading accounts]]
+- ✅ [[market-orders|Market orders]]
+- ✅ [[limit-orders|Limit orders]]
+- ✅ [[stop-loss-orders|Stop-loss orders]]
+- ✅ [[brokers-and-discount-brokers|Brokers and discount brokers]]
+- ✅ [[demat-accounts|Demat accounts]]
+- ✅ [[trading-accounts|Trading accounts]]
 - [[settlement-cycle-t-1|Settlement cycle T+1]]
 - [[clearing-corporations|Clearing corporations]]
 - [[dividends|Dividends]]
