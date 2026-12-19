@@ -8,10 +8,24 @@
   },
   {
     "date": "2026-12-20",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "One Wikipedia fetch timed out, used SecurityWeek instead; no national anti-trafficking helpline confirmed"
+  },
+  {
+    "date": "2026-12-20",
     "agent": "research-world",
     "status": "ok",
     "items": 10,
     "problems": "One India link (CAR) unconfirmed, left general; two facts cite MEA official Facebook page"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Cyprus page ~550 words to give both sides; one news page timed out, used PMO source"
   },
   {
     "date": "2026-12-20",
@@ -22,10 +36,24 @@
   },
   {
     "date": "2026-12-20",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "CDSL Nov 2026 count not reachable; March 2026 figure used"
+  },
+  {
+    "date": "2026-12-20",
     "agent": "research-medicine",
     "status": "ok",
     "items": 6,
     "problems": "Pages slightly over 450 words"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Broad Street death toll left out as unconfirmed"
   },
   {
     "date": "2026-12-20",
@@ -36,10 +64,31 @@
   },
   {
     "date": "2026-12-20",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "Checked all 50 pages (sections, links, sources); no fixes needed"
+  },
+  {
+    "date": "2026-12-20",
     "agent": "research-history",
     "status": "ok",
     "items": 6,
     "problems": "Two unsourced names removed by lead; two facts rest on article titles only"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Two pages blocked by permission timeouts, same facts via Firecrawl"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": ""
   },
   {
     "date": "2026-12-20",
@@ -54,6 +103,13 @@
     "status": "ok",
     "items": 6,
     "problems": "Pages slightly over 450 words; origin history cited to reference pages"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Unconfirmed N64 Classic claim left out"
   },
   {
     "date": "2026-12-19",

@@ -2,53 +2,53 @@
   "updated": "2026-12-20",
   "totals": {
     "topics": 4029,
-    "researched": 230,
-    "words": 100509,
+    "researched": 280,
+    "words": 125975,
     "personal_notes": 9,
-    "log_entries": 37
+    "log_entries": 44
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 60,
-      "words": 21876
+      "researched": 70,
+      "words": 27216
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 26,
-      "words": 11783
+      "researched": 32,
+      "words": 14810
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 26,
-      "words": 12107
+      "researched": 32,
+      "words": 15011
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 26,
-      "words": 11547
+      "researched": 32,
+      "words": 14636
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 26,
-      "words": 11674
+      "researched": 32,
+      "words": 14611
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 26,
-      "words": 12215
+      "researched": 32,
+      "words": 15371
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 40,
-      "words": 19307
+      "researched": 50,
+      "words": 24320
     }
   ],
   "sections": [
@@ -86,7 +86,7 @@
       "area": "World Topics",
       "section": "Global challenges",
       "total": 50,
-      "researched": 10
+      "researched": 20
     },
     {
       "area": "World Topics",
@@ -146,7 +146,7 @@
       "area": "Trading Stocks",
       "section": "Market basics",
       "total": 50,
-      "researched": 22
+      "researched": 28
     },
     {
       "area": "Trading Stocks",
@@ -182,7 +182,7 @@
       "area": "Medicine",
       "section": "History of medicine",
       "total": 50,
-      "researched": 21
+      "researched": 27
     },
     {
       "area": "Medicine",
@@ -278,7 +278,7 @@
       "area": "Health",
       "section": "Nutrition",
       "total": 50,
-      "researched": 22
+      "researched": 28
     },
     {
       "area": "Health",
@@ -338,7 +338,7 @@
       "area": "Games",
       "section": "Game history",
       "total": 50,
-      "researched": 20
+      "researched": 26
     },
     {
       "area": "Games",
@@ -410,7 +410,7 @@
       "area": "History",
       "section": "Prehistory and ancient world",
       "total": 50,
-      "researched": 20
+      "researched": 26
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 40
+      "researched": 50
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,48 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-20",
+      "area": "world",
+      "learned": "researched 10 pages: Modi made the first-ever Indian PM visit to Prague on 10 Dec 2026; Croatia's coalition broke up around 17 Dec 2026; Cyprus leaders agreed two new crossing points at UN talks on 10 Dec 2026",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "world-topics",
+      "learned": "researched 10 pages: New START expired on 5 Feb 2026; world military spending hit a record $2,887B in 2025; Global Terrorism Index 2026 says deaths fell 28% to a ten-year low",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "games",
+      "learned": "researched 6 pages: PS5 passed 100M sold on 10 Nov 2026; Microsoft cut 136 jobs at id Software in July 2026; Quake got a free 30th-birthday chapter in Aug 2026",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "health",
+      "learned": "researched 6 pages: India grew a record 274 lakh tonnes of pulses in 2025-26; average Indian eats about 11 g salt a day (ICMR-NIE); egg overtook peanut as top food allergy in young US children",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "history",
+      "learned": "researched 6 pages: Dholavira signboard called the world's oldest-known signboard (Jul 2026); radar suggests hidden rooms beyond Tutankhamun's tomb (Sep 2026); new dates put Mohenjo-daro's first city wall at about 2700-2600 BCE",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "medicine",
+      "learned": "researched 6 pages: WHO counted 340,233 cholera cases in Jan-Oct 2026, 40% fewer than 2025; only Bhutan, Chile and Mexico confirmed free of human deaths from dog rabies; world short about 5.8M nurses",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "trading",
+      "learned": "researched 6 pages: India had 24.65 crore demat accounts on 30 Nov 2026; NSE had 4.67 crore active clients in Oct 2026; NSE stopped SL-M orders in options in Sep 2021",
+      "notes": 6
+    },
     {
       "date": "2026-12-20",
       "area": "world",
@@ -714,7 +756,7 @@
     },
     {
       "date": "2026-12-20",
-      "entries": 7
+      "entries": 14
     }
   ]
 }
