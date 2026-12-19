@@ -1,0 +1,80 @@
+[
+  {
+    "agent": "admin",
+    "name": "Admin",
+    "role": "Checks everything, stores it, pushes to GitHub",
+    "reports_to": "Groot",
+    "order": 1,
+    "last_run": "",
+    "status": "not run yet",
+    "items": 0,
+    "runs": 0,
+    "ok_runs": 0,
+    "problems": 0
+  },
+  {
+    "agent": "manager",
+    "name": "Manager",
+    "role": "Runs the scouts, fixes problems, writes the daily report",
+    "reports_to": "Admin",
+    "order": 2,
+    "last_run": "",
+    "status": "not run yet",
+    "items": 0,
+    "runs": 0,
+    "ok_runs": 0,
+    "problems": 0
+  },
+  {
+    "agent": "news",
+    "name": "News scout",
+    "role": "World news via World Monitor and news sites",
+    "reports_to": "Manager",
+    "order": 3,
+    "last_run": "",
+    "status": "not run yet",
+    "items": 0,
+    "runs": 0,
+    "ok_runs": 0,
+    "problems": 0
+  },
+  {
+    "agent": "github-trends",
+    "name": "GitHub scout",
+    "role": "Repos gaining stars fast, and what they do",
+    "reports_to": "Manager",
+    "order": 4,
+    "last_run": "",
+    "status": "not run yet",
+    "items": 0,
+    "runs": 0,
+    "ok_runs": 0,
+    "problems": 0
+  },
+  {
+    "agent": "markets",
+    "name": "Markets scout",
+    "role": "Nasdaq, S&P 500, Dow, Nifty, Sensex and more",
+    "reports_to": "Manager",
+    "order": 5,
+    "last_run": "",
+    "status": "not run yet",
+    "items": 0,
+    "runs": 0,
+    "ok_runs": 0,
+    "problems": 0
+  },
+  {
+    "agent": "weather",
+    "name": "Weather scout",
+    "role": "Weather alerts, earthquakes, storms, floods",
+    "reports_to": "Manager",
+    "order": 6,
+    "last_run": "",
+    "status": "not run yet",
+    "items": 0,
+    "runs": 0,
+    "ok_runs": 0,
+    "problems": 0
+  }
+]
