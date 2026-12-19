@@ -190,7 +190,7 @@ let st = {view: 'notes', cur: 'Home', stubs: false};
 function group(n) {
   const p = n.p;
   if (/^0[1-4]-/.test(p)) return 'me';
-  if (p.includes('World-Topics')) return 'world';
+  if (p.includes('World-Topics') || p.includes('World-Encyclopedia')) return 'world';
   if (p.includes('Trading')) return 'trading';
   if (p.includes('Medicine')) return 'medicine';
   if (p.includes('Health')) return 'health';
@@ -425,7 +425,7 @@ function progress() {
   $('#p-big').innerHTML = big.map(([c, b, s]) => `<div class="${c}"><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
   $('#p-areas').innerHTML = p.areas.map((a) => { const q = a.total ? 100 * a.researched / a.total : 0; return `<div class="ar"><span>${esc(a.area)}</span><div class="tr"><i style="width:${q.toFixed(2)}%"></i></div><em>${fmt(a.researched)} / ${fmt(a.total)} · ${q.toFixed(q < 10 ? 1 : 0)}%</em></div>`; }).join('');
   const next = [];
-  for (const g of ['trading', 'medicine', 'health', 'games', 'history']) {
+  for (const g of ['world', 'trading', 'medicine', 'health', 'games', 'history']) {
     const n = [...notes.values()].find((x) => isStub(x) && group(x) === g);
     if (n) next.push(n);
   }

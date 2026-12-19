@@ -28,6 +28,7 @@ updated: 2026-12-18
 - [[00-health-index]] - Health (522 topics)
 - [[00-games-index]] - Games (500 topics)
 - [[00-history-index]] - History (500 topics)
+- [[00-world-index]] - World encyclopedia: countries, cities, places, science, tech, space, nature, economy, culture, people (1,006 topics)
 
 ## Inbox
 Anything new goes in `00-Inbox/` first. Sort it into a folder later.

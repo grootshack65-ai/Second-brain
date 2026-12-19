@@ -15,6 +15,7 @@ AREAS = {
     "Health": "05-Resources/Health",
     "Games": "05-Resources/Games",
     "History": "05-Resources/History",
+    "World Encyclopedia": "05-Resources/World-Encyclopedia",
 }
 
 

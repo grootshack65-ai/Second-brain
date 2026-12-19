@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-19",
   "totals": {
-    "topics": 2574,
+    "topics": 3579,
     "researched": 80,
     "words": 22440,
     "personal_notes": 9,
@@ -43,6 +43,12 @@
       "total": 500,
       "researched": 6,
       "words": 1249
+    },
+    {
+      "area": "World Encyclopedia",
+      "total": 1005,
+      "researched": 0,
+      "words": 0
     }
   ],
   "sections": [
@@ -357,6 +363,66 @@
       "section": "World wars era",
       "total": 50,
       "researched": 2
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Countries",
+      "total": 195,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Culture and the arts",
+      "total": 92,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Economy and business",
+      "total": 87,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Great cities",
+      "total": 79,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Mountains, rivers and places",
+      "total": 90,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Nature and environment",
+      "total": 100,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "People who changed the world",
+      "total": 102,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Science ideas",
+      "total": 98,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Space and astronomy",
+      "total": 58,
+      "researched": 0
+    },
+    {
+      "area": "World Encyclopedia",
+      "section": "Technology and inventions",
+      "total": 104,
+      "researched": 0
     }
   ],
   "log": [
