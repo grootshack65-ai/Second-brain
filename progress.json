@@ -1,0 +1,452 @@
+{
+  "updated": "2026-12-19",
+  "totals": {
+    "topics": 2574,
+    "researched": 80,
+    "words": 22440,
+    "personal_notes": 9,
+    "log_entries": 13
+  },
+  "areas": [
+    {
+      "area": "World Topics",
+      "total": 50,
+      "researched": 50,
+      "words": 15846
+    },
+    {
+      "area": "Trading Stocks",
+      "total": 503,
+      "researched": 6,
+      "words": 1628
+    },
+    {
+      "area": "Medicine",
+      "total": 501,
+      "researched": 6,
+      "words": 1326
+    },
+    {
+      "area": "Health",
+      "total": 520,
+      "researched": 6,
+      "words": 1119
+    },
+    {
+      "area": "Games",
+      "total": 500,
+      "researched": 6,
+      "words": 1272
+    },
+    {
+      "area": "History",
+      "total": 500,
+      "researched": 6,
+      "words": 1249
+    }
+  ],
+  "sections": [
+    {
+      "area": "World Topics",
+      "section": "All",
+      "total": 50,
+      "researched": 50
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Derivatives and F&O",
+      "total": 51,
+      "researched": 1
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Fundamental analysis",
+      "total": 51,
+      "researched": 0
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Global markets, people and companies",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Indian markets and rules",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Indicators",
+      "total": 51,
+      "researched": 0
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Market basics",
+      "total": 50,
+      "researched": 2
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Market history and crashes",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Risk and psychology",
+      "total": 50,
+      "researched": 2
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Strategies and styles",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Trading Stocks",
+      "section": "Technical analysis and charts",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "Medicine",
+      "section": "Diagnosis and tests",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Medicine",
+      "section": "History of medicine",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "Medicine",
+      "section": "Infectious diseases",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Medicine",
+      "section": "Medical milestones and people",
+      "total": 51,
+      "researched": 0
+    },
+    {
+      "area": "Medicine",
+      "section": "Medical specialties",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Medicine",
+      "section": "Medical technology and research",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Medicine",
+      "section": "Medicines and drug types",
+      "total": 50,
+      "researched": 2
+    },
+    {
+      "area": "Medicine",
+      "section": "Non-communicable diseases",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "Medicine",
+      "section": "Surgery and procedures",
+      "total": 50,
+      "researched": 2
+    },
+    {
+      "area": "Medicine",
+      "section": "The human body",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Health",
+      "section": "Environment and health",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Health",
+      "section": "Exercise and fitness",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "Health",
+      "section": "First aid and safety",
+      "total": 49,
+      "researched": 0
+    },
+    {
+      "area": "Health",
+      "section": "Global health",
+      "total": 48,
+      "researched": 0
+    },
+    {
+      "area": "Health",
+      "section": "Hygiene and prevention",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Health",
+      "section": "Lifestyle and habits",
+      "total": 49,
+      "researched": 0
+    },
+    {
+      "area": "Health",
+      "section": "Mental health",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "Health",
+      "section": "Nutrition",
+      "total": 50,
+      "researched": 2
+    },
+    {
+      "area": "Health",
+      "section": "Public health",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Health",
+      "section": "Sleep",
+      "total": 25,
+      "researched": 1
+    },
+    {
+      "area": "Health",
+      "section": "Teen health",
+      "total": 49,
+      "researched": 1
+    },
+    {
+      "area": "Games",
+      "section": "Companies and studios",
+      "total": 49,
+      "researched": 0
+    },
+    {
+      "area": "Games",
+      "section": "Consoles and hardware",
+      "total": 49,
+      "researched": 2
+    },
+    {
+      "area": "Games",
+      "section": "Culture and business of games",
+      "total": 55,
+      "researched": 0
+    },
+    {
+      "area": "Games",
+      "section": "Esports",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "Games",
+      "section": "Franchises and famous games",
+      "total": 50,
+      "researched": 2
+    },
+    {
+      "area": "Games",
+      "section": "Game design",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "Games",
+      "section": "Game history",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Games",
+      "section": "Game technology",
+      "total": 48,
+      "researched": 0
+    },
+    {
+      "area": "Games",
+      "section": "Genres",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "Games",
+      "section": "PC gaming and performance",
+      "total": 49,
+      "researched": 0
+    },
+    {
+      "area": "History",
+      "section": "Age of revolutions",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "History",
+      "section": "Classical world",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "History",
+      "section": "Cold War and after",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "History",
+      "section": "Early modern world",
+      "total": 50,
+      "researched": 2
+    },
+    {
+      "area": "History",
+      "section": "History of India after 1947",
+      "total": 49,
+      "researched": 0
+    },
+    {
+      "area": "History",
+      "section": "History of ideas, science and culture",
+      "total": 51,
+      "researched": 0
+    },
+    {
+      "area": "History",
+      "section": "Medieval world",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "History",
+      "section": "Modern era 1870-1914",
+      "total": 50,
+      "researched": 1
+    },
+    {
+      "area": "History",
+      "section": "Prehistory and ancient world",
+      "total": 50,
+      "researched": 0
+    },
+    {
+      "area": "History",
+      "section": "World wars era",
+      "total": 50,
+      "researched": 2
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-19",
+      "area": "trading",
+      "learned": "SEBI study: 87.7% of individual F&O traders lost money in FY26 (\u20b991,685 crore in total); options caused 92% of losses",
+      "notes": 2
+    },
+    {
+      "date": "2026-12-19",
+      "area": "trading",
+      "learned": "2026 markets: Dow passed 50,000; Nifty and Sensex roughly flat to slightly down by mid-December; small caps up about 12%",
+      "notes": 1
+    },
+    {
+      "date": "2026-12-19",
+      "area": "games",
+      "learned": "GTA VI launched 19 Nov 2026: $3.79B day-one sales, 32.5M pre-release units",
+      "notes": 2
+    },
+    {
+      "date": "2026-12-19",
+      "area": "games",
+      "learned": "Game industry: record $195.6B revenue in 2025, but heavy layoffs",
+      "notes": 1
+    },
+    {
+      "date": "2026-12-19",
+      "area": "medicine",
+      "learned": "Moderna/Merck melanoma cancer vaccine passed a phase 3 trial (Aug 2026); GLP-1 pill orforglipron approved",
+      "notes": 2
+    },
+    {
+      "date": "2026-12-19",
+      "area": "all",
+      "learned": "2,526-topic library created; 30 full pages written",
+      "notes": 5
+    },
+    {
+      "date": "2026-12-18",
+      "area": "climate",
+      "learned": "COP31 in Antalya ended without its main deal; 2026 among the four warmest years",
+      "notes": 1
+    },
+    {
+      "date": "2026-12-18",
+      "area": "space",
+      "learned": "Artemis II flew around the Moon (1-10 April 2026)",
+      "notes": 1
+    },
+    {
+      "date": "2026-12-18",
+      "area": "tech",
+      "learned": "2026 AI models, quantum error correction, humanoid robots in factories, under-16 social media bans",
+      "notes": 4
+    },
+    {
+      "date": "2026-12-18",
+      "area": "economy",
+      "learned": "Bitcoin fell below $41K in December; OPEC cut its oil demand forecast; WTO expects 1.9% trade growth",
+      "notes": 3
+    },
+    {
+      "date": "2026-12-18",
+      "area": "energy",
+      "learned": "One in four new cars sold in 2025 was electric; solar led energy growth; fusion milestones",
+      "notes": 3
+    },
+    {
+      "date": "2026-12-18",
+      "area": "all",
+      "learned": "50 world topics written",
+      "notes": 1
+    },
+    {
+      "date": "2026-12-18",
+      "area": "me",
+      "learned": "Vault created from Claude's memory",
+      "notes": 2
+    }
+  ],
+  "log_per_day": [
+    {
+      "date": "2026-12-18",
+      "entries": 7
+    },
+    {
+      "date": "2026-12-19",
+      "entries": 6
+    }
+  ]
+}

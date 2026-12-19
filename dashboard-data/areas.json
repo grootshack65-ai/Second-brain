@@ -1,0 +1,38 @@
+[
+  {
+    "area": "World Topics",
+    "total": 50,
+    "researched": 50,
+    "words": 15846
+  },
+  {
+    "area": "Trading Stocks",
+    "total": 503,
+    "researched": 6,
+    "words": 1628
+  },
+  {
+    "area": "Medicine",
+    "total": 501,
+    "researched": 6,
+    "words": 1326
+  },
+  {
+    "area": "Health",
+    "total": 520,
+    "researched": 6,
+    "words": 1119
+  },
+  {
+    "area": "Games",
+    "total": 500,
+    "researched": 6,
+    "words": 1272
+  },
+  {
+    "area": "History",
+    "total": 500,
+    "researched": 6,
+    "words": 1249
+  }
+]

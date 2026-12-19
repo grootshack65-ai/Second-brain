@@ -1,0 +1,314 @@
+[
+  {
+    "area": "World Topics",
+    "section": "All",
+    "total": 50,
+    "researched": 50
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Derivatives and F&O",
+    "total": 51,
+    "researched": 1
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Fundamental analysis",
+    "total": 51,
+    "researched": 0
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Global markets, people and companies",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Indian markets and rules",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Indicators",
+    "total": 51,
+    "researched": 0
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Market basics",
+    "total": 50,
+    "researched": 2
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Market history and crashes",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Risk and psychology",
+    "total": 50,
+    "researched": 2
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Strategies and styles",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Trading Stocks",
+    "section": "Technical analysis and charts",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "Medicine",
+    "section": "Diagnosis and tests",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Medicine",
+    "section": "History of medicine",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "Medicine",
+    "section": "Infectious diseases",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Medicine",
+    "section": "Medical milestones and people",
+    "total": 51,
+    "researched": 0
+  },
+  {
+    "area": "Medicine",
+    "section": "Medical specialties",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Medicine",
+    "section": "Medical technology and research",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Medicine",
+    "section": "Medicines and drug types",
+    "total": 50,
+    "researched": 2
+  },
+  {
+    "area": "Medicine",
+    "section": "Non-communicable diseases",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "Medicine",
+    "section": "Surgery and procedures",
+    "total": 50,
+    "researched": 2
+  },
+  {
+    "area": "Medicine",
+    "section": "The human body",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Health",
+    "section": "Environment and health",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Health",
+    "section": "Exercise and fitness",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "Health",
+    "section": "First aid and safety",
+    "total": 49,
+    "researched": 0
+  },
+  {
+    "area": "Health",
+    "section": "Global health",
+    "total": 48,
+    "researched": 0
+  },
+  {
+    "area": "Health",
+    "section": "Hygiene and prevention",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Health",
+    "section": "Lifestyle and habits",
+    "total": 49,
+    "researched": 0
+  },
+  {
+    "area": "Health",
+    "section": "Mental health",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "Health",
+    "section": "Nutrition",
+    "total": 50,
+    "researched": 2
+  },
+  {
+    "area": "Health",
+    "section": "Public health",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Health",
+    "section": "Sleep",
+    "total": 25,
+    "researched": 1
+  },
+  {
+    "area": "Health",
+    "section": "Teen health",
+    "total": 49,
+    "researched": 1
+  },
+  {
+    "area": "Games",
+    "section": "Companies and studios",
+    "total": 49,
+    "researched": 0
+  },
+  {
+    "area": "Games",
+    "section": "Consoles and hardware",
+    "total": 49,
+    "researched": 2
+  },
+  {
+    "area": "Games",
+    "section": "Culture and business of games",
+    "total": 55,
+    "researched": 0
+  },
+  {
+    "area": "Games",
+    "section": "Esports",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "Games",
+    "section": "Franchises and famous games",
+    "total": 50,
+    "researched": 2
+  },
+  {
+    "area": "Games",
+    "section": "Game design",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "Games",
+    "section": "Game history",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Games",
+    "section": "Game technology",
+    "total": 48,
+    "researched": 0
+  },
+  {
+    "area": "Games",
+    "section": "Genres",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "Games",
+    "section": "PC gaming and performance",
+    "total": 49,
+    "researched": 0
+  },
+  {
+    "area": "History",
+    "section": "Age of revolutions",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "History",
+    "section": "Classical world",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "History",
+    "section": "Cold War and after",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "History",
+    "section": "Early modern world",
+    "total": 50,
+    "researched": 2
+  },
+  {
+    "area": "History",
+    "section": "History of India after 1947",
+    "total": 49,
+    "researched": 0
+  },
+  {
+    "area": "History",
+    "section": "History of ideas, science and culture",
+    "total": 51,
+    "researched": 0
+  },
+  {
+    "area": "History",
+    "section": "Medieval world",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "History",
+    "section": "Modern era 1870-1914",
+    "total": 50,
+    "researched": 1
+  },
+  {
+    "area": "History",
+    "section": "Prehistory and ancient world",
+    "total": 50,
+    "researched": 0
+  },
+  {
+    "area": "History",
+    "section": "World wars era",
+    "total": 50,
+    "researched": 2
+  }
+]
