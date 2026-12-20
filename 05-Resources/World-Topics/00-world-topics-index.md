@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **80 of 500**
+Researched so far: **90 of 500**
 
 ## Core topics
 
@@ -95,16 +95,16 @@ Researched so far: **80 of 500**
 - ✅ [[falling-birth-rates|Falling birth rates]]
 - ✅ [[urban-overcrowding|Urban overcrowding]]
 - ✅ [[traffic-and-congestion|Traffic and congestion]]
-- [[food-waste|Food waste]]
-- [[overfishing|Overfishing]]
-- [[water-conflicts|Water conflicts]]
-- [[land-grabbing|Land grabbing]]
-- [[mining-and-the-environment|Mining and the environment]]
-- [[rare-earth-minerals|Rare earth minerals]]
-- [[critical-minerals-race|Critical minerals race]]
-- [[loneliness-epidemic|Loneliness epidemic]]
-- [[digital-divide|Digital divide]]
-- [[ai-and-jobs|AI and jobs]]
+- ✅ [[food-waste|Food waste]]
+- ✅ [[overfishing|Overfishing]]
+- ✅ [[water-conflicts|Water conflicts]]
+- ✅ [[land-grabbing|Land grabbing]]
+- ✅ [[mining-and-the-environment|Mining and the environment]]
+- ✅ [[rare-earth-minerals|Rare earth minerals]]
+- ✅ [[critical-minerals-race|Critical minerals race]]
+- ✅ [[loneliness-epidemic|Loneliness epidemic]]
+- ✅ [[digital-divide|Digital divide]]
+- ✅ [[ai-and-jobs|AI and jobs]]
 - [[ai-safety|AI safety]]
 - [[surveillance-states|Surveillance states]]
 - [[privacy-in-the-digital-age|Privacy in the digital age]]

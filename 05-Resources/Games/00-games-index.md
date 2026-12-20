@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **38 of 500**
+Researched so far: **44 of 500**
 
 ## Game history
 
@@ -44,12 +44,12 @@ Researched so far: **38 of 500**
 - ✅ [[ultima-online|Ultima Online]]
 - ✅ [[everquest|EverQuest]]
 - ✅ [[world-of-warcraft|World of Warcraft]]
-- [[rise-of-xbox|Rise of Xbox]]
-- [[halo|Halo]]
-- [[xbox-live|Xbox Live]]
-- [[steam-launch|Steam launch]]
-- [[rise-of-mobile-games|Rise of mobile games]]
-- [[snake-on-nokia|Snake on Nokia]]
+- ✅ [[rise-of-xbox|Rise of Xbox]]
+- ✅ [[halo|Halo]]
+- ✅ [[xbox-live|Xbox Live]]
+- ✅ [[steam-launch|Steam launch]]
+- ✅ [[rise-of-mobile-games|Rise of mobile games]]
+- ✅ [[snake-on-nokia|Snake on Nokia]]
 - [[angry-birds|Angry Birds]]
 - [[candy-crush|Candy Crush]]
 - [[rise-of-free-to-play|Rise of free-to-play]]

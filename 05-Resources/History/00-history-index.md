@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **38 of 500**
+Researched so far: **44 of 500**
 
 ## Prehistory and ancient world
 
@@ -44,12 +44,12 @@ Researched so far: **38 of 500**
 - ✅ [[zhou-dynasty|Zhou dynasty]]
 - ✅ [[bronze-age|Bronze Age]]
 - ✅ [[bronze-age-collapse|Bronze Age collapse]]
-- [[iron-age|Iron Age]]
-- [[hittites|Hittites]]
-- [[phoenicians|Phoenicians]]
-- [[ancient-israel|Ancient Israel]]
-- [[minoans|Minoans]]
-- [[mycenaeans|Mycenaeans]]
+- ✅ [[iron-age|Iron Age]]
+- ✅ [[hittites|Hittites]]
+- ✅ [[phoenicians|Phoenicians]]
+- ✅ [[ancient-israel|Ancient Israel]]
+- ✅ [[minoans|Minoans]]
+- ✅ [[mycenaeans|Mycenaeans]]
 - [[olmecs|Olmecs]]
 - [[nubia-and-kush|Nubia and Kush]]
 - [[aksum|Aksum]]

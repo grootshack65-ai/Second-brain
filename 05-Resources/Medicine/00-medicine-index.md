@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **38 of 501**
+Researched so far: **44 of 501**
 
 ## History of medicine
 
@@ -44,13 +44,13 @@ Researched so far: **38 of 501**
 - ✅ [[marie-curie-and-radiation|Marie Curie and radiation]]
 - ✅ [[discovery-of-blood-groups|Discovery of blood groups]]
 - ✅ [[discovery-of-insulin|Discovery of insulin]]
-- [[discovery-of-penicillin|Discovery of penicillin]]
+- ✅ [[discovery-of-penicillin|Discovery of penicillin]]
 - ✅ [[history-of-surgery|History of surgery]]
-- [[history-of-nursing|History of nursing]]
-- [[history-of-psychiatry|History of psychiatry]]
-- [[history-of-the-stethoscope|History of the stethoscope]]
-- [[history-of-vaccines|History of vaccines]]
-- [[polio-eradication-history|Polio eradication history]]
+- ✅ [[history-of-nursing|History of nursing]]
+- ✅ [[history-of-psychiatry|History of psychiatry]]
+- ✅ [[history-of-the-stethoscope|History of the stethoscope]]
+- ✅ [[history-of-vaccines|History of vaccines]]
+- ✅ [[polio-eradication-history|Polio eradication history]]
 - [[smallpox-eradication|Smallpox eradication]]
 - [[thalidomide-disaster|Thalidomide disaster]]
 - [[first-heart-transplant|First heart transplant]]

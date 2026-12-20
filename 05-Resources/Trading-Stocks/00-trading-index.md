@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **38 of 503**
+Researched so far: **44 of 503**
 
 ## Market basics
 
@@ -45,12 +45,12 @@ Researched so far: **38 of 503**
 - ✅ [[stock-splits|Stock splits]]
 - ✅ [[bonus-shares|Bonus shares]]
 - ✅ [[rights-issues|Rights issues]]
-- [[buybacks|Buybacks]]
-- [[delisting|Delisting]]
-- [[face-value-vs-market-value|Face value vs market value]]
-- [[circuit-limits|Circuit limits]]
-- [[market-makers|Market makers]]
-- [[institutional-vs-retail-investors|Institutional vs retail investors]]
+- ✅ [[buybacks|Buybacks]]
+- ✅ [[delisting|Delisting]]
+- ✅ [[face-value-vs-market-value|Face value vs market value]]
+- ✅ [[circuit-limits|Circuit limits]]
+- ✅ [[market-makers|Market makers]]
+- ✅ [[institutional-vs-retail-investors|Institutional vs retail investors]]
 - [[fiis-and-diis|FIIs and DIIs]]
 - [[mutual-funds|Mutual funds]]
 - ✅ [[index-funds|Index funds]]

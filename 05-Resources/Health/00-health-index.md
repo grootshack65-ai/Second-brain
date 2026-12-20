@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **38 of 522**
+Researched so far: **44 of 522**
 
 ## Nutrition
 
@@ -46,12 +46,12 @@ Researched so far: **38 of 522**
 - ✅ [[energy-drinks|Energy drinks]]
 - ✅ [[caffeine|Caffeine]]
 - ✅ [[soft-drinks|Soft drinks]]
-- [[reading-food-labels|Reading food labels]]
-- [[food-allergies|Food allergies]]
-- [[lactose-intolerance|Lactose intolerance]]
-- [[vegetarian-diets|Vegetarian diets]]
-- [[vegan-diets|Vegan diets]]
-- [[food-for-sports|Food for sports]]
+- ✅ [[reading-food-labels|Reading food labels]]
+- ✅ [[food-allergies|Food allergies]]
+- ✅ [[lactose-intolerance|Lactose intolerance]]
+- ✅ [[vegetarian-diets|Vegetarian diets]]
+- ✅ [[vegan-diets|Vegan diets]]
+- ✅ [[food-for-sports|Food for sports]]
 - [[food-for-studying|Food for studying]]
 - [[food-and-mood|Food and mood]]
 - [[food-safety-at-home|Food safety at home]]
