@@ -2,53 +2,53 @@
   "updated": "2026-12-20",
   "totals": {
     "topics": 4029,
-    "researched": 330,
-    "words": 153707,
+    "researched": 380,
+    "words": 181545,
     "personal_notes": 9,
-    "log_entries": 51
+    "log_entries": 58
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 80,
-      "words": 32852
+      "researched": 90,
+      "words": 38942
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 38,
-      "words": 18556
+      "researched": 44,
+      "words": 22115
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 38,
-      "words": 18393
+      "researched": 44,
+      "words": 21830
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 38,
-      "words": 18135
+      "researched": 44,
+      "words": 21272
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 38,
-      "words": 17492
+      "researched": 44,
+      "words": 20892
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 38,
-      "words": 18727
+      "researched": 44,
+      "words": 21804
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 60,
-      "words": 29552
+      "researched": 70,
+      "words": 34690
     }
   ],
   "sections": [
@@ -86,7 +86,7 @@
       "area": "World Topics",
       "section": "Global challenges",
       "total": 50,
-      "researched": 30
+      "researched": 40
     },
     {
       "area": "World Topics",
@@ -146,7 +146,7 @@
       "area": "Trading Stocks",
       "section": "Market basics",
       "total": 50,
-      "researched": 34
+      "researched": 40
     },
     {
       "area": "Trading Stocks",
@@ -182,7 +182,7 @@
       "area": "Medicine",
       "section": "History of medicine",
       "total": 50,
-      "researched": 33
+      "researched": 39
     },
     {
       "area": "Medicine",
@@ -278,7 +278,7 @@
       "area": "Health",
       "section": "Nutrition",
       "total": 50,
-      "researched": 34
+      "researched": 40
     },
     {
       "area": "Health",
@@ -338,7 +338,7 @@
       "area": "Games",
       "section": "Game history",
       "total": 50,
-      "researched": 32
+      "researched": 38
     },
     {
       "area": "Games",
@@ -410,7 +410,7 @@
       "area": "History",
       "section": "Prehistory and ancient world",
       "total": 50,
-      "researched": 32
+      "researched": 38
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 60
+      "researched": 70
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,48 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-20",
+      "area": "world",
+      "learned": "researched 10 pages: Adama Barrow won a third term in Gambia on 5 Dec 2026; Germany may get its first woman president (Ilse Aigner) on 30 Jan 2027; Grenada's NDC won 14 of 15 seats on 5 Nov 2026",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "world-topics",
+      "learned": "researched 10 pages: Indus treaty court ruled on 31 Aug 2026 that the treaty is still in force (India rejects it); FAO says 37.6% of fish stocks are overfished (June 2026); 2 billion people are still offline (ITU 2026)",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "games",
+      "learned": "researched 6 pages: Halo came to PS5 for the first time in July 2026; Asha Sharma became Microsoft Gaming CEO in Feb 2026; India's online gaming rules took effect 1 May 2026",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "health",
+      "learned": "researched 6 pages: Supreme Court told FSSAI on 26 Nov 2026 to bring front-of-pack warnings; fewer than 1 in 5 Indians carry the adult milk-digesting gene change; 30 million tried Veganuary 2026",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "history",
+      "learned": "researched 6 pages: a 52 m Phoenician wall found under a dune in Spain (Dec 2026); a new tholos tomb found in Euboea (Nov 2026); six Minoan palaces joined UNESCO's list in July 2025",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "medicine",
+      "learned": "researched 6 pages: India had 46 lakh nursing staff at end-2025; Tele-MANAS took about 47.75 lakh calls by Oct 2026; India gave over 1 crore free HPV vaccine doses by Nov 2026",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "trading",
+      "learned": "researched 6 pages: buyback tax moved back to capital gains from 1 Apr 2026; individuals owned a record 19.5% of NSE companies by Sep 2026; SEBI proposed ending compulsory SME market making (Oct 2026)",
+      "notes": 6
+    },
     {
       "date": "2026-12-20",
       "area": "world",
@@ -798,7 +840,7 @@
     },
     {
       "date": "2026-12-20",
-      "entries": 21
+      "entries": 28
     }
   ]
 }

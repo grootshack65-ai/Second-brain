@@ -110,5 +110,12 @@
     "problem": "Firecrawl daily credits ran out partway through the run",
     "fix": "Agents switched to WebSearch/WebFetch; credits refresh daily",
     "fixed": true
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research (all)",
+    "problem": "Firecrawl credits ran out again (resets 2026-12-21 06:30 UTC); about 10 page fetches blocked by unanswered permission prompts",
+    "fix": "Agents used other sources; a few facts rest on search summaries only",
+    "fixed": true
   }
 ]

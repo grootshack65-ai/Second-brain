@@ -327,5 +327,61 @@
     "status": "ok",
     "items": 50,
     "problems": "Checked all 50 pages (sections, links, sources, no doses); no fixes needed"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; Grenada governor-general left out (unconfirmed)"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; 2 pages blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; Wikipedia Steam page blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; 2 pages blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; 2 pages blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; Afghanistan late-2026 polio total unconfirmed, left out"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; 2026 FII/DII figures from search summary only"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "Checked all 50 pages (sections, links, sources, no doses); no fixes needed"
   }
 ]
