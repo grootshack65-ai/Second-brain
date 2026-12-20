@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-21",
+    "agent": "research-world",
+    "problem": "Firecrawl credits ran out mid-run (also hit games and health agents); some WebFetch permission prompts timed out",
+    "fix": "Agents switched to WebSearch/WebFetch and other sources; all 50 pages finished"
+  },
+  {
     "date": "2026-12-20",
     "agent": "research-world-topics",
     "problem": "Two pages cited personal LinkedIn posts (child-marriage, and liquidity in trading), which need Groot's OK",

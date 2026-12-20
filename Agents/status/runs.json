@@ -513,5 +513,61 @@
     "status": "ok",
     "items": 56,
     "problems": "Finished 6 trading pages left by a stopped run; removed one heavy line from the food page; repo moved to Second-brain, remote URL updated"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. A few statisticstimes pages blocked by permission timeout, numbers found elsewhere"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "One CFR page blocked by permission timeout; used SCOTUSblog instead"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out; some Wikipedia fetches refused, used search results"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "Two Wikipedia pages blocked by permission timeout; Firecrawl credits ran out"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Two Wikipedia pages blocked by permission timeout; used SEP and other sources"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "none"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "Wikipedia scam page blocked by permission timeout; NSE redirect not followed"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "All 50 pages passed checks; repo remote updated to Second-brain"
   }
 ]
