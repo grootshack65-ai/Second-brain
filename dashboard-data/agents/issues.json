@@ -7,6 +7,13 @@
     "fixed": true
   },
   {
+    "date": "2026-12-20",
+    "agent": "research (all)",
+    "problem": "Firecrawl daily credits ran out partway through the run",
+    "fix": "Agents switched to WebSearch/WebFetch; credits refresh daily",
+    "fixed": true
+  },
+  {
     "date": "2026-12-19",
     "agent": "weather",
     "problem": "USGS and GDACS feeds blocked (proxy 403, WebFetch permission timed out); M5+ quake list had only 3 entries and GDACS colour levels were unconfirmed",

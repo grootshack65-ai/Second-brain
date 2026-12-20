@@ -2,53 +2,53 @@
   "updated": "2026-12-20",
   "totals": {
     "topics": 4029,
-    "researched": 280,
-    "words": 125975,
+    "researched": 330,
+    "words": 153707,
     "personal_notes": 9,
-    "log_entries": 44
+    "log_entries": 51
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 70,
-      "words": 27216
+      "researched": 80,
+      "words": 32852
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 32,
-      "words": 14810
+      "researched": 38,
+      "words": 18556
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 32,
-      "words": 15011
+      "researched": 38,
+      "words": 18393
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 32,
-      "words": 14636
+      "researched": 38,
+      "words": 18135
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 32,
-      "words": 14611
+      "researched": 38,
+      "words": 17492
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 32,
-      "words": 15371
+      "researched": 38,
+      "words": 18727
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 50,
-      "words": 24320
+      "researched": 60,
+      "words": 29552
     }
   ],
   "sections": [
@@ -86,7 +86,7 @@
       "area": "World Topics",
       "section": "Global challenges",
       "total": 50,
-      "researched": 20
+      "researched": 30
     },
     {
       "area": "World Topics",
@@ -146,7 +146,7 @@
       "area": "Trading Stocks",
       "section": "Market basics",
       "total": 50,
-      "researched": 28
+      "researched": 34
     },
     {
       "area": "Trading Stocks",
@@ -182,7 +182,7 @@
       "area": "Medicine",
       "section": "History of medicine",
       "total": 50,
-      "researched": 27
+      "researched": 33
     },
     {
       "area": "Medicine",
@@ -278,7 +278,7 @@
       "area": "Health",
       "section": "Nutrition",
       "total": 50,
-      "researched": 28
+      "researched": 34
     },
     {
       "area": "Health",
@@ -338,7 +338,7 @@
       "area": "Games",
       "section": "Game history",
       "total": 50,
-      "researched": 26
+      "researched": 32
     },
     {
       "area": "Games",
@@ -410,7 +410,7 @@
       "area": "History",
       "section": "Prehistory and ancient world",
       "total": 50,
-      "researched": 26
+      "researched": 32
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 50
+      "researched": 60
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,48 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-20",
+      "area": "world",
+      "learned": "researched 10 pages: \u00dclle Madise became Estonia's president on 12 Oct 2026; Equatorial Guinea made Ciudad de la Paz its capital in Jan 2026; Finland's president made a state visit to India in March 2026",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "world-topics",
+      "learned": "researched 10 pages: 2025 global corruption index average hit a record low of 42 (India 39, rank 91); developing countries paid almost $1 trillion in interest in 2025; Jakarta is now the world's largest city",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "games",
+      "learned": "researched 6 pages: Steam hit 43.5 million users online at once on 11 Oct 2026; DreamHack ended its bring-your-own-computer LAN in May 2026; Ultima Online still runs after 29 years",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "health",
+      "learned": "researched 6 pages: Supreme Court gave FSSAI four months (26 Nov 2026) to bring front-of-pack sugar/salt/fat warnings; FSSAI said in July 2026 India has no legal \"energy drink\" category; at least 116 countries tax sugary drinks",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "history",
+      "learned": "researched 6 pages: Sanxingdui pits dated to 1201-1012 BCE (2025); tin in 1300 BCE shipwrecks off Israel came from Britain; a 2025 stalagmite study links the Western Zhou fall to a cold, dry spell",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "medicine",
+      "learned": "researched 6 pages: WHO TB Report 2026 counts 10.6 million cases, India about a quarter; first weekly insulin launched in India on 9 July 2026; India collected 1.46 crore blood units in 2024-25",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "trading",
+      "learned": "researched 6 pages: ICCL was renamed BSE Clearing Limited in 2026; rights issues now take 23 working days (SEBI, March 2025); dividend TDS moved to Section 393(1) of the new Income-tax Act from 1 Apr 2026",
+      "notes": 6
+    },
     {
       "date": "2026-12-20",
       "area": "world",
@@ -756,7 +798,7 @@
     },
     {
       "date": "2026-12-20",
-      "entries": 14
+      "entries": 21
     }
   ]
 }

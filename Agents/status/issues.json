@@ -103,5 +103,12 @@
     "problem": "Two pages cited personal LinkedIn posts (child-marriage, and liquidity in trading), which need Groot's OK",
     "fix": "Lead removed both; liquidity date now sourced to Mint, child-marriage figure still backed by UNFPA India",
     "fixed": true
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research (all)",
+    "problem": "Firecrawl daily credits ran out partway through the run",
+    "fix": "Agents switched to WebSearch/WebFetch; credits refresh daily",
+    "fixed": true
   }
 ]
