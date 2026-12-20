@@ -569,5 +569,61 @@
     "status": "ok",
     "items": 50,
     "problems": "All 50 pages passed checks; repo remote updated to Second-brain"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl out of credits; Worldometers/Wikipedia population pages blocked by permission timeout; some Sahara Reporters facts from headlines only"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl out of credits; used WebSearch/WebFetch"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; two Wikipedia PlayStation pages blocked by permission timeout; PS5 Digital/Pro India prices unconfirmed"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; Copenhagen sports study figures from a news write-up"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; some Wikipedia/Diamond pages blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; several Wikipedia pages blocked by permission timeout, facts checked elsewhere"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; NSE Wikipedia page blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "All 50 pages passed checks (second batch today)"
   }
 ]

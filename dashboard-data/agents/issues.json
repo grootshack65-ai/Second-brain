@@ -6,6 +6,13 @@
     "fix": "Agents switched to WebSearch/WebFetch and other sources; all 50 pages finished"
   },
   {
+    "date": "2026-12-21",
+    "agent": "research-lead",
+    "problem": "Firecrawl daily credits ran out at the start of the run; all 7 research agents fell back to WebSearch/WebFetch. Some WebFetch pages (mostly Wikipedia) were blocked by permission prompts timing out.",
+    "fix": "Pages written from other sources; Firecrawl credits reset daily around 06:29 UTC",
+    "fixed": false
+  },
+  {
     "date": "2026-12-20",
     "agent": "research-world-topics",
     "problem": "Two pages cited personal LinkedIn posts (child-marriage, and liquidity in trading), which need Groot's OK",

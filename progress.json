@@ -2,53 +2,53 @@
   "updated": "2026-12-21",
   "totals": {
     "topics": 4029,
-    "researched": 536,
-    "words": 272232,
+    "researched": 586,
+    "words": 300048,
     "personal_notes": 9,
-    "log_entries": 81
+    "log_entries": 88
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 120,
-      "words": 56024
+      "researched": 130,
+      "words": 61727
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 68,
-      "words": 35881
+      "researched": 74,
+      "words": 39515
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 62,
-      "words": 33176
+      "researched": 68,
+      "words": 36872
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 62,
-      "words": 31204
+      "researched": 68,
+      "words": 34227
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 62,
-      "words": 31362
+      "researched": 68,
+      "words": 34275
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 62,
-      "words": 32138
+      "researched": 68,
+      "words": 35734
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 100,
-      "words": 52447
+      "researched": 110,
+      "words": 57698
     }
   ],
   "sections": [
@@ -62,7 +62,7 @@
       "area": "World Topics",
       "section": "Big ideas in society",
       "total": 50,
-      "researched": 20
+      "researched": 30
     },
     {
       "area": "World Topics",
@@ -152,7 +152,7 @@
       "area": "Trading Stocks",
       "section": "Market history and crashes",
       "total": 50,
-      "researched": 14
+      "researched": 20
     },
     {
       "area": "Trading Stocks",
@@ -230,7 +230,7 @@
       "area": "Medicine",
       "section": "The human body",
       "total": 50,
-      "researched": 7
+      "researched": 13
     },
     {
       "area": "Health",
@@ -242,7 +242,7 @@
       "area": "Health",
       "section": "Exercise and fitness",
       "total": 50,
-      "researched": 9
+      "researched": 15
     },
     {
       "area": "Health",
@@ -308,7 +308,7 @@
       "area": "Games",
       "section": "Consoles and hardware",
       "total": 49,
-      "researched": 8
+      "researched": 14
     },
     {
       "area": "Games",
@@ -368,7 +368,7 @@
       "area": "History",
       "section": "Classical world",
       "total": 50,
-      "researched": 6
+      "researched": 12
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 100
+      "researched": 110
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,48 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-21",
+      "area": "world",
+      "learned": "researched 10 pages: Madagascar's military leader named an anti-corruption chief as PM (Mar 2026); Malta's Labour won a record fourth election (May 2026); Mauritius says a 2-month roadmap could settle the Chagos deal (Dec 2026)",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-21",
+      "area": "world-topics",
+      "learned": "researched 10 pages: India 132nd in the 2026 Index of Economic Freedom; Women's Reservation Act in force from 16 Apr 2026 but seats wait for the census; SVAMITVA has made about 3.24 crore property cards",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-21",
+      "area": "games",
+      "learned": "researched 6 pages: PS5 passed 100 million shipped (Nov 2026); PS5 India price rose to Rs 69,990; PS3 store closes in India in July 2027",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "health",
+      "learned": "researched 6 pages: 7,000 steps a day linked to 47% lower risk of early death; 10,000-step goal began as a 1965 Japanese ad; Yoga Day 2026 theme was Yoga for Healthy Ageing",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "history",
+      "learned": "researched 6 pages: Egypt found big foundations that may be part of Alexander's tomb complex (Nov 2026); Herculaneum scrolls place Plato's grave in the Academy garden; Mieza digs found the school where Aristotle likely taught Alexander",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "medicine",
+      "learned": "researched 6 pages: India did a record 20,138 organ transplants in 2025; 39% of city adults studied had non-alcohol fatty liver; about 76% of stomach cancers linked to treatable H. pylori",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "trading",
+      "learned": "researched 6 pages: NSE finally listed on 24 Sep 2026, on rival BSE; direct mutual fund plans became the default from 1 Nov 2026; Enron bankruptcy turned 25 on 2 Dec 2026",
+      "notes": 6
+    },
     {
       "date": "2026-12-21",
       "area": "world",
@@ -982,7 +1024,7 @@
     },
     {
       "date": "2026-12-21",
-      "entries": 7
+      "entries": 14
     }
   ]
 }
