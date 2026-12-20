@@ -396,10 +396,10 @@
   {
     "date": "2026-12-20",
     "agent": "github-gems",
-    "status": "partial",
+    "status": "ok",
     "items": 8,
-    "sources": 10,
-    "problems": 2,
-    "note": "Daily brief: OpenTick, blender-anything, PaperDraw top 3; Show HN and repo commit checks not reachable"
+    "sources": 12,
+    "problems": 1,
+    "note": "Daily brief: OpenTick, blender-anything, PaperDraw top 3; Show HN and commit counts filled in later with Crawl4AI"
   }
 ]
