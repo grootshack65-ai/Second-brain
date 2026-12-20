@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **62 of 522**
+Researched so far: **68 of 522**
 
 ## Nutrition
 
@@ -74,12 +74,12 @@ Researched so far: **62 of 522**
 - ✅ [[stretching|Stretching]]
 - ✅ [[warm-up-and-cool-down|Warm-up and cool-down]]
 - ✅ [[running|Running]]
-- [[walking|Walking]]
-- [[cycling|Cycling]]
-- [[swimming|Swimming]]
-- [[yoga|Yoga]]
-- [[pranayama|Pranayama]]
-- [[team-sports-and-health|Team sports and health]]
+- ✅ [[walking|Walking]]
+- ✅ [[cycling|Cycling]]
+- ✅ [[swimming|Swimming]]
+- ✅ [[yoga|Yoga]]
+- ✅ [[pranayama|Pranayama]]
+- ✅ [[team-sports-and-health|Team sports and health]]
 - [[cricket-fitness|Cricket fitness]]
 - [[football-fitness|Football fitness]]
 - [[badminton|Badminton]]

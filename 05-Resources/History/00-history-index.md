@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **62 of 500**
+Researched so far: **68 of 500**
 
 ## Prehistory and ancient world
 
@@ -71,12 +71,12 @@ Researched so far: **62 of 500**
 - ✅ [[greek-democracy|Greek democracy]]
 - ✅ [[greek-philosophy|Greek philosophy]]
 - ✅ [[socrates|Socrates]]
-- [[plato|Plato]]
-- [[aristotle|Aristotle]]
-- [[persian-wars|Persian Wars]]
-- [[peloponnesian-war|Peloponnesian War]]
-- [[alexander-the-great|Alexander the Great]]
-- [[hellenistic-world|Hellenistic world]]
+- ✅ [[plato|Plato]]
+- ✅ [[aristotle|Aristotle]]
+- ✅ [[persian-wars|Persian Wars]]
+- ✅ [[peloponnesian-war|Peloponnesian War]]
+- ✅ [[alexander-the-great|Alexander the Great]]
+- ✅ [[hellenistic-world|Hellenistic world]]
 - [[library-of-alexandria|Library of Alexandria]]
 - [[roman-republic|Roman Republic]]
 - [[julius-caesar|Julius Caesar]]

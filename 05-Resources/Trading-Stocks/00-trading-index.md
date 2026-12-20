@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **68 of 503**
+Researched so far: **74 of 503**
 
 ## Market basics
 
@@ -79,12 +79,12 @@ Researched so far: **68 of 503**
 - ✅ [[black-monday-1987|Black Monday 1987]]
 - ✅ [[japanese-asset-bubble|Japanese asset bubble]]
 - ✅ [[harshad-mehta-scam-1992|Harshad Mehta scam 1992]]
-- [[creation-of-nse|Creation of NSE]]
-- [[founding-of-sebi|Founding of SEBI]]
-- [[asian-financial-crisis-1997|Asian financial crisis 1997]]
-- [[ltcm-collapse|LTCM collapse]]
-- [[dot-com-bubble|Dot-com bubble]]
-- [[enron-scandal|Enron scandal]]
+- ✅ [[creation-of-nse|Creation of NSE]]
+- ✅ [[founding-of-sebi|Founding of SEBI]]
+- ✅ [[asian-financial-crisis-1997|Asian financial crisis 1997]]
+- ✅ [[ltcm-collapse|LTCM collapse]]
+- ✅ [[dot-com-bubble|Dot-com bubble]]
+- ✅ [[enron-scandal|Enron scandal]]
 - [[ketan-parekh-scam|Ketan Parekh scam]]
 - [[2008-global-financial-crisis|2008 global financial crisis]]
 - [[lehman-brothers-collapse|Lehman Brothers collapse]]

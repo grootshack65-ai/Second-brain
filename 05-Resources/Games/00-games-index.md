@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **62 of 500**
+Researched so far: **68 of 500**
 
 ## Game history
 
@@ -73,12 +73,12 @@ Researched so far: **62 of 500**
 - ✅ [[nes|NES]]
 - ✅ [[snes|SNES]]
 - ✅ [[sega-genesis|Sega Genesis]]
-- [[playstation-1|PlayStation 1]]
-- [[playstation-2|PlayStation 2]]
-- [[playstation-3|PlayStation 3]]
-- [[playstation-4|PlayStation 4]]
-- [[playstation-5|PlayStation 5]]
-- [[xbox-360|Xbox 360]]
+- ✅ [[playstation-1|PlayStation 1]]
+- ✅ [[playstation-2|PlayStation 2]]
+- ✅ [[playstation-3|PlayStation 3]]
+- ✅ [[playstation-4|PlayStation 4]]
+- ✅ [[playstation-5|PlayStation 5]]
+- ✅ [[xbox-360|Xbox 360]]
 - [[xbox-one|Xbox One]]
 - [[xbox-series-x-and-s|Xbox Series X and S]]
 - [[nintendo-gamecube|Nintendo GameCube]]

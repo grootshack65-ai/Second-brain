@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **62 of 501**
+Researched so far: **68 of 501**
 
 ## History of medicine
 
@@ -72,12 +72,12 @@ Researched so far: **62 of 501**
 - ✅ [[blood-vessels|Blood vessels]]
 - ✅ [[blood|Blood]]
 - ✅ [[the-lungs|The lungs]]
-- [[the-digestive-system|The digestive system]]
-- [[the-stomach|The stomach]]
-- [[the-liver|The liver]]
-- [[the-kidneys|The kidneys]]
-- [[the-pancreas|The pancreas]]
-- [[the-intestines|The intestines]]
+- ✅ [[the-digestive-system|The digestive system]]
+- ✅ [[the-stomach|The stomach]]
+- ✅ [[the-liver|The liver]]
+- ✅ [[the-kidneys|The kidneys]]
+- ✅ [[the-pancreas|The pancreas]]
+- ✅ [[the-intestines|The intestines]]
 - [[the-gut-microbiome|The gut microbiome]]
 - [[the-brain-and-nervous-system|The brain and nervous system]]
 - [[the-spinal-cord|The spinal cord]]

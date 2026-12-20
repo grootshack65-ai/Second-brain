@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **120 of 500**
+Researched so far: **130 of 500**
 
 ## Core topics
 
@@ -138,16 +138,16 @@ Researched so far: **120 of 500**
 - ✅ [[meritocracy|Meritocracy]]
 - ✅ [[welfare-state|Welfare state]]
 - ✅ [[universal-healthcare|Universal healthcare]]
-- [[free-markets|Free markets]]
-- [[property-rights|Property rights]]
-- [[civil-society|Civil society]]
-- [[non-violence|Non-violence]]
-- [[civil-disobedience|Civil disobedience]]
-- [[feminism|Feminism]]
-- [[environmentalism|Environmentalism]]
-- [[animal-rights|Animal rights]]
-- [[consumerism|Consumerism]]
-- [[minimalism|Minimalism]]
+- ✅ [[free-markets|Free markets]]
+- ✅ [[property-rights|Property rights]]
+- ✅ [[civil-society|Civil society]]
+- ✅ [[non-violence|Non-violence]]
+- ✅ [[civil-disobedience|Civil disobedience]]
+- ✅ [[feminism|Feminism]]
+- ✅ [[environmentalism|Environmentalism]]
+- ✅ [[animal-rights|Animal rights]]
+- ✅ [[consumerism|Consumerism]]
+- ✅ [[minimalism|Minimalism]]
 - [[individualism-vs-collectivism|Individualism vs collectivism]]
 - [[tradition-and-modernity|Tradition and modernity]]
 - [[multiculturalism|Multiculturalism]]
