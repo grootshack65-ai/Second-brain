@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **32 of 500**
+Researched so far: **38 of 500**
 
 ## Game history
 
@@ -38,12 +38,12 @@ Researched so far: **32 of 500**
 - ✅ [[quake|Quake]]
 - ✅ [[rise-of-playstation|Rise of PlayStation]]
 - ✅ [[nintendo-64|Nintendo 64]]
-- [[rise-of-pc-gaming|Rise of PC gaming]]
-- [[lan-parties|LAN parties]]
-- [[rise-of-online-gaming|Rise of online gaming]]
-- [[ultima-online|Ultima Online]]
-- [[everquest|EverQuest]]
-- [[world-of-warcraft|World of Warcraft]]
+- ✅ [[rise-of-pc-gaming|Rise of PC gaming]]
+- ✅ [[lan-parties|LAN parties]]
+- ✅ [[rise-of-online-gaming|Rise of online gaming]]
+- ✅ [[ultima-online|Ultima Online]]
+- ✅ [[everquest|EverQuest]]
+- ✅ [[world-of-warcraft|World of Warcraft]]
 - [[rise-of-xbox|Rise of Xbox]]
 - [[halo|Halo]]
 - [[xbox-live|Xbox Live]]

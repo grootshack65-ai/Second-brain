@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **32 of 503**
+Researched so far: **38 of 503**
 
 ## Market basics
 
@@ -39,12 +39,12 @@ Researched so far: **32 of 503**
 - ✅ [[brokers-and-discount-brokers|Brokers and discount brokers]]
 - ✅ [[demat-accounts|Demat accounts]]
 - ✅ [[trading-accounts|Trading accounts]]
-- [[settlement-cycle-t-1|Settlement cycle T+1]]
-- [[clearing-corporations|Clearing corporations]]
-- [[dividends|Dividends]]
-- [[stock-splits|Stock splits]]
-- [[bonus-shares|Bonus shares]]
-- [[rights-issues|Rights issues]]
+- ✅ [[settlement-cycle-t-1|Settlement cycle T+1]]
+- ✅ [[clearing-corporations|Clearing corporations]]
+- ✅ [[dividends|Dividends]]
+- ✅ [[stock-splits|Stock splits]]
+- ✅ [[bonus-shares|Bonus shares]]
+- ✅ [[rights-issues|Rights issues]]
 - [[buybacks|Buybacks]]
 - [[delisting|Delisting]]
 - [[face-value-vs-market-value|Face value vs market value]]

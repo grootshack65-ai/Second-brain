@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **50 of 1006**
+Researched so far: **60 of 1006**
 
 ## Countries
 
@@ -62,16 +62,16 @@ Researched so far: **50 of 1006**
 - ✅ [[djibouti|Djibouti]]
 - ✅ [[dominica|Dominica]]
 - ✅ [[dominican-republic|Dominican Republic]]
-- [[ecuador|Ecuador]]
-- [[egypt|Egypt]]
-- [[el-salvador|El Salvador]]
-- [[equatorial-guinea|Equatorial Guinea]]
-- [[eritrea|Eritrea]]
-- [[estonia|Estonia]]
-- [[eswatini|Eswatini]]
-- [[ethiopia|Ethiopia]]
-- [[fiji|Fiji]]
-- [[finland|Finland]]
+- ✅ [[ecuador|Ecuador]]
+- ✅ [[egypt|Egypt]]
+- ✅ [[el-salvador|El Salvador]]
+- ✅ [[equatorial-guinea|Equatorial Guinea]]
+- ✅ [[eritrea|Eritrea]]
+- ✅ [[estonia|Estonia]]
+- ✅ [[eswatini|Eswatini]]
+- ✅ [[ethiopia|Ethiopia]]
+- ✅ [[fiji|Fiji]]
+- ✅ [[finland|Finland]]
 - [[france|France]]
 - [[gabon|Gabon]]
 - [[gambia|Gambia]]

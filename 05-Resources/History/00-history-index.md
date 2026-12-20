@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **32 of 500**
+Researched so far: **38 of 500**
 
 ## Prehistory and ancient world
 
@@ -38,12 +38,12 @@ Researched so far: **32 of 500**
 - ✅ [[harappa|Harappa]]
 - ✅ [[mohenjo-daro|Mohenjo-daro]]
 - ✅ [[dholavira|Dholavira]]
-- [[vedic-period|Vedic period]]
-- [[ancient-china|Ancient China]]
-- [[shang-dynasty|Shang dynasty]]
-- [[zhou-dynasty|Zhou dynasty]]
-- [[bronze-age|Bronze Age]]
-- [[bronze-age-collapse|Bronze Age collapse]]
+- ✅ [[vedic-period|Vedic period]]
+- ✅ [[ancient-china|Ancient China]]
+- ✅ [[shang-dynasty|Shang dynasty]]
+- ✅ [[zhou-dynasty|Zhou dynasty]]
+- ✅ [[bronze-age|Bronze Age]]
+- ✅ [[bronze-age-collapse|Bronze Age collapse]]
 - [[iron-age|Iron Age]]
 - [[hittites|Hittites]]
 - [[phoenicians|Phoenicians]]

@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **70 of 500**
+Researched so far: **80 of 500**
 
 ## Core topics
 
@@ -85,16 +85,16 @@ Researched so far: **70 of 500**
 - ✅ [[misinformation|Misinformation]]
 - ✅ [[fake-news|Fake news]]
 - ✅ [[online-radicalisation|Online radicalisation]]
-- [[illegal-drug-trade|Illegal drug trade]]
-- [[corruption-worldwide|Corruption worldwide]]
-- [[tax-havens|Tax havens]]
-- [[debt-crises-in-poor-countries|Debt crises in poor countries]]
-- [[youth-unemployment|Youth unemployment]]
-- [[brain-drain|Brain drain]]
-- [[ageing-societies|Ageing societies]]
-- [[falling-birth-rates|Falling birth rates]]
-- [[urban-overcrowding|Urban overcrowding]]
-- [[traffic-and-congestion|Traffic and congestion]]
+- ✅ [[illegal-drug-trade|Illegal drug trade]]
+- ✅ [[corruption-worldwide|Corruption worldwide]]
+- ✅ [[tax-havens|Tax havens]]
+- ✅ [[debt-crises-in-poor-countries|Debt crises in poor countries]]
+- ✅ [[youth-unemployment|Youth unemployment]]
+- ✅ [[brain-drain|Brain drain]]
+- ✅ [[ageing-societies|Ageing societies]]
+- ✅ [[falling-birth-rates|Falling birth rates]]
+- ✅ [[urban-overcrowding|Urban overcrowding]]
+- ✅ [[traffic-and-congestion|Traffic and congestion]]
 - [[food-waste|Food waste]]
 - [[overfishing|Overfishing]]
 - [[water-conflicts|Water conflicts]]

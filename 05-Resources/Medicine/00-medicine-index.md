@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **32 of 501**
+Researched so far: **38 of 501**
 
 ## History of medicine
 
@@ -38,12 +38,12 @@ Researched so far: **32 of 501**
 - ✅ [[john-snow-and-cholera|John Snow and cholera]]
 - ✅ [[germ-theory|Germ theory]]
 - ✅ [[louis-pasteur|Louis Pasteur]]
-- [[robert-koch|Robert Koch]]
-- [[joseph-lister-and-antiseptics|Joseph Lister and antiseptics]]
-- [[discovery-of-x-rays|Discovery of X-rays]]
-- [[marie-curie-and-radiation|Marie Curie and radiation]]
-- [[discovery-of-blood-groups|Discovery of blood groups]]
-- [[discovery-of-insulin|Discovery of insulin]]
+- ✅ [[robert-koch|Robert Koch]]
+- ✅ [[joseph-lister-and-antiseptics|Joseph Lister and antiseptics]]
+- ✅ [[discovery-of-x-rays|Discovery of X-rays]]
+- ✅ [[marie-curie-and-radiation|Marie Curie and radiation]]
+- ✅ [[discovery-of-blood-groups|Discovery of blood groups]]
+- ✅ [[discovery-of-insulin|Discovery of insulin]]
 - [[discovery-of-penicillin|Discovery of penicillin]]
 - ✅ [[history-of-surgery|History of surgery]]
 - [[history-of-nursing|History of nursing]]

@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **32 of 522**
+Researched so far: **38 of 522**
 
 ## Nutrition
 
@@ -40,12 +40,12 @@ Researched so far: **32 of 522**
 - ✅ [[nuts-and-seeds|Nuts and seeds]]
 - ✅ [[sugar-and-health|Sugar and health]]
 - ✅ [[salt-and-health|Salt and health]]
-- [[processed-foods|Processed foods]]
-- [[ultra-processed-foods|Ultra-processed foods]]
-- [[fast-food|Fast food]]
-- [[energy-drinks|Energy drinks]]
-- [[caffeine|Caffeine]]
-- [[soft-drinks|Soft drinks]]
+- ✅ [[processed-foods|Processed foods]]
+- ✅ [[ultra-processed-foods|Ultra-processed foods]]
+- ✅ [[fast-food|Fast food]]
+- ✅ [[energy-drinks|Energy drinks]]
+- ✅ [[caffeine|Caffeine]]
+- ✅ [[soft-drinks|Soft drinks]]
 - [[reading-food-labels|Reading food labels]]
 - [[food-allergies|Food allergies]]
 - [[lactose-intolerance|Lactose intolerance]]
