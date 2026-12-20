@@ -233,6 +233,15 @@
     "note": "On request: free, self-run alternatives to Firecrawl"
   },
   {
+    "date": "2026-12-20",
+    "agent": "github-gems",
+    "status": "partial",
+    "items": 8,
+    "sources": 10,
+    "problems": 2,
+    "note": "Daily brief: OpenTick, blender-anything, PaperDraw top 3; Show HN and repo commit checks not reachable"
+  },
+  {
     "date": "2026-12-19",
     "agent": "weather",
     "status": "partial",

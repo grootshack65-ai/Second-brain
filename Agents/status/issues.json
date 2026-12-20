@@ -117,5 +117,11 @@
     "problem": "Firecrawl credits ran out again (resets 2026-12-21 06:30 UTC); about 10 page fetches blocked by unanswered permission prompts",
     "fix": "Agents used other sources; a few facts rest on search summaries only",
     "fixed": true
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "github-gems",
+    "problem": "Hacker News Show HN blocked (proxy 403, WebFetch permission timed out, Firecrawl out of credits); GitHub repo API (commits, contributors) not open to scheduled run",
+    "fix": "Used GitHub search API and README files from raw.githubusercontent.com instead; picks checked by README, stars and age only"
   }
 ]

@@ -35,6 +35,7 @@ People imagined thinking machines for centuries, but AI as a real field began af
 - AI is now strong enough at maths that a research group claimed an AI system proved an old geometry problem (not yet checked by others).
 - Big worries: jobs, cheating at school, fake images and videos, security, and how much electricity data centres use.
 - 2026-12-19 (agent update): On GitHub, AI agents that see your screen and click for you are the fastest-growing kind of project (freefall, opensky). Anthropic released Rattle, a research language for proving code correct, which passed 12,000 stars in under two days. Sources: https://github.com/walidboulanouar/freefall , https://github.com/anthropics/rattle . [[Agents/reports/2026-12-19]]
+- 2026-12-20 (agent update): New GitHub projects let AI agents run a real iPhone by voice (stardive), rebuild a room in Blender from a phone video (blender-anything) and draw research-paper figures (PaperDraw). Sources: https://github.com/DanielOu1208/stardive , https://github.com/TiElixir/blender-anything , https://github.com/xzx34/PaperDraw . [[2026-12-20]]
 
 ## Words to know
 - **Model** - the trained AI "brain".
