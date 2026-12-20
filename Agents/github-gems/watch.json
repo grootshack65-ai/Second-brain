@@ -1986,5 +1986,68 @@
    "2026-12-19": 862
   },
   "status": "watching"
+ },
+ "unclecode/crawl4ai": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 89206
+  },
+  "status": "briefed"
+ },
+ "0xMassi/webclaw": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 2508
+  },
+  "status": "briefed"
+ },
+ "fastcrw/crw": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 1405
+  },
+  "status": "briefed"
+ },
+ "karust/openserp": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 1691
+  },
+  "status": "briefed"
+ },
+ "DasDigitaleMomentum/searxNcrawl": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 207
+  },
+  "status": "briefed"
+ },
+ "adbar/trafilatura": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 7356
+  },
+  "status": "briefed"
+ },
+ "groktopus/groktocrawl": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 90
+  },
+  "status": "briefed"
+ },
+ "vakra-dev/reader": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 587
+  },
+  "status": "briefed"
+ },
+ "lumpinif/deepcrawl": {
+  "first_seen": "2026-12-20",
+  "stars": {
+   "2026-12-20": 714
+  },
+  "status": "briefed"
  }
 }

@@ -224,6 +224,15 @@
     "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; Wikipedia Steam page blocked by permission timeout"
   },
   {
+    "date": "2026-12-20",
+    "agent": "github-gems",
+    "status": "ok",
+    "items": 10,
+    "sources": 11,
+    "problems": 0,
+    "note": "On request: free, self-run alternatives to Firecrawl"
+  },
+  {
     "date": "2026-12-19",
     "agent": "weather",
     "status": "partial",

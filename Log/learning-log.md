@@ -8,6 +8,7 @@ updated: 2026-12-20
 Every session where we learn or search something gets an entry here. Newest first. Format: `- YYYY-MM-DD | area | what was learned | notes changed`
 
 ## Entries
+- 2026-12-20 | github | free Firecrawl-style tools: Crawl4AI (run it yourself), webclaw, fastCRW, OpenSERP for free search | [[2026-12-20-free-firecrawl-alternatives]]
 - 2026-12-20 | world | researched 10 pages: Adama Barrow won a third term in Gambia on 5 Dec 2026; Germany may get its first woman president (Ilse Aigner) on 30 Jan 2027; Grenada's NDC won 14 of 15 seats on 5 Nov 2026 | [[france]], [[gabon]], [[gambia]], [[georgia-country]], [[germany]], [[ghana]], [[greece]], [[grenada]], [[guatemala]], [[guinea]]
 - 2026-12-20 | world-topics | researched 10 pages: Indus treaty court ruled on 31 Aug 2026 that the treaty is still in force (India rejects it); FAO says 37.6% of fish stocks are overfished (June 2026); 2 billion people are still offline (ITU 2026) | [[food-waste]], [[overfishing]], [[water-conflicts]], [[land-grabbing]], [[mining-and-the-environment]], [[rare-earth-minerals]], [[critical-minerals-race]], [[loneliness-epidemic]], [[digital-divide]], [[ai-and-jobs]]
 - 2026-12-20 | games | researched 6 pages: Halo came to PS5 for the first time in July 2026; Asha Sharma became Microsoft Gaming CEO in Feb 2026; India's online gaming rules took effect 1 May 2026 | [[rise-of-xbox]], [[halo]], [[xbox-live]], [[steam-launch]], [[rise-of-mobile-games]], [[snake-on-nokia]]

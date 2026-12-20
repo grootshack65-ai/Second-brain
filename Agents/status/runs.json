@@ -383,5 +383,14 @@
     "status": "ok",
     "items": 50,
     "problems": "Checked all 50 pages (sections, links, sources, no doses); no fixes needed"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "github-gems",
+    "status": "ok",
+    "items": 10,
+    "sources": 11,
+    "problems": 0,
+    "note": "On request: free, self-run alternatives to Firecrawl"
   }
 ]
