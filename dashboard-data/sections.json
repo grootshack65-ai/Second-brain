@@ -9,7 +9,7 @@
     "area": "World Topics",
     "section": "Big ideas in society",
     "total": 50,
-    "researched": 0
+    "researched": 10
   },
   {
     "area": "World Topics",
@@ -93,13 +93,13 @@
     "area": "Trading Stocks",
     "section": "Market basics",
     "total": 50,
-    "researched": 46
+    "researched": 50
   },
   {
     "area": "Trading Stocks",
     "section": "Market history and crashes",
     "total": 50,
-    "researched": 0
+    "researched": 8
   },
   {
     "area": "Trading Stocks",
@@ -129,7 +129,7 @@
     "area": "Medicine",
     "section": "History of medicine",
     "total": 50,
-    "researched": 45
+    "researched": 50
   },
   {
     "area": "Medicine",
@@ -177,7 +177,7 @@
     "area": "Medicine",
     "section": "The human body",
     "total": 50,
-    "researched": 0
+    "researched": 1
   },
   {
     "area": "Health",
@@ -189,7 +189,7 @@
     "area": "Health",
     "section": "Exercise and fitness",
     "total": 50,
-    "researched": 1
+    "researched": 3
   },
   {
     "area": "Health",
@@ -225,7 +225,7 @@
     "area": "Health",
     "section": "Nutrition",
     "total": 50,
-    "researched": 46
+    "researched": 50
   },
   {
     "area": "Health",
@@ -285,7 +285,7 @@
     "area": "Games",
     "section": "Game history",
     "total": 50,
-    "researched": 44
+    "researched": 50
   },
   {
     "area": "Games",
@@ -357,7 +357,7 @@
     "area": "History",
     "section": "Prehistory and ancient world",
     "total": 50,
-    "researched": 44
+    "researched": 50
   },
   {
     "area": "History",
@@ -369,7 +369,7 @@
     "area": "World Encyclopedia",
     "section": "Countries",
     "total": 195,
-    "researched": 80
+    "researched": 90
   },
   {
     "area": "World Encyclopedia",

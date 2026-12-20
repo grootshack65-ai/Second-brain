@@ -1,6 +1,48 @@
 [
   {
     "date": "2026-12-20",
+    "area": "world",
+    "learned": "researched 10 pages: Gadi Eisenkot became Israel's PM on 10 Dec 2026 after a 58-50 Knesset vote; Kazakhstan's new constitution created a one-house Kurultai; Kiribati ordered Canton Island moved to Tarawa",
+    "notes": 10
+  },
+  {
+    "date": "2026-12-20",
+    "area": "world-topics",
+    "learned": "researched 10 pages: India ranks 88th of 143 in the WJP Rule of Law Index 2026; 16th Finance Commission kept states' share at 41%; Gujarat passed a Uniform Civil Code",
+    "notes": 10
+  },
+  {
+    "date": "2026-12-20",
+    "area": "games",
+    "learned": "researched 6 pages: GTA VI made $3.79B on day one (19 Nov 2026); Twitch CEO Dan Clancy is stepping down; India's Online Gaming Rules 2026 began on 1 May",
+    "notes": 6
+  },
+  {
+    "date": "2026-12-20",
+    "area": "health",
+    "learned": "researched 6 pages: a 2024 study found about 70% of 36 Indian protein powders had wrong labels; ICMR's SAMPADA survey found anaemia in 46% of girls aged 10-19; 'aerobics' was coined in 1966",
+    "notes": 6
+  },
+  {
+    "date": "2026-12-20",
+    "area": "history",
+    "learned": "researched 6 pages: a 5,000-year-old Stonehenge 'prototype' found at Bulford in June 2026; Zhang Qian was held by the Xiongnu for 13 years; scholars still debate whether Lothal's basin was a dockyard",
+    "notes": 6
+  },
+  {
+    "date": "2026-12-20",
+    "area": "medicine",
+    "learned": "researched 6 pages: India did a record 20,138 organ transplants in 2025; a crater on Venus is named after Anandi Gopal Joshi; AIIMS began with a grant from New Zealand",
+    "notes": 6
+  },
+  {
+    "date": "2026-12-20",
+    "area": "trading",
+    "learned": "researched 12 pages (6 finished from a stopped run): the Buttonwood Agreement was only two sentences; the Dow took until 1954 to regain its 1929 high; India's STT on futures rose to 0.05% from 1 Apr 2026",
+    "notes": 12
+  },
+  {
+    "date": "2026-12-20",
     "area": "github",
     "learned": "OpenTick (free TradingView-style app in Rattle), blender-anything (phone video to Blender room), PaperDraw (AI draws paper figures)",
     "notes": 1

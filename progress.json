@@ -2,53 +2,53 @@
   "updated": "2026-12-20",
   "totals": {
     "topics": 4029,
-    "researched": 430,
-    "words": 209938,
+    "researched": 486,
+    "words": 244979,
     "personal_notes": 9,
-    "log_entries": 67
+    "log_entries": 74
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 100,
-      "words": 44350
+      "researched": 110,
+      "words": 50454
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 50,
-      "words": 25672
+      "researched": 62,
+      "words": 32393
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 50,
-      "words": 25478
+      "researched": 56,
+      "words": 29771
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 50,
-      "words": 24421
+      "researched": 56,
+      "words": 27966
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 50,
-      "words": 24581
+      "researched": 56,
+      "words": 28423
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 50,
-      "words": 25124
+      "researched": 56,
+      "words": 28897
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 80,
-      "words": 40312
+      "researched": 90,
+      "words": 47075
     }
   ],
   "sections": [
@@ -62,7 +62,7 @@
       "area": "World Topics",
       "section": "Big ideas in society",
       "total": 50,
-      "researched": 0
+      "researched": 10
     },
     {
       "area": "World Topics",
@@ -146,13 +146,13 @@
       "area": "Trading Stocks",
       "section": "Market basics",
       "total": 50,
-      "researched": 46
+      "researched": 50
     },
     {
       "area": "Trading Stocks",
       "section": "Market history and crashes",
       "total": 50,
-      "researched": 0
+      "researched": 8
     },
     {
       "area": "Trading Stocks",
@@ -182,7 +182,7 @@
       "area": "Medicine",
       "section": "History of medicine",
       "total": 50,
-      "researched": 45
+      "researched": 50
     },
     {
       "area": "Medicine",
@@ -230,7 +230,7 @@
       "area": "Medicine",
       "section": "The human body",
       "total": 50,
-      "researched": 0
+      "researched": 1
     },
     {
       "area": "Health",
@@ -242,7 +242,7 @@
       "area": "Health",
       "section": "Exercise and fitness",
       "total": 50,
-      "researched": 1
+      "researched": 3
     },
     {
       "area": "Health",
@@ -278,7 +278,7 @@
       "area": "Health",
       "section": "Nutrition",
       "total": 50,
-      "researched": 46
+      "researched": 50
     },
     {
       "area": "Health",
@@ -338,7 +338,7 @@
       "area": "Games",
       "section": "Game history",
       "total": 50,
-      "researched": 44
+      "researched": 50
     },
     {
       "area": "Games",
@@ -410,7 +410,7 @@
       "area": "History",
       "section": "Prehistory and ancient world",
       "total": 50,
-      "researched": 44
+      "researched": 50
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 80
+      "researched": 90
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,48 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-20",
+      "area": "world",
+      "learned": "researched 10 pages: Gadi Eisenkot became Israel's PM on 10 Dec 2026 after a 58-50 Knesset vote; Kazakhstan's new constitution created a one-house Kurultai; Kiribati ordered Canton Island moved to Tarawa",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "world-topics",
+      "learned": "researched 10 pages: India ranks 88th of 143 in the WJP Rule of Law Index 2026; 16th Finance Commission kept states' share at 41%; Gujarat passed a Uniform Civil Code",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-20",
+      "area": "games",
+      "learned": "researched 6 pages: GTA VI made $3.79B on day one (19 Nov 2026); Twitch CEO Dan Clancy is stepping down; India's Online Gaming Rules 2026 began on 1 May",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "health",
+      "learned": "researched 6 pages: a 2024 study found about 70% of 36 Indian protein powders had wrong labels; ICMR's SAMPADA survey found anaemia in 46% of girls aged 10-19; 'aerobics' was coined in 1966",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "history",
+      "learned": "researched 6 pages: a 5,000-year-old Stonehenge 'prototype' found at Bulford in June 2026; Zhang Qian was held by the Xiongnu for 13 years; scholars still debate whether Lothal's basin was a dockyard",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "medicine",
+      "learned": "researched 6 pages: India did a record 20,138 organ transplants in 2025; a crater on Venus is named after Anandi Gopal Joshi; AIIMS began with a grant from New Zealand",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-20",
+      "area": "trading",
+      "learned": "researched 12 pages (6 finished from a stopped run): the Buttonwood Agreement was only two sentences; the Dow took until 1954 to regain its 1929 high; India's STT on futures rose to 0.05% from 1 Apr 2026",
+      "notes": 12
+    },
     {
       "date": "2026-12-20",
       "area": "github",
@@ -894,7 +936,7 @@
     },
     {
       "date": "2026-12-20",
-      "entries": 37
+      "entries": 44
     }
   ]
 }

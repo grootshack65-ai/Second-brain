@@ -457,5 +457,61 @@
     "status": "ok",
     "items": 50,
     "problems": "Push rejected once (repo changed); rebased and merged the learning log. Repo was renamed to Second-brain; remote URL updated."
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. Pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. Pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. Pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. Pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. Pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. Pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl credits ran out; used WebSearch/WebFetch. Pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 56,
+    "problems": "Finished 6 trading pages left by a stopped run; removed one heavy line from the food page; repo moved to Second-brain, remote URL updated"
   }
 ]

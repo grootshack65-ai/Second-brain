@@ -123,5 +123,11 @@
     "agent": "github-gems",
     "problem": "Hacker News Show HN blocked (proxy 403, WebFetch permission timed out, Firecrawl out of credits); GitHub repo API (commits, contributors) not open to scheduled run",
     "fix": "Groot added the Crawl4AI plugin; used it to read Show HN and each repo page for commit counts. Contributor counts still not checked."
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research (evening run)",
+    "problem": "Firecrawl daily credits ran out on the first calls; resets 2026-12-21 06:29 UTC",
+    "fix": "All 7 agents used WebSearch and WebFetch instead; no pages lost"
   }
 ]
