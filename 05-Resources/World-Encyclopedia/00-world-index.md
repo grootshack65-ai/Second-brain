@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **70 of 1006**
+Researched so far: **80 of 1006**
 
 ## Countries
 
@@ -82,16 +82,16 @@ Researched so far: **70 of 1006**
 - ✅ [[grenada|Grenada]]
 - ✅ [[guatemala|Guatemala]]
 - ✅ [[guinea|Guinea]]
-- [[guinea-bissau|Guinea-Bissau]]
-- [[guyana|Guyana]]
-- [[haiti|Haiti]]
-- [[honduras|Honduras]]
-- [[hungary|Hungary]]
-- [[iceland|Iceland]]
-- [[india|India]]
-- [[indonesia|Indonesia]]
-- [[iran|Iran]]
-- [[iraq|Iraq]]
+- ✅ [[guinea-bissau|Guinea-Bissau]]
+- ✅ [[guyana|Guyana]]
+- ✅ [[haiti|Haiti]]
+- ✅ [[honduras|Honduras]]
+- ✅ [[hungary|Hungary]]
+- ✅ [[iceland|Iceland]]
+- ✅ [[india|India]]
+- ✅ [[indonesia|Indonesia]]
+- ✅ [[iran|Iran]]
+- ✅ [[iraq|Iraq]]
 - [[ireland|Ireland]]
 - [[israel|Israel]]
 - [[italy|Italy]]

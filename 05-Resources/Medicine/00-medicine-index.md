@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **44 of 501**
+Researched so far: **50 of 501**
 
 ## History of medicine
 
@@ -51,12 +51,12 @@ Researched so far: **44 of 501**
 - ✅ [[history-of-the-stethoscope|History of the stethoscope]]
 - ✅ [[history-of-vaccines|History of vaccines]]
 - ✅ [[polio-eradication-history|Polio eradication history]]
-- [[smallpox-eradication|Smallpox eradication]]
-- [[thalidomide-disaster|Thalidomide disaster]]
-- [[first-heart-transplant|First heart transplant]]
-- [[first-ivf-baby|First IVF baby]]
-- [[history-of-the-who|History of the WHO]]
-- [[history-of-aids-medicine|History of AIDS medicine]]
+- ✅ [[smallpox-eradication|Smallpox eradication]]
+- ✅ [[thalidomide-disaster|Thalidomide disaster]]
+- ✅ [[first-heart-transplant|First heart transplant]]
+- ✅ [[first-ivf-baby|First IVF baby]]
+- ✅ [[history-of-the-who|History of the WHO]]
+- ✅ [[history-of-aids-medicine|History of AIDS medicine]]
 - [[history-of-cancer-treatment|History of cancer treatment]]
 - [[history-of-organ-donation|History of organ donation]]
 - [[anandi-gopal-joshi|Anandi Gopal Joshi]]

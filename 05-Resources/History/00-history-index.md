@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **44 of 500**
+Researched so far: **50 of 500**
 
 ## Prehistory and ancient world
 
@@ -50,12 +50,12 @@ Researched so far: **44 of 500**
 - ✅ [[ancient-israel|Ancient Israel]]
 - ✅ [[minoans|Minoans]]
 - ✅ [[mycenaeans|Mycenaeans]]
-- [[olmecs|Olmecs]]
-- [[nubia-and-kush|Nubia and Kush]]
-- [[aksum|Aksum]]
-- [[persian-empire|Persian Empire]]
-- [[cyrus-the-great|Cyrus the Great]]
-- [[darius-and-xerxes|Darius and Xerxes]]
+- ✅ [[olmecs|Olmecs]]
+- ✅ [[nubia-and-kush|Nubia and Kush]]
+- ✅ [[aksum|Aksum]]
+- ✅ [[persian-empire|Persian Empire]]
+- ✅ [[cyrus-the-great|Cyrus the Great]]
+- ✅ [[darius-and-xerxes|Darius and Xerxes]]
 - [[zoroastrianism-history|Zoroastrianism history]]
 - [[silk-road-origins|Silk Road origins]]
 - [[stonehenge|Stonehenge]]

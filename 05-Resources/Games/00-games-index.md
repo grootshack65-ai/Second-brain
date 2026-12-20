@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **44 of 500**
+Researched so far: **50 of 500**
 
 ## Game history
 
@@ -50,12 +50,12 @@ Researched so far: **44 of 500**
 - ✅ [[steam-launch|Steam launch]]
 - ✅ [[rise-of-mobile-games|Rise of mobile games]]
 - ✅ [[snake-on-nokia|Snake on Nokia]]
-- [[angry-birds|Angry Birds]]
-- [[candy-crush|Candy Crush]]
-- [[rise-of-free-to-play|Rise of free-to-play]]
-- [[rise-of-battle-royale|Rise of battle royale]]
-- [[pubg|PUBG]]
-- [[fortnite|Fortnite]]
+- ✅ [[angry-birds|Angry Birds]]
+- ✅ [[candy-crush|Candy Crush]]
+- ✅ [[rise-of-free-to-play|Rise of free-to-play]]
+- ✅ [[rise-of-battle-royale|Rise of battle royale]]
+- ✅ [[pubg|PUBG]]
+- ✅ [[fortnite|Fortnite]]
 - [[rise-of-indie-games|Rise of indie games]]
 - [[rise-of-game-streaming|Rise of game streaming]]
 - [[twitch-history|Twitch history]]

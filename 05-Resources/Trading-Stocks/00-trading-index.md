@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **44 of 503**
+Researched so far: **50 of 503**
 
 ## Market basics
 
@@ -51,13 +51,13 @@ Researched so far: **44 of 503**
 - ✅ [[circuit-limits|Circuit limits]]
 - ✅ [[market-makers|Market makers]]
 - ✅ [[institutional-vs-retail-investors|Institutional vs retail investors]]
-- [[fiis-and-diis|FIIs and DIIs]]
-- [[mutual-funds|Mutual funds]]
+- ✅ [[fiis-and-diis|FIIs and DIIs]]
+- ✅ [[mutual-funds|Mutual funds]]
 - ✅ [[index-funds|Index funds]]
-- [[etfs|ETFs]]
-- [[sips|SIPs]]
-- [[bonds-basics|Bonds basics]]
-- [[government-securities|Government securities]]
+- ✅ [[etfs|ETFs]]
+- ✅ [[sips|SIPs]]
+- ✅ [[bonds-basics|Bonds basics]]
+- ✅ [[government-securities|Government securities]]
 - [[asset-classes|Asset classes]]
 - [[compounding|Compounding]]
 - [[inflation-and-returns|Inflation and returns]]

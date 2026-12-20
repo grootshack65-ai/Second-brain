@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **90 of 500**
+Researched so far: **100 of 500**
 
 ## Core topics
 
@@ -105,16 +105,16 @@ Researched so far: **90 of 500**
 - ✅ [[loneliness-epidemic|Loneliness epidemic]]
 - ✅ [[digital-divide|Digital divide]]
 - ✅ [[ai-and-jobs|AI and jobs]]
-- [[ai-safety|AI safety]]
-- [[surveillance-states|Surveillance states]]
-- [[privacy-in-the-digital-age|Privacy in the digital age]]
-- [[censorship|Censorship]]
-- [[press-freedom|Press freedom]]
-- [[election-interference|Election interference]]
-- [[political-polarisation|Political polarisation]]
-- [[populism|Populism]]
-- [[statelessness|Statelessness]]
-- [[child-soldiers|Child soldiers]]
+- ✅ [[ai-safety|AI safety]]
+- ✅ [[surveillance-states|Surveillance states]]
+- ✅ [[privacy-in-the-digital-age|Privacy in the digital age]]
+- ✅ [[censorship|Censorship]]
+- ✅ [[press-freedom|Press freedom]]
+- ✅ [[election-interference|Election interference]]
+- ✅ [[political-polarisation|Political polarisation]]
+- ✅ [[populism|Populism]]
+- ✅ [[statelessness|Statelessness]]
+- ✅ [[child-soldiers|Child soldiers]]
 
 ## Big ideas in society
 

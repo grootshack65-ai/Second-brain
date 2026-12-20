@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **44 of 522**
+Researched so far: **50 of 522**
 
 ## Nutrition
 
@@ -52,12 +52,12 @@ Researched so far: **44 of 522**
 - ✅ [[vegetarian-diets|Vegetarian diets]]
 - ✅ [[vegan-diets|Vegan diets]]
 - ✅ [[food-for-sports|Food for sports]]
-- [[food-for-studying|Food for studying]]
-- [[food-and-mood|Food and mood]]
-- [[food-safety-at-home|Food safety at home]]
-- [[street-food-safety|Street food safety]]
-- [[cooking-methods-and-nutrients|Cooking methods and nutrients]]
-- [[supplements|Supplements]]
+- ✅ [[food-for-studying|Food for studying]]
+- ✅ [[food-and-mood|Food and mood]]
+- ✅ [[food-safety-at-home|Food safety at home]]
+- ✅ [[street-food-safety|Street food safety]]
+- ✅ [[cooking-methods-and-nutrients|Cooking methods and nutrients]]
+- ✅ [[supplements|Supplements]]
 - [[protein-powders|Protein powders]]
 - [[healthy-relationship-with-food|Healthy relationship with food]]
 - [[myths-about-food|Myths about food]]
