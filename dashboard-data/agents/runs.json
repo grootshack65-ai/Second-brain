@@ -29,6 +29,13 @@
   },
   {
     "date": "2026-12-20",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "WebSearch/WebFetch only; pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
     "agent": "research-world",
     "status": "ok",
     "items": 10,
@@ -54,6 +61,13 @@
     "status": "ok",
     "items": 10,
     "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; Grenada governor-general left out (unconfirmed)"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "WebSearch/WebFetch only; pages a little over the word target; one Guyana background fact left without a search source"
   },
   {
     "date": "2026-12-20",
@@ -85,6 +99,13 @@
   },
   {
     "date": "2026-12-20",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "WebSearch/WebFetch only; pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
     "agent": "research-medicine",
     "status": "ok",
     "items": 6,
@@ -110,6 +131,13 @@
     "status": "ok",
     "items": 6,
     "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; Afghanistan late-2026 polio total unconfirmed, left out"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "WebSearch/WebFetch only; pages a little over the word target"
   },
   {
     "date": "2026-12-20",
@@ -141,6 +169,13 @@
   },
   {
     "date": "2026-12-20",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "Push rejected once (repo changed); rebased and merged the learning log. Repo was renamed to Second-brain; remote URL updated."
+  },
+  {
+    "date": "2026-12-20",
     "agent": "research-history",
     "status": "ok",
     "items": 6,
@@ -166,6 +201,13 @@
     "status": "ok",
     "items": 6,
     "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; 2 pages blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "WebSearch/WebFetch only; pages a little over the word target; Tehran Times blocked, so no 2026 Persepolis dig news"
   },
   {
     "date": "2026-12-20",
@@ -197,6 +239,13 @@
   },
   {
     "date": "2026-12-20",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "WebSearch/WebFetch only; pages a little over the word target"
+  },
+  {
+    "date": "2026-12-20",
     "agent": "research-games",
     "status": "ok",
     "items": 6,
@@ -222,6 +271,13 @@
     "status": "ok",
     "items": 6,
     "problems": "Firecrawl credits ran out partway; finished with WebSearch/WebFetch; Wikipedia Steam page blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-20",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "WebSearch/WebFetch only; pages a little over the word target; PUBG PEGI rating from a UK parent guide, not the PEGI site"
   },
   {
     "date": "2026-12-20",
