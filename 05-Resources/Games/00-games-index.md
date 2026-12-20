@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **56 of 500**
+Researched so far: **62 of 500**
 
 ## Game history
 
@@ -67,12 +67,12 @@ Researched so far: **56 of 500**
 
 - ✅ [[history-of-nintendo|History of Nintendo]]
 - ✅ [[history-of-playstation|History of PlayStation]]
-- [[history-of-xbox|History of Xbox]]
-- [[history-of-sega|History of Sega]]
-- [[atari-2600|Atari 2600]]
-- [[nes|NES]]
-- [[snes|SNES]]
-- [[sega-genesis|Sega Genesis]]
+- ✅ [[history-of-xbox|History of Xbox]]
+- ✅ [[history-of-sega|History of Sega]]
+- ✅ [[atari-2600|Atari 2600]]
+- ✅ [[nes|NES]]
+- ✅ [[snes|SNES]]
+- ✅ [[sega-genesis|Sega Genesis]]
 - [[playstation-1|PlayStation 1]]
 - [[playstation-2|PlayStation 2]]
 - [[playstation-3|PlayStation 3]]

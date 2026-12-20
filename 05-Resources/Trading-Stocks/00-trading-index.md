@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **62 of 503**
+Researched so far: **68 of 503**
 
 ## Market basics
 
@@ -73,12 +73,12 @@ Researched so far: **62 of 503**
 - ✅ [[panic-of-1907|Panic of 1907]]
 - ✅ [[wall-street-crash-of-1929|Wall Street Crash of 1929]]
 - ✅ [[great-depression-and-markets|Great Depression and markets]]
-- [[bretton-woods-and-markets|Bretton Woods and markets]]
-- [[nifty-fifty-era-in-the-1970s|Nifty Fifty era in the 1970s]]
-- [[1973-74-stock-market-crash|1973-74 stock market crash]]
-- [[black-monday-1987|Black Monday 1987]]
-- [[japanese-asset-bubble|Japanese asset bubble]]
-- [[harshad-mehta-scam-1992|Harshad Mehta scam 1992]]
+- ✅ [[bretton-woods-and-markets|Bretton Woods and markets]]
+- ✅ [[nifty-fifty-era-in-the-1970s|Nifty Fifty era in the 1970s]]
+- ✅ [[1973-74-stock-market-crash|1973-74 stock market crash]]
+- ✅ [[black-monday-1987|Black Monday 1987]]
+- ✅ [[japanese-asset-bubble|Japanese asset bubble]]
+- ✅ [[harshad-mehta-scam-1992|Harshad Mehta scam 1992]]
 - [[creation-of-nse|Creation of NSE]]
 - [[founding-of-sebi|Founding of SEBI]]
 - [[asian-financial-crisis-1997|Asian financial crisis 1997]]

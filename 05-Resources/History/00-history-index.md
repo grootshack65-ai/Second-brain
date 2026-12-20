@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **56 of 500**
+Researched so far: **62 of 500**
 
 ## Prehistory and ancient world
 
@@ -65,12 +65,12 @@ Researched so far: **56 of 500**
 
 ## Classical world
 
-- [[ancient-greece|Ancient Greece]]
-- [[athens|Athens]]
-- [[sparta|Sparta]]
-- [[greek-democracy|Greek democracy]]
-- [[greek-philosophy|Greek philosophy]]
-- [[socrates|Socrates]]
+- ✅ [[ancient-greece|Ancient Greece]]
+- ✅ [[athens|Athens]]
+- ✅ [[sparta|Sparta]]
+- ✅ [[greek-democracy|Greek democracy]]
+- ✅ [[greek-philosophy|Greek philosophy]]
+- ✅ [[socrates|Socrates]]
 - [[plato|Plato]]
 - [[aristotle|Aristotle]]
 - [[persian-wars|Persian Wars]]

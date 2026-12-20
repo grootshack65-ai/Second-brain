@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **110 of 500**
+Researched so far: **120 of 500**
 
 ## Core topics
 
@@ -128,16 +128,16 @@ Researched so far: **110 of 500**
 - ✅ [[federalism|Federalism]]
 - ✅ [[secularism|Secularism]]
 - ✅ [[rule-of-law|Rule of law]]
-- [[separation-of-powers|Separation of powers]]
-- [[freedom-of-speech|Freedom of speech]]
-- [[social-contract|Social contract]]
-- [[utilitarianism|Utilitarianism]]
-- [[human-dignity|Human dignity]]
-- [[justice|Justice]]
-- [[equality-of-opportunity|Equality of opportunity]]
-- [[meritocracy|Meritocracy]]
-- [[welfare-state|Welfare state]]
-- [[universal-healthcare|Universal healthcare]]
+- ✅ [[separation-of-powers|Separation of powers]]
+- ✅ [[freedom-of-speech|Freedom of speech]]
+- ✅ [[social-contract|Social contract]]
+- ✅ [[utilitarianism|Utilitarianism]]
+- ✅ [[human-dignity|Human dignity]]
+- ✅ [[justice|Justice]]
+- ✅ [[equality-of-opportunity|Equality of opportunity]]
+- ✅ [[meritocracy|Meritocracy]]
+- ✅ [[welfare-state|Welfare state]]
+- ✅ [[universal-healthcare|Universal healthcare]]
 - [[free-markets|Free markets]]
 - [[property-rights|Property rights]]
 - [[civil-society|Civil society]]

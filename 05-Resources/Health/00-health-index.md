@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **56 of 522**
+Researched so far: **62 of 522**
 
 ## Nutrition
 
@@ -68,12 +68,12 @@ Researched so far: **56 of 522**
 - ✅ [[exercise-and-the-body|Exercise and the body]]
 - ✅ [[benefits-of-exercise|Benefits of exercise]]
 - ✅ [[aerobic-exercise|Aerobic exercise]]
-- [[strength-training|Strength training]]
-- [[bodyweight-exercises|Bodyweight exercises]]
-- [[flexibility|Flexibility]]
-- [[stretching|Stretching]]
-- [[warm-up-and-cool-down|Warm-up and cool-down]]
-- [[running|Running]]
+- ✅ [[strength-training|Strength training]]
+- ✅ [[bodyweight-exercises|Bodyweight exercises]]
+- ✅ [[flexibility|Flexibility]]
+- ✅ [[stretching|Stretching]]
+- ✅ [[warm-up-and-cool-down|Warm-up and cool-down]]
+- ✅ [[running|Running]]
 - [[walking|Walking]]
 - [[cycling|Cycling]]
 - [[swimming|Swimming]]

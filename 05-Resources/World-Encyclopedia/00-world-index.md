@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **90 of 1006**
+Researched so far: **101 of 1006**
 
 ## Countries
 
@@ -102,16 +102,16 @@ Researched so far: **90 of 1006**
 - ✅ [[kenya|Kenya]]
 - ✅ [[kiribati|Kiribati]]
 - ✅ [[kuwait|Kuwait]]
-- [[kyrgyzstan|Kyrgyzstan]]
-- [[laos|Laos]]
-- [[latvia|Latvia]]
-- [[lebanon|Lebanon]]
-- [[lesotho|Lesotho]]
-- [[liberia|Liberia]]
-- [[libya|Libya]]
-- [[liechtenstein|Liechtenstein]]
-- [[lithuania|Lithuania]]
-- [[luxembourg|Luxembourg]]
+- ✅ [[kyrgyzstan|Kyrgyzstan]]
+- ✅ [[laos|Laos]]
+- ✅ [[latvia|Latvia]]
+- ✅ [[lebanon|Lebanon]]
+- ✅ [[lesotho|Lesotho]]
+- ✅ [[liberia|Liberia]]
+- ✅ [[libya|Libya]]
+- ✅ [[liechtenstein|Liechtenstein]]
+- ✅ [[lithuania|Lithuania]]
+- ✅ [[luxembourg|Luxembourg]]
 - [[madagascar|Madagascar]]
 - [[malawi|Malawi]]
 - [[malaysia|Malaysia]]
@@ -259,7 +259,7 @@ Researched so far: **90 of 1006**
 - [[amsterdam|Amsterdam]]
 - [[vienna|Vienna]]
 - [[prague|Prague]]
-- [[athens|Athens]]
+- ✅ [[athens|Athens]]
 - [[moscow|Moscow]]
 - [[saint-petersburg|Saint Petersburg]]
 - [[kyiv|Kyiv]]

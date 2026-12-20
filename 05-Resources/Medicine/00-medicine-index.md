@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **56 of 501**
+Researched so far: **62 of 501**
 
 ## History of medicine
 
@@ -66,12 +66,12 @@ Researched so far: **56 of 501**
 ## The human body
 
 - ✅ [[cells-and-tissues|Cells and tissues]]
-- [[the-skeletal-system|The skeletal system]]
-- [[the-muscular-system|The muscular system]]
-- [[the-heart|The heart]]
-- [[blood-vessels|Blood vessels]]
-- [[blood|Blood]]
-- [[the-lungs|The lungs]]
+- ✅ [[the-skeletal-system|The skeletal system]]
+- ✅ [[the-muscular-system|The muscular system]]
+- ✅ [[the-heart|The heart]]
+- ✅ [[blood-vessels|Blood vessels]]
+- ✅ [[blood|Blood]]
+- ✅ [[the-lungs|The lungs]]
 - [[the-digestive-system|The digestive system]]
 - [[the-stomach|The stomach]]
 - [[the-liver|The liver]]
