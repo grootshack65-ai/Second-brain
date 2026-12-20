@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **50 of 522**
+Researched so far: **56 of 522**
 
 ## Nutrition
 
@@ -58,16 +58,16 @@ Researched so far: **50 of 522**
 - ✅ [[street-food-safety|Street food safety]]
 - ✅ [[cooking-methods-and-nutrients|Cooking methods and nutrients]]
 - ✅ [[supplements|Supplements]]
-- [[protein-powders|Protein powders]]
-- [[healthy-relationship-with-food|Healthy relationship with food]]
-- [[myths-about-food|Myths about food]]
-- [[nutrition-for-teenagers|Nutrition for teenagers]]
+- ✅ [[protein-powders|Protein powders]]
+- ✅ [[healthy-relationship-with-food|Healthy relationship with food]]
+- ✅ [[myths-about-food|Myths about food]]
+- ✅ [[nutrition-for-teenagers|Nutrition for teenagers]]
 
 ## Exercise and fitness
 
 - ✅ [[exercise-and-the-body|Exercise and the body]]
-- [[benefits-of-exercise|Benefits of exercise]]
-- [[aerobic-exercise|Aerobic exercise]]
+- ✅ [[benefits-of-exercise|Benefits of exercise]]
+- ✅ [[aerobic-exercise|Aerobic exercise]]
 - [[strength-training|Strength training]]
 - [[bodyweight-exercises|Bodyweight exercises]]
 - [[flexibility|Flexibility]]

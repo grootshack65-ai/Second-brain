@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **50 of 500**
+Researched so far: **56 of 500**
 
 ## Game history
 
@@ -56,12 +56,12 @@ Researched so far: **50 of 500**
 - ✅ [[rise-of-battle-royale|Rise of battle royale]]
 - ✅ [[pubg|PUBG]]
 - ✅ [[fortnite|Fortnite]]
-- [[rise-of-indie-games|Rise of indie games]]
-- [[rise-of-game-streaming|Rise of game streaming]]
-- [[twitch-history|Twitch history]]
-- [[games-during-covid|Games during COVID]]
-- [[gaming-in-india-history|Gaming in India history]]
-- [[gaming-in-2026|Gaming in 2026]]
+- ✅ [[rise-of-indie-games|Rise of indie games]]
+- ✅ [[rise-of-game-streaming|Rise of game streaming]]
+- ✅ [[twitch-history|Twitch history]]
+- ✅ [[games-during-covid|Games during COVID]]
+- ✅ [[gaming-in-india-history|Gaming in India history]]
+- ✅ [[gaming-in-2026|Gaming in 2026]]
 
 ## Consoles and hardware
 

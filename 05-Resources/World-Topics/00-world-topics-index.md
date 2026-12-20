@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **100 of 500**
+Researched so far: **110 of 500**
 
 ## Core topics
 
@@ -118,16 +118,16 @@ Researched so far: **100 of 500**
 
 ## Big ideas in society
 
-- [[capitalism|Capitalism]]
-- [[socialism|Socialism]]
-- [[communism|Communism]]
-- [[liberalism|Liberalism]]
-- [[conservatism|Conservatism]]
-- [[nationalism-today|Nationalism today]]
-- [[globalism-vs-localism|Globalism vs localism]]
-- [[federalism|Federalism]]
-- [[secularism|Secularism]]
-- [[rule-of-law|Rule of law]]
+- ✅ [[capitalism|Capitalism]]
+- ✅ [[socialism|Socialism]]
+- ✅ [[communism|Communism]]
+- ✅ [[liberalism|Liberalism]]
+- ✅ [[conservatism|Conservatism]]
+- ✅ [[nationalism-today|Nationalism today]]
+- ✅ [[globalism-vs-localism|Globalism vs localism]]
+- ✅ [[federalism|Federalism]]
+- ✅ [[secularism|Secularism]]
+- ✅ [[rule-of-law|Rule of law]]
 - [[separation-of-powers|Separation of powers]]
 - [[freedom-of-speech|Freedom of speech]]
 - [[social-contract|Social contract]]

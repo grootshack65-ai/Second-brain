@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **50 of 501**
+Researched so far: **56 of 501**
 
 ## History of medicine
 
@@ -57,15 +57,15 @@ Researched so far: **50 of 501**
 - ✅ [[first-ivf-baby|First IVF baby]]
 - ✅ [[history-of-the-who|History of the WHO]]
 - ✅ [[history-of-aids-medicine|History of AIDS medicine]]
-- [[history-of-cancer-treatment|History of cancer treatment]]
-- [[history-of-organ-donation|History of organ donation]]
-- [[anandi-gopal-joshi|Anandi Gopal Joshi]]
-- [[history-of-aiims|History of AIIMS]]
-- [[history-of-medicine-in-india-after-1947|History of medicine in India after 1947]]
+- ✅ [[history-of-cancer-treatment|History of cancer treatment]]
+- ✅ [[history-of-organ-donation|History of organ donation]]
+- ✅ [[anandi-gopal-joshi|Anandi Gopal Joshi]]
+- ✅ [[history-of-aiims|History of AIIMS]]
+- ✅ [[history-of-medicine-in-india-after-1947|History of medicine in India after 1947]]
 
 ## The human body
 
-- [[cells-and-tissues|Cells and tissues]]
+- ✅ [[cells-and-tissues|Cells and tissues]]
 - [[the-skeletal-system|The skeletal system]]
 - [[the-muscular-system|The muscular system]]
 - [[the-heart|The heart]]

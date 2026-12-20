@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **50 of 500**
+Researched so far: **56 of 500**
 
 ## Prehistory and ancient world
 
@@ -56,12 +56,12 @@ Researched so far: **50 of 500**
 - ✅ [[persian-empire|Persian Empire]]
 - ✅ [[cyrus-the-great|Cyrus the Great]]
 - ✅ [[darius-and-xerxes|Darius and Xerxes]]
-- [[zoroastrianism-history|Zoroastrianism history]]
-- [[silk-road-origins|Silk Road origins]]
-- [[stonehenge|Stonehenge]]
-- [[ancient-anatolia|Ancient Anatolia]]
-- [[ancient-trade-networks|Ancient trade networks]]
-- [[lothal-dockyard|Lothal dockyard]]
+- ✅ [[zoroastrianism-history|Zoroastrianism history]]
+- ✅ [[silk-road-origins|Silk Road origins]]
+- ✅ [[stonehenge|Stonehenge]]
+- ✅ [[ancient-anatolia|Ancient Anatolia]]
+- ✅ [[ancient-trade-networks|Ancient trade networks]]
+- ✅ [[lothal-dockyard|Lothal dockyard]]
 
 ## Classical world
 

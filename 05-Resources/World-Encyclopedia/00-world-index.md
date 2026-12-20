@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **80 of 1006**
+Researched so far: **90 of 1006**
 
 ## Countries
 
@@ -92,16 +92,16 @@ Researched so far: **80 of 1006**
 - ✅ [[indonesia|Indonesia]]
 - ✅ [[iran|Iran]]
 - ✅ [[iraq|Iraq]]
-- [[ireland|Ireland]]
-- [[israel|Israel]]
-- [[italy|Italy]]
-- [[jamaica|Jamaica]]
-- [[japan|Japan]]
-- [[jordan|Jordan]]
-- [[kazakhstan|Kazakhstan]]
-- [[kenya|Kenya]]
-- [[kiribati|Kiribati]]
-- [[kuwait|Kuwait]]
+- ✅ [[ireland|Ireland]]
+- ✅ [[israel|Israel]]
+- ✅ [[italy|Italy]]
+- ✅ [[jamaica|Jamaica]]
+- ✅ [[japan|Japan]]
+- ✅ [[jordan|Jordan]]
+- ✅ [[kazakhstan|Kazakhstan]]
+- ✅ [[kenya|Kenya]]
+- ✅ [[kiribati|Kiribati]]
+- ✅ [[kuwait|Kuwait]]
 - [[kyrgyzstan|Kyrgyzstan]]
 - [[laos|Laos]]
 - [[latvia|Latvia]]

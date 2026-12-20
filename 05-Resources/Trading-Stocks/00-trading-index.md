@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **50 of 503**
+Researched so far: **62 of 503**
 
 ## Market basics
 
@@ -58,21 +58,21 @@ Researched so far: **50 of 503**
 - ✅ [[sips|SIPs]]
 - ✅ [[bonds-basics|Bonds basics]]
 - ✅ [[government-securities|Government securities]]
-- [[asset-classes|Asset classes]]
-- [[compounding|Compounding]]
-- [[inflation-and-returns|Inflation and returns]]
-- [[taxes-on-stock-gains|Taxes on stock gains]]
+- ✅ [[asset-classes|Asset classes]]
+- ✅ [[compounding|Compounding]]
+- ✅ [[inflation-and-returns|Inflation and returns]]
+- ✅ [[taxes-on-stock-gains|Taxes on stock gains]]
 
 ## Market history and crashes
 
-- [[dutch-east-india-company-shares|Dutch East India Company shares]]
-- [[tulip-mania|Tulip mania]]
-- [[south-sea-bubble|South Sea Bubble]]
-- [[buttonwood-agreement|Buttonwood Agreement]]
-- [[bombay-stock-exchange-history|Bombay Stock Exchange history]]
-- [[panic-of-1907|Panic of 1907]]
-- [[wall-street-crash-of-1929|Wall Street Crash of 1929]]
-- [[great-depression-and-markets|Great Depression and markets]]
+- ✅ [[dutch-east-india-company-shares|Dutch East India Company shares]]
+- ✅ [[tulip-mania|Tulip mania]]
+- ✅ [[south-sea-bubble|South Sea Bubble]]
+- ✅ [[buttonwood-agreement|Buttonwood Agreement]]
+- ✅ [[bombay-stock-exchange-history|Bombay Stock Exchange history]]
+- ✅ [[panic-of-1907|Panic of 1907]]
+- ✅ [[wall-street-crash-of-1929|Wall Street Crash of 1929]]
+- ✅ [[great-depression-and-markets|Great Depression and markets]]
 - [[bretton-woods-and-markets|Bretton Woods and markets]]
 - [[nifty-fifty-era-in-the-1970s|Nifty Fifty era in the 1970s]]
 - [[1973-74-stock-market-crash|1973-74 stock market crash]]
