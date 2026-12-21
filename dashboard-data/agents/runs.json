@@ -15,6 +15,13 @@
   },
   {
     "date": "2026-12-21",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl out of credits; Crawl4AI rate-limited (2 at a time), retried; WebSearch/WebFetch did most work; one fetch blocked"
+  },
+  {
+    "date": "2026-12-21",
     "agent": "research-world",
     "status": "ok",
     "items": 10,
@@ -26,6 +33,13 @@
     "status": "ok",
     "items": 10,
     "problems": "Firecrawl out of credits; Worldometers/Wikipedia population pages blocked by permission timeout; some Sahara Reporters facts from headlines only"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Firecrawl out of credits; Crawl4AI rate-limited (2 at a time), retried; one WebFetch blocked by permission timeout"
   },
   {
     "date": "2026-12-21",
@@ -43,6 +57,13 @@
   },
   {
     "date": "2026-12-21",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried"
+  },
+  {
+    "date": "2026-12-21",
     "agent": "research-medicine",
     "status": "ok",
     "items": 6,
@@ -54,6 +75,13 @@
     "status": "ok",
     "items": 6,
     "problems": "Firecrawl out of credits; several Wikipedia pages blocked by permission timeout, facts checked elsewhere"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; Crawl4AI rate-limited (2 at a time), retried"
   },
   {
     "date": "2026-12-21",
@@ -71,6 +99,13 @@
   },
   {
     "date": "2026-12-21",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 88,
+    "problems": "Finished 38 pages left by a stopped run, then 50 new pages; all passed checks"
+  },
+  {
+    "date": "2026-12-21",
     "agent": "research-history",
     "status": "ok",
     "items": 6,
@@ -82,6 +117,13 @@
     "status": "ok",
     "items": 6,
     "problems": "Firecrawl out of credits; some Wikipedia/Diamond pages blocked by permission timeout"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; Crawl4AI rate-limited (2 at a time), retried"
   },
   {
     "date": "2026-12-21",
@@ -99,6 +141,13 @@
   },
   {
     "date": "2026-12-21",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; Crawl4AI rate-limited (2 at a time), retried"
+  },
+  {
+    "date": "2026-12-21",
     "agent": "research-games",
     "status": "ok",
     "items": 6,
@@ -110,6 +159,13 @@
     "status": "ok",
     "items": 6,
     "problems": "Firecrawl out of credits; two Wikipedia PlayStation pages blocked by permission timeout; PS5 Digital/Pro India prices unconfirmed"
+  },
+  {
+    "date": "2026-12-21",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Firecrawl out of credits; Crawl4AI rate-limited (2 at a time), retried; Nintendo IR WebFetch blocked, used other sources"
   },
   {
     "date": "2026-12-20",

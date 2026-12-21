@@ -13,6 +13,13 @@
     "fixed": false
   },
   {
+    "date": "2026-12-21",
+    "agent": "research-lead",
+    "problem": "A previous run stopped after writing 38 pages without committing; Firecrawl daily credits ran out; Crawl4AI community plan allows only 2 calls at a time, so 7 parallel agents hit rate limits",
+    "fix": "Checked, logged and pushed the 38 pages first; agents fell back to waiting/retrying and WebSearch",
+    "fixed": true
+  },
+  {
     "date": "2026-12-20",
     "agent": "research-world-topics",
     "problem": "Two pages cited personal LinkedIn posts (child-marriage, and liquidity in trading), which need Groot's OK",

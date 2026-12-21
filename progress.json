@@ -2,53 +2,53 @@
   "updated": "2026-12-21",
   "totals": {
     "topics": 4029,
-    "researched": 586,
-    "words": 300048,
+    "researched": 674,
+    "words": 351639,
     "personal_notes": 9,
-    "log_entries": 88
+    "log_entries": 101
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 130,
-      "words": 61727
+      "researched": 140,
+      "words": 67597
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 74,
-      "words": 39515
+      "researched": 86,
+      "words": 47789
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 68,
-      "words": 36872
+      "researched": 80,
+      "words": 44129
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 68,
-      "words": 34227
+      "researched": 80,
+      "words": 41390
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 68,
-      "words": 34275
+      "researched": 78,
+      "words": 39658
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 68,
-      "words": 35734
+      "researched": 80,
+      "words": 42069
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 110,
-      "words": 57698
+      "researched": 130,
+      "words": 69007
     }
   ],
   "sections": [
@@ -62,7 +62,7 @@
       "area": "World Topics",
       "section": "Big ideas in society",
       "total": 50,
-      "researched": 30
+      "researched": 40
     },
     {
       "area": "World Topics",
@@ -152,7 +152,7 @@
       "area": "Trading Stocks",
       "section": "Market history and crashes",
       "total": 50,
-      "researched": 20
+      "researched": 32
     },
     {
       "area": "Trading Stocks",
@@ -230,7 +230,7 @@
       "area": "Medicine",
       "section": "The human body",
       "total": 50,
-      "researched": 13
+      "researched": 25
     },
     {
       "area": "Health",
@@ -242,7 +242,7 @@
       "area": "Health",
       "section": "Exercise and fitness",
       "total": 50,
-      "researched": 15
+      "researched": 27
     },
     {
       "area": "Health",
@@ -308,7 +308,7 @@
       "area": "Games",
       "section": "Consoles and hardware",
       "total": 49,
-      "researched": 14
+      "researched": 24
     },
     {
       "area": "Games",
@@ -368,7 +368,7 @@
       "area": "History",
       "section": "Classical world",
       "total": 50,
-      "researched": 12
+      "researched": 24
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 110
+      "researched": 130
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,84 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-21",
+      "area": "world",
+      "learned": "researched 10 pages: Balendra Shah became Nepal's PM (Mar 2026); Kim Jong Un's first state visit to China (Dec 2026); India-Oman trade deal in force from 1 Jun 2026",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-21",
+      "area": "world-topics",
+      "learned": "researched 10 pages: India 32nd in the Global Soft Power Index 2026; world military spending hit $2,887bn in 2025 (SIPRI); UN called the slave trade \"the gravest crime against humanity\" (Mar 2026)",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-21",
+      "area": "games",
+      "learned": "researched 6 pages: Switch at 157.20M, near the PS2 record; Switch 2 at 26.35M with 2026 price rises; GBA turned 25",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "health",
+      "learned": "researched 6 pages: ACSM's first big strength-training update since 2009 (Mar 2026); training to failure isn't needed; RICE vs PEACE and LOVE for sprains",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "history",
+      "learned": "researched 6 pages: possible firefighters' barracks found near the Colosseum (Aug 2026); Itiner-e map counts 299,171 km of Roman roads; scans show Pompeii's \"Villa Cicero\" is bigger than thought",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "medicine",
+      "learned": "researched 6 pages: about 42 million Indians have thyroid disorders; India aims to end lymphatic filariasis by 2027; 160 FDA-licensed antibody medicines",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "trading",
+      "learned": "researched 6 pages: US judge dismissed Adani criminal charges (Aug 2026); SEBI found Vinod Adani shareholding charges not proven (Sep 2026); GameStop filed to sell 600M new shares",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "world",
+      "learned": "researched 10 pages (finished from a stopped run): ICJ ruled Myanmar committed genocide against the Rohingya (19 Nov 2026); Morocco got its first woman head of government (Oct 2026); Nauru is going back to its old name Naoero",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-21",
+      "area": "games",
+      "learned": "researched 4 pages (finished from a stopped run): Wii turned 20 and is Nintendo's third best-selling home console; Warzone left the Xbox One store in June 2026; Xbox Series prices rose in August 2026",
+      "notes": 4
+    },
+    {
+      "date": "2026-12-21",
+      "area": "health",
+      "learned": "researched 6 pages (finished from a stopped run): BCCI raised the Yo-Yo pass mark to 16.5; Lakshya Sen reached the World Tour Finals semis; WHO says 86% of teens don't move enough",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "history",
+      "learned": "researched 6 pages (finished from a stopped run): Augustus's tomb to reopen in spring 2027; a Gallic wall found under a Paris hospital; Rome opened the Ludus Magnus gladiator school",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "medicine",
+      "learned": "researched 6 pages (finished from a stopped run): 2026 Nobel went to optogenetics; a protein called AHR brakes nerve regrowth; UN and WHO report on hormone-disrupting chemicals",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-21",
+      "area": "trading",
+      "learned": "researched 6 pages (finished from a stopped run): US finalised the Basel III endgame (10 Dec 2026); Lehman creditors have got $129.5 billion back; SEBI filed prosecution against Ketan Parekh",
+      "notes": 6
+    },
     {
       "date": "2026-12-21",
       "area": "world",
@@ -1024,7 +1102,7 @@
     },
     {
       "date": "2026-12-21",
-      "entries": 14
+      "entries": 27
     }
   ]
 }
