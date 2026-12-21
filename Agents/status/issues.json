@@ -156,5 +156,12 @@
     "problem": "Firecrawl daily credits were already used up at the start of the run, and Crawl4AI's 2-at-a-time limit slowed 7 parallel agents",
     "fix": "Agents waited and retried Crawl4AI, used WebSearch/WebFetch as backup; Firecrawl resets daily around 06:29 UTC",
     "fixed": false
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "github-gems",
+    "problem": "GitHub repo detail API (commits, contributors, repo pages) is blocked for repos outside this session's scope; hn.algolia.com is blocked from the shell",
+    "fix": "Used the GitHub search API for star counts, Crawl4AI for repo pages, commit counts and Show HN, and raw README files for reading",
+    "fixed": true
   }
 ]

@@ -34,6 +34,7 @@ People imagined thinking machines for centuries, but AI as a real field began af
 - 2026-12-19: New GitHub projects are being built for AI agents to use, like Bob (3D models from scripts) and DroidPod (lets an agent use a real Android phone). See [[2026-12-19]].
 - AI is now strong enough at maths that a research group claimed an AI system proved an old geometry problem (not yet checked by others).
 - Big worries: jobs, cheating at school, fake images and videos, security, and how much electricity data centres use.
+- 2026-12-22: New GitHub gems include pretrain-index, a free library of how big AI models are trained, with every claim graded by how well it was tested, and more open copies of OpenAI's Skydive (AI that clicks for you), like Open Voice Cursor for Mac and skyphone for Android. See [[2026-12-22]].
 - 2026-12-19 (agent update): On GitHub, AI agents that see your screen and click for you are the fastest-growing kind of project (freefall, opensky). Anthropic released Rattle, a research language for proving code correct, which passed 12,000 stars in under two days. Sources: https://github.com/walidboulanouar/freefall , https://github.com/anthropics/rattle . [[Agents/reports/2026-12-19]]
 - 2026-12-20 (agent update): New GitHub projects let AI agents run a real iPhone by voice (stardive), rebuild a room in Blender from a phone video (blender-anything) and draw research-paper figures (PaperDraw). Sources: https://github.com/DanielOu1208/stardive , https://github.com/TiElixir/blender-anything , https://github.com/xzx34/PaperDraw . [[2026-12-20]]
 

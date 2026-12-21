@@ -737,5 +737,14 @@
     "status": "ok",
     "items": 50,
     "problems": "50 new pages; all passed checks"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "github-gems",
+    "status": "ok",
+    "items": 8,
+    "sources": 10,
+    "problems": 3,
+    "note": "Daily brief: pretrain-index, darkline, skyphone top 3; 13 kinds of spam/fake-star/malware repos left out; GitHub repo API blocked so commit counts came from Crawl4AI; no run on 21 Dec"
   }
 ]

@@ -8,6 +8,7 @@ updated: 2026-12-20
 Every session where we learn or search something gets an entry here. Newest first. Format: `- YYYY-MM-DD | area | what was learned | notes changed`
 
 ## Entries
+- 2026-12-22 | github | pretrain-index (AI training library), Darkline (free PDF reader), skyphone (AI controls an Android phone) | [[2026-12-22]]
 - 2026-12-22 | world | researched 10 pages: Keiko Fujimori sworn in as Peru's first elected woman president (Jul 2026); Sara Duterte removed as Philippine VP (17 Dec 2026); Panama took over the canal ports from CK Hutchison (Feb 2026) | [[pakistan]], [[palau]], [[palestine]], [[panama]], [[papua-new-guinea]], [[paraguay]], [[peru]], [[philippines]], [[poland]], [[portugal]]
 - 2026-12-22 | world-topics | researched 10 pages: World Happiness Report 2026 puts Finland 1st and India 116th; India's four labour codes replaced 29 laws (Nov 2025); Amul's brand turnover crossed ₹1 lakh crore (2025-26) | [[reparations-debate]], [[philanthropy]], [[volunteerism]], [[social-movements]], [[protest]], [[trade-unions-today]], [[cooperatives]], [[wikipedia]], [[effective-altruism]], [[measuring-happiness]]
 - 2026-12-22 | games | researched 6 pages: Steam Deck OLED price rose to $789 (May 2026); PS Vita store closes July 2027; Meta raised Quest prices (Apr 2026) | [[psp-and-ps-vita]], [[steam-deck]], [[handheld-gaming-pcs]], [[vr-headsets]], [[meta-quest]], [[playstation-vr]]
