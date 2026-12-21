@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **140 of 500**
+Researched so far: **150 of 500**
 
 ## Core topics
 
@@ -158,16 +158,16 @@ Researched so far: **140 of 500**
 - ✅ [[sovereignty|Sovereignty]]
 - ✅ [[self-determination|Self-determination]]
 - ✅ [[colonialism-and-its-legacy|Colonialism and its legacy]]
-- [[reparations-debate|Reparations debate]]
-- [[philanthropy|Philanthropy]]
-- [[volunteerism|Volunteerism]]
-- [[social-movements|Social movements]]
-- [[protest|Protest]]
-- [[trade-unions-today|Trade unions today]]
-- [[cooperatives|Cooperatives]]
-- [[wikipedia|Wikipedia]]
-- [[effective-altruism|Effective altruism]]
-- [[measuring-happiness|Measuring happiness]]
+- ✅ [[reparations-debate|Reparations debate]]
+- ✅ [[philanthropy|Philanthropy]]
+- ✅ [[volunteerism|Volunteerism]]
+- ✅ [[social-movements|Social movements]]
+- ✅ [[protest|Protest]]
+- ✅ [[trade-unions-today|Trade unions today]]
+- ✅ [[cooperatives|Cooperatives]]
+- ✅ [[wikipedia|Wikipedia]]
+- ✅ [[effective-altruism|Effective altruism]]
+- ✅ [[measuring-happiness|Measuring happiness]]
 
 ## Future and emerging tech
 

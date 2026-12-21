@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **80 of 500**
+Researched so far: **86 of 500**
 
 ## Prehistory and ancient world
 
@@ -89,12 +89,12 @@ Researched so far: **80 of 500**
 - ✅ [[pompeii|Pompeii]]
 - ✅ [[christianity-s-early-spread|Christianity's early spread]]
 - ✅ [[fall-of-the-western-roman-empire|Fall of the Western Roman Empire]]
-- [[byzantine-empire|Byzantine Empire]]
-- [[justinian|Justinian]]
-- [[constantinople|Constantinople]]
-- [[mahajanapadas|Mahajanapadas]]
-- [[buddha|Buddha]]
-- [[mahavira|Mahavira]]
+- ✅ [[byzantine-empire|Byzantine Empire]]
+- ✅ [[justinian|Justinian]]
+- ✅ [[constantinople|Constantinople]]
+- ✅ [[mahajanapadas|Mahajanapadas]]
+- ✅ [[buddha|Buddha]]
+- ✅ [[mahavira|Mahavira]]
 - [[maurya-empire|Maurya Empire]]
 - [[chandragupta-maurya|Chandragupta Maurya]]
 - [[chanakya|Chanakya]]

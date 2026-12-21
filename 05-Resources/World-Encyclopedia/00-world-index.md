@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **131 of 1006**
+Researched so far: **141 of 1006**
 
 ## Countries
 
@@ -142,16 +142,16 @@ Researched so far: **131 of 1006**
 - ✅ [[north-macedonia|North Macedonia]]
 - ✅ [[norway|Norway]]
 - ✅ [[oman|Oman]]
-- [[pakistan|Pakistan]]
-- [[palau|Palau]]
-- [[palestine|Palestine]]
-- [[panama|Panama]]
-- [[papua-new-guinea|Papua New Guinea]]
-- [[paraguay|Paraguay]]
-- [[peru|Peru]]
-- [[philippines|Philippines]]
-- [[poland|Poland]]
-- [[portugal|Portugal]]
+- ✅ [[pakistan|Pakistan]]
+- ✅ [[palau|Palau]]
+- ✅ [[palestine|Palestine]]
+- ✅ [[panama|Panama]]
+- ✅ [[papua-new-guinea|Papua New Guinea]]
+- ✅ [[paraguay|Paraguay]]
+- ✅ [[peru|Peru]]
+- ✅ [[philippines|Philippines]]
+- ✅ [[poland|Poland]]
+- ✅ [[portugal|Portugal]]
 - [[qatar|Qatar]]
 - [[romania|Romania]]
 - [[russia|Russia]]

@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **80 of 522**
+Researched so far: **86 of 522**
 
 ## Nutrition
 
@@ -92,12 +92,12 @@ Researched so far: **80 of 522**
 - ✅ [[muscle-soreness|Muscle soreness]]
 - ✅ [[sports-injuries|Sports injuries]]
 - ✅ [[sprains-and-strains|Sprains and strains]]
-- [[posture|Posture]]
-- [[back-pain-prevention|Back pain prevention]]
-- [[core-strength|Core strength]]
-- [[balance|Balance]]
-- [[heart-rate-zones|Heart rate zones]]
-- [[endurance|Endurance]]
+- ✅ [[posture|Posture]]
+- ✅ [[back-pain-prevention|Back pain prevention]]
+- ✅ [[core-strength|Core strength]]
+- ✅ [[balance|Balance]]
+- ✅ [[heart-rate-zones|Heart rate zones]]
+- ✅ [[endurance|Endurance]]
 - [[speed-and-agility|Speed and agility]]
 - [[exercise-for-teens|Exercise for teens]]
 - [[how-much-exercise-you-need|How much exercise you need]]

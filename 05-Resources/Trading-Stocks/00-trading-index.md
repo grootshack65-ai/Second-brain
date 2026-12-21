@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **86 of 503**
+Researched so far: **92 of 503**
 
 ## Market basics
 
@@ -97,12 +97,12 @@ Researched so far: **86 of 503**
 - ✅ [[meme-stocks-and-gamestop|Meme stocks and GameStop]]
 - ✅ [[archegos-collapse|Archegos collapse]]
 - ✅ [[adani-hindenburg-episode|Adani-Hindenburg episode]]
-- [[svb-collapse-2023|SVB collapse 2023]]
-- [[ai-stock-boom|AI stock boom]]
-- [[rise-of-nvidia|Rise of Nvidia]]
-- [[tariff-shock-april-2025|Tariff shock April 2025]]
-- [[stock-markets-in-2026|Stock markets in 2026]]
-- [[dow-crosses-50000|Dow crosses 50000]]
+- ✅ [[svb-collapse-2023|SVB collapse 2023]]
+- ✅ [[ai-stock-boom|AI stock boom]]
+- ✅ [[rise-of-nvidia|Rise of Nvidia]]
+- ✅ [[tariff-shock-april-2025|Tariff shock April 2025]]
+- ✅ [[stock-markets-in-2026|Stock markets in 2026]]
+- ✅ [[dow-crosses-50000|Dow crosses 50000]]
 - [[magnificent-seven-stocks|Magnificent Seven stocks]]
 - [[history-of-nasdaq|History of NASDAQ]]
 - [[history-of-the-nyse|History of the NYSE]]

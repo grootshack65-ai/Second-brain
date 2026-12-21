@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **78 of 500**
+Researched so far: **84 of 500**
 
 ## Game history
 
@@ -89,12 +89,12 @@ Researched so far: **78 of 500**
 - ✅ [[game-boy-advance|Game Boy Advance]]
 - ✅ [[nintendo-ds|Nintendo DS]]
 - ✅ [[nintendo-3ds|Nintendo 3DS]]
-- [[psp-and-ps-vita|PSP and PS Vita]]
-- [[steam-deck|Steam Deck]]
-- [[handheld-gaming-pcs|Handheld gaming PCs]]
-- [[vr-headsets|VR headsets]]
-- [[meta-quest|Meta Quest]]
-- [[playstation-vr|PlayStation VR]]
+- ✅ [[psp-and-ps-vita|PSP and PS Vita]]
+- ✅ [[steam-deck|Steam Deck]]
+- ✅ [[handheld-gaming-pcs|Handheld gaming PCs]]
+- ✅ [[vr-headsets|VR headsets]]
+- ✅ [[meta-quest|Meta Quest]]
+- ✅ [[playstation-vr|PlayStation VR]]
 - [[apple-vision-pro-and-games|Apple Vision Pro and games]]
 - [[gaming-pcs|Gaming PCs]]
 - [[gaming-laptops|Gaming laptops]]

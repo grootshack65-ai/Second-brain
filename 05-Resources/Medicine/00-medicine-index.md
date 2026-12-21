@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **80 of 501**
+Researched so far: **86 of 501**
 
 ## History of medicine
 
@@ -90,12 +90,12 @@ Researched so far: **80 of 501**
 - ✅ [[white-blood-cells|White blood cells]]
 - ✅ [[antibodies|Antibodies]]
 - ✅ [[the-lymphatic-system|The lymphatic system]]
-- [[the-skin|The skin]]
-- [[hair-and-nails|Hair and nails]]
-- [[the-eyes|The eyes]]
-- [[the-ears|The ears]]
-- [[the-nose-and-smell|The nose and smell]]
-- [[the-tongue-and-taste|The tongue and taste]]
+- ✅ [[the-skin|The skin]]
+- ✅ [[hair-and-nails|Hair and nails]]
+- ✅ [[the-eyes|The eyes]]
+- ✅ [[the-ears|The ears]]
+- ✅ [[the-nose-and-smell|The nose and smell]]
+- ✅ [[the-tongue-and-taste|The tongue and taste]]
 - [[teeth|Teeth]]
 - [[the-reproductive-system|The reproductive system]]
 - [[puberty|Puberty]]
