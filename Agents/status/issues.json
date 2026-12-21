@@ -149,5 +149,12 @@
     "problem": "A previous run stopped after writing 38 pages without committing; Firecrawl daily credits ran out; Crawl4AI community plan allows only 2 calls at a time, so 7 parallel agents hit rate limits",
     "fix": "Checked, logged and pushed the 38 pages first; agents fell back to waiting/retrying and WebSearch",
     "fixed": true
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-lead",
+    "problem": "Firecrawl daily credits were already used up at the start of the run, and Crawl4AI's 2-at-a-time limit slowed 7 parallel agents",
+    "fix": "Agents waited and retried Crawl4AI, used WebSearch/WebFetch as backup; Firecrawl resets daily around 06:29 UTC",
+    "fixed": false
   }
 ]

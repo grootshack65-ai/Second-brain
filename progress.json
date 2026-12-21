@@ -1,54 +1,54 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "totals": {
     "topics": 4029,
-    "researched": 674,
-    "words": 351639,
+    "researched": 724,
+    "words": 381103,
     "personal_notes": 9,
-    "log_entries": 101
+    "log_entries": 108
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 140,
-      "words": 67597
+      "researched": 150,
+      "words": 73537
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 86,
-      "words": 47789
+      "researched": 92,
+      "words": 52079
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 80,
-      "words": 44129
+      "researched": 86,
+      "words": 47444
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 80,
-      "words": 41390
+      "researched": 86,
+      "words": 44574
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 78,
-      "words": 39658
+      "researched": 84,
+      "words": 43296
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 80,
-      "words": 42069
+      "researched": 86,
+      "words": 45503
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 130,
-      "words": 69007
+      "researched": 140,
+      "words": 74670
     }
   ],
   "sections": [
@@ -62,7 +62,7 @@
       "area": "World Topics",
       "section": "Big ideas in society",
       "total": 50,
-      "researched": 40
+      "researched": 50
     },
     {
       "area": "World Topics",
@@ -152,7 +152,7 @@
       "area": "Trading Stocks",
       "section": "Market history and crashes",
       "total": 50,
-      "researched": 32
+      "researched": 38
     },
     {
       "area": "Trading Stocks",
@@ -230,7 +230,7 @@
       "area": "Medicine",
       "section": "The human body",
       "total": 50,
-      "researched": 25
+      "researched": 31
     },
     {
       "area": "Health",
@@ -242,7 +242,7 @@
       "area": "Health",
       "section": "Exercise and fitness",
       "total": 50,
-      "researched": 27
+      "researched": 33
     },
     {
       "area": "Health",
@@ -308,7 +308,7 @@
       "area": "Games",
       "section": "Consoles and hardware",
       "total": 49,
-      "researched": 24
+      "researched": 30
     },
     {
       "area": "Games",
@@ -368,7 +368,7 @@
       "area": "History",
       "section": "Classical world",
       "total": 50,
-      "researched": 24
+      "researched": 30
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 130
+      "researched": 140
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,48 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-22",
+      "area": "world",
+      "learned": "researched 10 pages: Keiko Fujimori sworn in as Peru's first elected woman president (Jul 2026); Sara Duterte removed as Philippine VP (17 Dec 2026); Panama took over the canal ports from CK Hutchison (Feb 2026)",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-22",
+      "area": "world-topics",
+      "learned": "researched 10 pages: World Happiness Report 2026 puts Finland 1st and India 116th; India's four labour codes replaced 29 laws (Nov 2025); Amul's brand turnover crossed \u20b91 lakh crore (2025-26)",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-22",
+      "area": "games",
+      "learned": "researched 6 pages: Steam Deck OLED price rose to $789 (May 2026); PS Vita store closes July 2027; Meta raised Quest prices (Apr 2026)",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "health",
+      "learned": "researched 6 pages: first sub-2-hour legal marathon, 1:59:30 by Sabastian Sawe (Apr 2026); WHO's first chronic back pain guideline (Dec 2023); \"220 minus age\" was never meant as an exact rule",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "history",
+      "learned": "researched 6 pages: Piprahwa relic gems returned to India (Jul 2025); Justinian plague DNA found in Jerash (2025); Hagia Sophia dome repair under way (2026)",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "medicine",
+      "learned": "researched 6 pages: the \"tongue map\" is a misreading of a 1901 study; India's blindness rate fell from 0.68% to 0.36%; smell loss often unnoticed after COVID (2025 study)",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "trading",
+      "learned": "researched 6 pages: Dow first closed above 50,000 on 6 Feb 2026; US Supreme Court struck down emergency tariffs (Feb 2026); Nvidia peaked near $5.7 trillion (May 2026)",
+      "notes": 6
+    },
     {
       "date": "2026-12-21",
       "area": "world",
@@ -1103,6 +1145,10 @@
     {
       "date": "2026-12-21",
       "entries": 27
+    },
+    {
+      "date": "2026-12-22",
+      "entries": 7
     }
   ]
 }

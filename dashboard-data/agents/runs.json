@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-22",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits; WebSearch used as backup; some WebFetch pages blocked by permission timeouts"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits; WebSearch/WebFetch backup"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "50 new pages; all passed checks"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits; WebSearch/WebFetch backup"
+  },
+  {
     "date": "2026-12-21",
     "agent": "research-world-topics",
     "status": "ok",
