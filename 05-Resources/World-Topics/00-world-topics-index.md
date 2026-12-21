@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **130 of 500**
+Researched so far: **140 of 500**
 
 ## Core topics
 
@@ -148,16 +148,16 @@ Researched so far: **130 of 500**
 - ✅ [[animal-rights|Animal rights]]
 - ✅ [[consumerism|Consumerism]]
 - ✅ [[minimalism|Minimalism]]
-- [[individualism-vs-collectivism|Individualism vs collectivism]]
-- [[tradition-and-modernity|Tradition and modernity]]
-- [[multiculturalism|Multiculturalism]]
-- [[identity|Identity]]
-- [[soft-power|Soft power]]
-- [[hard-power|Hard power]]
-- [[diplomacy|Diplomacy]]
-- [[sovereignty|Sovereignty]]
-- [[self-determination|Self-determination]]
-- [[colonialism-and-its-legacy|Colonialism and its legacy]]
+- ✅ [[individualism-vs-collectivism|Individualism vs collectivism]]
+- ✅ [[tradition-and-modernity|Tradition and modernity]]
+- ✅ [[multiculturalism|Multiculturalism]]
+- ✅ [[identity|Identity]]
+- ✅ [[soft-power|Soft power]]
+- ✅ [[hard-power|Hard power]]
+- ✅ [[diplomacy|Diplomacy]]
+- ✅ [[sovereignty|Sovereignty]]
+- ✅ [[self-determination|Self-determination]]
+- ✅ [[colonialism-and-its-legacy|Colonialism and its legacy]]
 - [[reparations-debate|Reparations debate]]
 - [[philanthropy|Philanthropy]]
 - [[volunteerism|Volunteerism]]

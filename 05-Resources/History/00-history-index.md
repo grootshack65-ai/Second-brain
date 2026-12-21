@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **74 of 500**
+Researched so far: **80 of 500**
 
 ## Prehistory and ancient world
 
@@ -83,12 +83,12 @@ Researched so far: **74 of 500**
 - ✅ [[roman-empire|Roman Empire]]
 - ✅ [[augustus|Augustus]]
 - ✅ [[pax-romana|Pax Romana]]
-- [[roman-army|Roman army]]
-- [[roman-roads|Roman roads]]
-- [[colosseum|Colosseum]]
-- [[pompeii|Pompeii]]
-- [[christianity-s-early-spread|Christianity's early spread]]
-- [[fall-of-the-western-roman-empire|Fall of the Western Roman Empire]]
+- ✅ [[roman-army|Roman army]]
+- ✅ [[roman-roads|Roman roads]]
+- ✅ [[colosseum|Colosseum]]
+- ✅ [[pompeii|Pompeii]]
+- ✅ [[christianity-s-early-spread|Christianity's early spread]]
+- ✅ [[fall-of-the-western-roman-empire|Fall of the Western Roman Empire]]
 - [[byzantine-empire|Byzantine Empire]]
 - [[justinian|Justinian]]
 - [[constantinople|Constantinople]]

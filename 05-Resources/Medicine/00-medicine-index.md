@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **74 of 501**
+Researched so far: **80 of 501**
 
 ## History of medicine
 
@@ -84,12 +84,12 @@ Researched so far: **74 of 501**
 - ✅ [[nerves-and-reflexes|Nerves and reflexes]]
 - ✅ [[the-endocrine-system|The endocrine system]]
 - ✅ [[hormones|Hormones]]
-- [[the-thyroid|The thyroid]]
-- [[adrenal-glands|Adrenal glands]]
-- [[the-immune-system|The immune system]]
-- [[white-blood-cells|White blood cells]]
-- [[antibodies|Antibodies]]
-- [[the-lymphatic-system|The lymphatic system]]
+- ✅ [[the-thyroid|The thyroid]]
+- ✅ [[adrenal-glands|Adrenal glands]]
+- ✅ [[the-immune-system|The immune system]]
+- ✅ [[white-blood-cells|White blood cells]]
+- ✅ [[antibodies|Antibodies]]
+- ✅ [[the-lymphatic-system|The lymphatic system]]
 - [[the-skin|The skin]]
 - [[hair-and-nails|Hair and nails]]
 - [[the-eyes|The eyes]]

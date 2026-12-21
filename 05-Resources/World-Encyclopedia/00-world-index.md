@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **121 of 1006**
+Researched so far: **131 of 1006**
 
 ## Countries
 
@@ -132,16 +132,16 @@ Researched so far: **121 of 1006**
 - ✅ [[myanmar|Myanmar]]
 - ✅ [[namibia|Namibia]]
 - ✅ [[nauru|Nauru]]
-- [[nepal|Nepal]]
-- [[netherlands|Netherlands]]
-- [[new-zealand|New Zealand]]
-- [[nicaragua|Nicaragua]]
-- [[niger|Niger]]
-- [[nigeria|Nigeria]]
-- [[north-korea|North Korea]]
-- [[north-macedonia|North Macedonia]]
-- [[norway|Norway]]
-- [[oman|Oman]]
+- ✅ [[nepal|Nepal]]
+- ✅ [[netherlands|Netherlands]]
+- ✅ [[new-zealand|New Zealand]]
+- ✅ [[nicaragua|Nicaragua]]
+- ✅ [[niger|Niger]]
+- ✅ [[nigeria|Nigeria]]
+- ✅ [[north-korea|North Korea]]
+- ✅ [[north-macedonia|North Macedonia]]
+- ✅ [[norway|Norway]]
+- ✅ [[oman|Oman]]
 - [[pakistan|Pakistan]]
 - [[palau|Palau]]
 - [[palestine|Palestine]]

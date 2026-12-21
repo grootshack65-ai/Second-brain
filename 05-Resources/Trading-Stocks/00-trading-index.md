@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **80 of 503**
+Researched so far: **86 of 503**
 
 ## Market basics
 
@@ -91,12 +91,12 @@ Researched so far: **80 of 503**
 - ✅ [[satyam-scandal|Satyam scandal]]
 - ✅ [[flash-crash-2010|Flash Crash 2010]]
 - ✅ [[european-debt-crisis|European debt crisis]]
-- [[china-stock-crash-2015|China stock crash 2015]]
-- [[brexit-market-reaction|Brexit market reaction]]
-- [[covid-crash-2020|COVID crash 2020]]
-- [[meme-stocks-and-gamestop|Meme stocks and GameStop]]
-- [[archegos-collapse|Archegos collapse]]
-- [[adani-hindenburg-episode|Adani-Hindenburg episode]]
+- ✅ [[china-stock-crash-2015|China stock crash 2015]]
+- ✅ [[brexit-market-reaction|Brexit market reaction]]
+- ✅ [[covid-crash-2020|COVID crash 2020]]
+- ✅ [[meme-stocks-and-gamestop|Meme stocks and GameStop]]
+- ✅ [[archegos-collapse|Archegos collapse]]
+- ✅ [[adani-hindenburg-episode|Adani-Hindenburg episode]]
 - [[svb-collapse-2023|SVB collapse 2023]]
 - [[ai-stock-boom|AI stock boom]]
 - [[rise-of-nvidia|Rise of Nvidia]]

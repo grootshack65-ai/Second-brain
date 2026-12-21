@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **74 of 522**
+Researched so far: **80 of 522**
 
 ## Nutrition
 
@@ -86,12 +86,12 @@ Researched so far: **74 of 522**
 - ✅ [[martial-arts|Martial arts]]
 - ✅ [[dance-as-exercise|Dance as exercise]]
 - ✅ [[home-workouts|Home workouts]]
-- [[gym-basics|Gym basics]]
-- [[proper-form|Proper form]]
-- [[rest-days|Rest days]]
-- [[muscle-soreness|Muscle soreness]]
-- [[sports-injuries|Sports injuries]]
-- [[sprains-and-strains|Sprains and strains]]
+- ✅ [[gym-basics|Gym basics]]
+- ✅ [[proper-form|Proper form]]
+- ✅ [[rest-days|Rest days]]
+- ✅ [[muscle-soreness|Muscle soreness]]
+- ✅ [[sports-injuries|Sports injuries]]
+- ✅ [[sprains-and-strains|Sprains and strains]]
 - [[posture|Posture]]
 - [[back-pain-prevention|Back pain prevention]]
 - [[core-strength|Core strength]]

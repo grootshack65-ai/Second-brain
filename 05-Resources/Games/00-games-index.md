@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **72 of 500**
+Researched so far: **78 of 500**
 
 ## Game history
 
@@ -83,12 +83,12 @@ Researched so far: **72 of 500**
 - ✅ [[xbox-series-x-and-s|Xbox Series X and S]]
 - ✅ [[nintendo-gamecube|Nintendo GameCube]]
 - ✅ [[nintendo-wii|Nintendo Wii]]
-- [[nintendo-wii-u|Nintendo Wii U]]
-- [[nintendo-switch|Nintendo Switch]]
-- [[nintendo-switch-2|Nintendo Switch 2]]
-- [[game-boy-advance|Game Boy Advance]]
-- [[nintendo-ds|Nintendo DS]]
-- [[nintendo-3ds|Nintendo 3DS]]
+- ✅ [[nintendo-wii-u|Nintendo Wii U]]
+- ✅ [[nintendo-switch|Nintendo Switch]]
+- ✅ [[nintendo-switch-2|Nintendo Switch 2]]
+- ✅ [[game-boy-advance|Game Boy Advance]]
+- ✅ [[nintendo-ds|Nintendo DS]]
+- ✅ [[nintendo-3ds|Nintendo 3DS]]
 - [[psp-and-ps-vita|PSP and PS Vita]]
 - [[steam-deck|Steam Deck]]
 - [[handheld-gaming-pcs|Handheld gaming PCs]]
