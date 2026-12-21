@@ -9,6 +9,11 @@ This folder is Groot's second brain. Read `Home.md` first, then `01-Me/profile.m
 
 ## Searching the web
 - Any website or search tool may be used for research.
+- Search tool order (Groot's choice):
+  1. Crawl4AI first (`mcp__Crawl4AI__search`, `scrape`, `batch`, `answer`). Check `mcp__Crawl4AI__balance` at the start of a run.
+  2. Firecrawl only when it has credits. If a Firecrawl call says credits ran out, stop using it for the rest of the run.
+  3. If neither works, use the built-in WebSearch and WebFetch, or any other tool that works.
+- Say in the hand-over which tools were used and if any ran out.
 - Ask Groot first before opening or collecting anything from a person's personal accounts (their social media profiles, private pages, personal emails or contact details).
 
 ## If a run stops early (usage limit reached)
