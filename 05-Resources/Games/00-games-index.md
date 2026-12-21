@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **68 of 500**
+Researched so far: **72 of 500**
 
 ## Game history
 
@@ -79,10 +79,10 @@ Researched so far: **68 of 500**
 - ✅ [[playstation-4|PlayStation 4]]
 - ✅ [[playstation-5|PlayStation 5]]
 - ✅ [[xbox-360|Xbox 360]]
-- [[xbox-one|Xbox One]]
-- [[xbox-series-x-and-s|Xbox Series X and S]]
-- [[nintendo-gamecube|Nintendo GameCube]]
-- [[nintendo-wii|Nintendo Wii]]
+- ✅ [[xbox-one|Xbox One]]
+- ✅ [[xbox-series-x-and-s|Xbox Series X and S]]
+- ✅ [[nintendo-gamecube|Nintendo GameCube]]
+- ✅ [[nintendo-wii|Nintendo Wii]]
 - [[nintendo-wii-u|Nintendo Wii U]]
 - [[nintendo-switch|Nintendo Switch]]
 - [[nintendo-switch-2|Nintendo Switch 2]]

@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **111 of 1006**
+Researched so far: **121 of 1006**
 
 ## Countries
 
@@ -122,16 +122,16 @@ Researched so far: **111 of 1006**
 - ✅ [[mauritania|Mauritania]]
 - ✅ [[mauritius|Mauritius]]
 - ✅ [[mexico|Mexico]]
-- [[micronesia|Micronesia]]
-- [[moldova|Moldova]]
-- [[monaco|Monaco]]
-- [[mongolia|Mongolia]]
-- [[montenegro|Montenegro]]
-- [[morocco|Morocco]]
-- [[mozambique|Mozambique]]
-- [[myanmar|Myanmar]]
-- [[namibia|Namibia]]
-- [[nauru|Nauru]]
+- ✅ [[micronesia|Micronesia]]
+- ✅ [[moldova|Moldova]]
+- ✅ [[monaco|Monaco]]
+- ✅ [[mongolia|Mongolia]]
+- ✅ [[montenegro|Montenegro]]
+- ✅ [[morocco|Morocco]]
+- ✅ [[mozambique|Mozambique]]
+- ✅ [[myanmar|Myanmar]]
+- ✅ [[namibia|Namibia]]
+- ✅ [[nauru|Nauru]]
 - [[nepal|Nepal]]
 - [[netherlands|Netherlands]]
 - [[new-zealand|New Zealand]]

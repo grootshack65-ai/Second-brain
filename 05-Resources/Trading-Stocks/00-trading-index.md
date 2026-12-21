@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **74 of 503**
+Researched so far: **80 of 503**
 
 ## Market basics
 
@@ -85,12 +85,12 @@ Researched so far: **74 of 503**
 - ✅ [[ltcm-collapse|LTCM collapse]]
 - ✅ [[dot-com-bubble|Dot-com bubble]]
 - ✅ [[enron-scandal|Enron scandal]]
-- [[ketan-parekh-scam|Ketan Parekh scam]]
-- [[2008-global-financial-crisis|2008 global financial crisis]]
-- [[lehman-brothers-collapse|Lehman Brothers collapse]]
-- [[satyam-scandal|Satyam scandal]]
-- [[flash-crash-2010|Flash Crash 2010]]
-- [[european-debt-crisis|European debt crisis]]
+- ✅ [[ketan-parekh-scam|Ketan Parekh scam]]
+- ✅ [[2008-global-financial-crisis|2008 global financial crisis]]
+- ✅ [[lehman-brothers-collapse|Lehman Brothers collapse]]
+- ✅ [[satyam-scandal|Satyam scandal]]
+- ✅ [[flash-crash-2010|Flash Crash 2010]]
+- ✅ [[european-debt-crisis|European debt crisis]]
 - [[china-stock-crash-2015|China stock crash 2015]]
 - [[brexit-market-reaction|Brexit market reaction]]
 - [[covid-crash-2020|COVID crash 2020]]

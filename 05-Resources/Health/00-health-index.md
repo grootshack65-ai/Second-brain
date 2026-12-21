@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **68 of 522**
+Researched so far: **74 of 522**
 
 ## Nutrition
 
@@ -80,12 +80,12 @@ Researched so far: **68 of 522**
 - ✅ [[yoga|Yoga]]
 - ✅ [[pranayama|Pranayama]]
 - ✅ [[team-sports-and-health|Team sports and health]]
-- [[cricket-fitness|Cricket fitness]]
-- [[football-fitness|Football fitness]]
-- [[badminton|Badminton]]
-- [[martial-arts|Martial arts]]
-- [[dance-as-exercise|Dance as exercise]]
-- [[home-workouts|Home workouts]]
+- ✅ [[cricket-fitness|Cricket fitness]]
+- ✅ [[football-fitness|Football fitness]]
+- ✅ [[badminton|Badminton]]
+- ✅ [[martial-arts|Martial arts]]
+- ✅ [[dance-as-exercise|Dance as exercise]]
+- ✅ [[home-workouts|Home workouts]]
 - [[gym-basics|Gym basics]]
 - [[proper-form|Proper form]]
 - [[rest-days|Rest days]]

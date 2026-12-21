@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **68 of 501**
+Researched so far: **74 of 501**
 
 ## History of medicine
 
@@ -78,12 +78,12 @@ Researched so far: **68 of 501**
 - ✅ [[the-kidneys|The kidneys]]
 - ✅ [[the-pancreas|The pancreas]]
 - ✅ [[the-intestines|The intestines]]
-- [[the-gut-microbiome|The gut microbiome]]
-- [[the-brain-and-nervous-system|The brain and nervous system]]
-- [[the-spinal-cord|The spinal cord]]
-- [[nerves-and-reflexes|Nerves and reflexes]]
-- [[the-endocrine-system|The endocrine system]]
-- [[hormones|Hormones]]
+- ✅ [[the-gut-microbiome|The gut microbiome]]
+- ✅ [[the-brain-and-nervous-system|The brain and nervous system]]
+- ✅ [[the-spinal-cord|The spinal cord]]
+- ✅ [[nerves-and-reflexes|Nerves and reflexes]]
+- ✅ [[the-endocrine-system|The endocrine system]]
+- ✅ [[hormones|Hormones]]
 - [[the-thyroid|The thyroid]]
 - [[adrenal-glands|Adrenal glands]]
 - [[the-immune-system|The immune system]]

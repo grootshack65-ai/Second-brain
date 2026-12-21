@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **68 of 500**
+Researched so far: **74 of 500**
 
 ## Prehistory and ancient world
 
@@ -77,12 +77,12 @@ Researched so far: **68 of 500**
 - ✅ [[peloponnesian-war|Peloponnesian War]]
 - ✅ [[alexander-the-great|Alexander the Great]]
 - ✅ [[hellenistic-world|Hellenistic world]]
-- [[library-of-alexandria|Library of Alexandria]]
-- [[roman-republic|Roman Republic]]
-- [[julius-caesar|Julius Caesar]]
-- [[roman-empire|Roman Empire]]
-- [[augustus|Augustus]]
-- [[pax-romana|Pax Romana]]
+- ✅ [[library-of-alexandria|Library of Alexandria]]
+- ✅ [[roman-republic|Roman Republic]]
+- ✅ [[julius-caesar|Julius Caesar]]
+- ✅ [[roman-empire|Roman Empire]]
+- ✅ [[augustus|Augustus]]
+- ✅ [[pax-romana|Pax Romana]]
 - [[roman-army|Roman army]]
 - [[roman-roads|Roman roads]]
 - [[colosseum|Colosseum]]
