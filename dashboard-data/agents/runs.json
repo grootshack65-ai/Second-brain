@@ -121,6 +121,17 @@
     "note": "Daily brief: pretrain-index, darkline, skyphone top 3; 13 kinds of spam/fake-star/malware repos left out; GitHub repo API blocked so commit counts came from Crawl4AI; no run on 21 Dec"
   },
   {
+    "date": "2026-12-22",
+    "agent": "github-gems",
+    "status": "ok",
+    "items": 8,
+    "sources": [
+      "https://github.com/grootshack65-ai/Second-brain/blob/main/Agents/github-gems/2026-12-22.md"
+    ],
+    "problems": 0,
+    "note": "Second firing today: the 2026-12-22 brief was already written and pushed at 00:37 IST, so no new hunt; brief left as is and re-sent to Groot"
+  },
+  {
     "date": "2026-12-21",
     "agent": "research-world-topics",
     "status": "ok",
