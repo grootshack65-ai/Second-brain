@@ -4,588 +4,648 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Second brain</title>
-<meta name="claude:search" content="A personal second brain app for browsing thousands of linked notes. You search notes, open them as ruled index cards, follow links and backlinks, explore a graph of connections and track how much of each library has been researched. Similar to Obsidian or a card catalogue, with blue ruled lines, a red margin line and yellow highlighter marks.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;600&display=swap">
+<meta name="claude:search" content="A personal second brain app shaped like a drawer of coloured folders. Browse thousands of linked notes by library, filter and sort an index of pages, read notes with timelines and an outline, jump anywhere with a quick search, explore a graph of links and track how much has been researched. Similar to Obsidian or a filing cabinet.">
 <style>
-:root{color-scheme:light dark;--paper:light-dark(#f4f7fb,#101827);--card:light-dark(#ffffff,#172238);--ink:light-dark(#1b2a4a,#e6ecf5);--pencil:light-dark(#5b6476,#a3adbf);--rule:light-dark(#dfe7f2,#22304a);--line:light-dark(#c9d6e8,#2c3c5c);--red:light-dark(#d64545,#ff7a7a);--hl:light-dark(#f5d547,#e8c93a);--hl-soft:light-dark(#fbefb3,#4a4220);--link:light-dark(#1f5fbf,#8bb4ff)}
+@font-face{font-family:"Familjen Grotesk";src:url(fonts/familjen-grotesk-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Familjen Grotesk";src:url(fonts/familjen-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Atkinson Next";src:url(fonts/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Atkinson Next";src:url(fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Atkinson Next";src:url(fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+
+/* ---------- tokens ---------- */
+:root{color-scheme:light dark;
+--ground:light-dark(#e6eaee,#14171c);--sheet:light-dark(#fff,#1e232b);--ink:light-dark(#14171c,#eceff3);--soft:light-dark(#525b69,#a7b0be);--line:light-dark(#d3d9e0,#333b47);--wash:light-dark(#f1f3f5,#272d37);--link:light-dark(#2a45b8,#a9b8ff);--onfolder:#14171c;
+--display:"Familjen Grotesk","Trebuchet MS",sans-serif;--body:"Atkinson Next",Verdana,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow:hidden}
-button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+html{scrollbar-color:var(--soft) transparent}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.55 var(--body);height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr)}
+h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance;margin:0}
+p{margin:0}
+button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
-:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:4px}
-code,pre,kbd{font-family:"Atkinson Hyperlegible Mono",ui-monospace,monospace}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a{color:inherit}
+svg{flex:none}
+::selection{background:#e9b13c;color:#14171c}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:6px}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:8px;top:-60px;background:var(--ink);color:var(--ground);padding:10px 16px;z-index:60;border-radius:8px}
+.skip:focus{top:8px}
+
+/* ---------- header ---------- */
+.top{display:flex;align-items:center;gap:16px;padding:12px 24px}
+.brand{font:700 20px/1 var(--display);text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px;white-space:nowrap}
+.find{flex:1;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:0;border-radius:10px;background:var(--sheet);color:var(--soft);text-align:left}
+.find:hover{box-shadow:inset 0 0 0 1.5px var(--soft)}
+.find span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+kbd{font:600 12px/1 var(--body);background:var(--wash);border-radius:5px;padding:5px 7px;color:var(--soft)}
+.nav{display:flex;gap:4px}
+.nav button,.icon{border:0;background:none;min-height:44px;padding:0 13px;border-radius:10px;font-weight:600;color:var(--soft)}
+.nav button:hover,.icon:hover{color:var(--ink);background:var(--sheet)}
+.nav button[aria-current]{background:var(--ink);color:var(--ground)}
+.icon{width:44px;padding:0;display:grid;place-items:center}
+main{min-height:0;position:relative}
+.view{height:100%;overflow:auto}
+
+/* ---------- folder shape, shared by the drawer and the tab row ---------- */
+.tab{flex:none;position:relative;z-index:1;display:inline-flex;align-items:center;height:40px;padding:0 20px;font:700 17px/1 var(--display);color:var(--onfolder);white-space:nowrap}
+.tab::before,.tab::after{content:"";position:absolute;inset:0;background:var(--f);z-index:-1;border-radius:11px 11px 0 0}
+.tab::before{transform:skewX(-14deg);transform-origin:bottom left;right:40%}
+.tab::after{transform:skewX(14deg);transform-origin:bottom right;left:40%}
 </style>
 </head>
 <body>
-<style>
-.app{display:grid;grid-template-rows:auto minmax(0,1fr);height:100vh}
-.top{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--paper)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;white-space:nowrap;color:var(--ink);text-decoration:none}
-.brand svg{flex:none}
-.menu{display:none;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--card);border-radius:8px}
-.search{position:relative;flex:1;max-width:560px;margin-left:auto}
-.search input{width:100%;min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 64px 0 40px;font-size:16px}
-.search input::placeholder{color:var(--pencil)}
-.search>svg{position:absolute;left:13px;top:15px;color:var(--pencil)}
-.search kbd{position:absolute;right:10px;top:11px;font-size:12px;padding:2px 6px;border:1px solid var(--line);border-radius:5px;color:var(--pencil);background:var(--paper)}
-.results{position:absolute;top:50px;left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 40px rgb(16 24 39/.18);max-height:62vh;overflow:auto;z-index:30;padding:6px}
-.results button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 10px;border-radius:7px;min-height:44px}
-.results button.on,.results button:hover{background:var(--hl-soft)}
-.results small{display:block;color:var(--pencil);font-size:13px}
-.results mark{background:var(--hl);color:#1b2a4a;border-radius:2px;padding:0 1px}
-.tabs{display:flex;gap:2px;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--card)}
-.tabs button{border:0;background:none;border-radius:7px;padding:0 14px;min-height:38px;font-weight:700;color:var(--pencil)}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
-.main{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:0}
-</style>
-<div class="app">
+<a class="skip" href="#main" id="skip">Skip to the notes</a>
 <header class="top">
-<button class="menu" id="menu" aria-label="Show libraries and folders" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Folders</button>
-<a class="brand" href="#Home" data-go="Home"><svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><rect x="1" y="1" width="24" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 1v18" stroke="#d64545" stroke-width="2"/><path d="M9 7h12M9 11h12M9 15h8" stroke="currentColor" stroke-width="1.6" opacity=".55"/></svg>Second brain</a>
-<div class="search" role="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="Search your notes" autocomplete="off" aria-label="Search notes" aria-controls="res"><kbd>Ctrl K</kbd><div class="results" id="res" role="listbox" hidden></div></div>
-<nav class="tabs" role="tablist" aria-label="Views"><button role="tab" id="t-notes" aria-selected="true">Notes</button><button role="tab" id="t-graph" aria-selected="false">Graph</button><button role="tab" id="t-progress" aria-selected="false">Progress</button></nav>
+<a class="brand" href="#drawer" data-go="drawer"><svg width="28" height="24" viewBox="0 0 28 24" aria-hidden="true"><path d="M1 8V4a2 2 0 0 1 2-2h7l3 4h12a2 2 0 0 1 2 2" fill="#e9b13c"/><path d="M4 7h20a2 2 0 0 1 2 2v3H2V9a2 2 0 0 1 2-2" fill="#6fb8e8"/><rect x="1" y="11" width="26" height="12" rx="2.5" fill="#f28570"/></svg><span>Second brain</span></a>
+<button class="find" id="find" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span id="findtext">Search your notes</span><kbd>Ctrl K</kbd></button>
+<nav class="nav" aria-label="Main"><button data-go="drawer" id="n-drawer">Folders</button><button data-go="graph" id="n-graph">Graph</button><button data-go="progress" id="n-progress">Progress</button></nav>
+<button class="icon" id="theme"></button>
 </header>
+<main id="main" tabindex="-1">
 
 <style>
-.side{border-right:1px solid var(--line);background:var(--paper);overflow:auto;padding:16px 12px 40px}
-.side h2{font-size:14px;font-weight:700;color:var(--pencil);margin:4px 8px 8px}
-.libs{display:grid;gap:2px;margin-bottom:18px}
-.lib{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;align-items:center;padding:8px;border-radius:8px;text-decoration:none;color:var(--ink)}
-.lib:hover{background:var(--rule)}
-.lib b{font-weight:700;font-size:15px}
-.lib span{font-size:13px;color:var(--pencil);font-variant-numeric:tabular-nums}
-.lib i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--rule);overflow:hidden;display:block}
-.lib i::after{content:"";display:block;height:100%;width:var(--p);background:var(--hl);min-width:3px}
-.toggle{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--pencil);padding:8px;min-height:44px;cursor:pointer}
-.toggle input{width:18px;height:18px;accent-color:var(--red)}
-.tree details{margin-left:12px}
-.tree>details{margin-left:0}
-.tree summary{list-style:none;cursor:pointer;padding:6px 8px;border-radius:7px;font-weight:700;font-size:14px;display:flex;gap:8px;align-items:center;min-height:36px}
-.tree summary::-webkit-details-marker{display:none}
-.tree summary::before{content:"";flex:none;width:7px;height:7px;border-right:2px solid var(--pencil);border-bottom:2px solid var(--pencil);transform:rotate(-45deg);transition:transform .15s}
-.tree details[open]>summary::before{transform:rotate(45deg)}
-.tree summary:hover{background:var(--rule)}
-.tree summary span{margin-left:auto;font-weight:400;color:var(--pencil);font-size:12px;font-variant-numeric:tabular-nums}
-.tree a{display:block;padding:5px 8px 5px 25px;border-radius:7px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:32px}
-.tree a.stub{color:var(--pencil)}
-.tree a:hover{background:var(--rule)}
-.tree a.cur{background:var(--hl-soft);font-weight:700}
+/* ---------- drawer ---------- */
+.drawer{min-height:100%;display:flex;flex-direction:column;padding:8px 24px 0;max-width:1500px;margin:0 auto}
+.folder{display:block;text-decoration:none;color:var(--onfolder);position:relative}
+.folder+.folder{margin-top:-54px}
+.folder .tab{margin-left:calc(14px + (100% - 270px)*var(--x))}
+.fbody{display:block;background:var(--f);border-radius:12px 12px 0 0;padding:12px 22px 62px;box-shadow:0 -5px 14px rgb(20 23 28/.13)}
+.fline{display:grid;grid-template-columns:250px minmax(0,1fr) minmax(120px,240px);gap:24px;align-items:center;font-size:15px}
+.fline b{font-weight:700}
+.fline .last{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{display:block;height:8px;border-radius:4px;background:rgb(20 23 28/.2);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--onfolder);border-radius:0 4px 4px 0;width:var(--p)}
+.peek{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s var(--ease)}
+.peek>span{overflow:hidden;display:flex;gap:10px}
+.slip{flex:1;background:#fff;color:#14171c;border-radius:6px 6px 0 0;padding:10px 14px;margin-top:14px;font-size:14px;line-height:1.35;transform:translateY(30px);transition:transform .45s var(--ease)}
+.slip strong{display:block;font:700 16px/1.2 var(--display);margin-bottom:3px}
+.slip em{font-style:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(hover:hover){.folder:hover .peek{grid-template-rows:1fr;transition-delay:.12s}.folder:hover .slip{transform:none;transition-delay:.14s}}
+.folder:focus-visible{outline-offset:-3px;outline-color:var(--ink)}
+.folder:focus-visible .peek{grid-template-rows:1fr}.folder:focus-visible .slip{transform:none}
+.front{position:relative;margin-top:-54px;flex:1}
+.front .tab{--f:var(--sheet);color:var(--ink);margin-left:14px}
+.fcard{background:var(--sheet);border-radius:12px 12px 0 0;box-shadow:0 -5px 14px rgb(20 23 28/.13);padding:26px 28px 48px;display:grid;grid-template-columns:1.1fr 1fr 1.5fr;gap:44px;min-height:330px}
+.fcard h2{font-size:20px;margin-bottom:10px}
+.list{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.list a{display:flex;gap:10px;align-items:center;min-height:40px;text-decoration:none;border-radius:6px;padding:5px 8px;margin:0 -8px;line-height:1.3}
+.list a:hover{background:var(--wash)}
+.dot{width:10px;height:10px;border-radius:3px;background:var(--m);flex:none}
+.hint{color:var(--soft);font-size:15px}
+.learn{display:grid;gap:14px}
+.learn p{font-size:15px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.learn small{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);margin-bottom:2px}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--link);border:0;background:none;padding:0;text-underline-offset:3px;text-decoration:underline}
 </style>
-<div class="main">
-<aside class="side" id="side" aria-label="Libraries and folders">
-<h2>Libraries</h2>
-<div class="libs" id="libs"></div>
-<h2>All folders</h2>
-<label class="toggle"><input type="checkbox" id="stubs"> Show pages not researched yet</label>
-<div class="tree" id="tree"><p style="padding:8px;color:var(--pencil)" id="loading">Opening your notes…</p></div>
-</aside>
+<section class="view" id="v-drawer" aria-label="Folders"><div class="drawer" id="drawer"><p class="hint" id="loading" role="status">Opening your notes…</p></div></section>
 
 <style>
-.view{overflow:auto;min-height:0}
-.note{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:32px;max-width:1200px;margin:0 auto;padding:28px 24px 72px}
-.crumb{display:flex;flex-wrap:wrap;gap:4px;font-size:14px;color:var(--pencil);margin:0 0 10px}
-.crumb a{color:var(--pencil);text-decoration:none;border-bottom:1px solid transparent}
-.crumb a:hover{border-bottom-color:currentColor}
-.crumb span+span::before{content:"/";margin:0 6px 0 2px;opacity:.6}
-.cardnote{position:relative;background-color:var(--card);border:1px solid var(--line);border-radius:6px;padding:30px 34px 40px 62px;box-shadow:0 1px 0 var(--line),0 10px 30px rgb(27 42 74/.06);background-image:repeating-linear-gradient(to bottom,transparent 0 27px,var(--rule) 27px 28px);background-position:0 30px}
-.cardnote::before{content:"";position:absolute;top:0;bottom:0;left:40px;width:2px;background:var(--red);opacity:.75}
-.chips{display:flex;flex-wrap:wrap;gap:6px;min-height:28px;align-items:center}
-.chip{font-size:13px;line-height:20px;padding:1px 10px;border-radius:999px;border:1px solid var(--line);color:var(--pencil);background:var(--card)}
-.chip.ok{border-color:transparent;background:var(--hl);color:#1b2a4a;font-weight:700}
-.chip.todo{border-color:var(--red);color:var(--red);font-weight:700}
-.md{font-size:17px;line-height:28px;max-width:68ch}
-.md h1{font-size:clamp(30px,4vw,42px);line-height:56px;margin:0 0 28px;letter-spacing:-.01em}
-.md h2{font-size:20px;line-height:28px;margin:28px 0 0}
-.md h3{font-size:17px;line-height:28px;margin:28px 0 0}
-.md p,.md ul,.md ol,.md table,.md blockquote,.md pre{margin:0 0 28px}
-.md ul,.md ol{padding-left:22px}
-.md a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.md a.wl{font-weight:700}
-.md a.missing{color:var(--pencil);text-decoration-style:dashed;font-weight:400;cursor:default}
-.md strong{font-weight:700}
-.md mark{background:var(--hl);color:#1b2a4a;padding:0 2px;border-radius:2px}
-.md code{font-size:.86em;background:var(--rule);padding:1px 5px;border-radius:4px}
-.md pre{background:var(--paper);border:1px solid var(--line);padding:12px;border-radius:6px;overflow-x:auto;line-height:1.5}
-.md table{border-collapse:collapse;font-size:15px;display:block;overflow-x:auto;background:var(--card)}
-.md th,.md td{border-bottom:1px solid var(--line);padding:6px 12px 6px 0;text-align:left;line-height:1.45}
-.md th{color:var(--pencil);font-weight:700}
-.md blockquote{padding:0 0 0 14px;border-left:3px solid var(--hl);color:var(--pencil)}
-.md hr{border:0;height:28px;margin:0}
-.stubnote{border:2px dashed var(--line);border-radius:8px;padding:12px 16px;margin:0 0 28px;color:var(--pencil);background:var(--paper)}
-.stubnote b{color:var(--ink)}
-.aside{display:grid;gap:14px;align-content:start}
-.aside h3{font-size:14px;color:var(--pencil);margin:0 0 6px;font-weight:700}
-.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
-.box a{display:block;color:var(--ink);text-decoration:none;padding:7px 0;font-size:14px;border-bottom:1px solid var(--rule);line-height:1.35}
-.box a:last-child{border-bottom:0}
-.box a:hover{color:var(--link)}
-.box p{margin:0;font-size:14px;color:var(--pencil)}
-.btns{display:flex;flex-wrap:wrap;gap:8px}
-.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:14px;color:var(--ink)}
-.btn:hover{border-color:var(--ink)}
-.btn.pri{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+/* ---------- open folder: tab row and colour band ---------- */
+.open{display:grid;grid-template-rows:auto auto minmax(0,1fr);height:100%}
+.tabs{display:flex;align-items:flex-end;padding:6px 24px 0;gap:14px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{text-decoration:none;height:34px;font-size:15px;padding:0 13px;margin:0 2px;transition:height .25s var(--ease)}
+.tabs a:hover{height:38px}
+.tabs a[aria-current]{height:42px;font-size:17px}
+.tabs a:focus-visible{outline-offset:-4px;outline-color:var(--onfolder)}
+.band{background:var(--f);color:var(--onfolder);padding:12px 24px;display:flex;align-items:center;gap:10px 28px;flex-wrap:wrap}
+.band h1{font-size:clamp(34px,4.6vw,60px);letter-spacing:-.025em}
+.band .bmeta{flex:1 1 240px;max-width:380px;display:grid;gap:7px;font-size:15px}
+.crumbs{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:15px;align-items:center;flex:1}
+.crumbs button{border:0;background:none;padding:0;min-height:32px;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.crumbs button:hover{text-decoration-thickness:2px}
+.act{display:flex;gap:6px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 13px;border:0;border-radius:8px;background:rgb(20 23 28/.12);font-weight:600;font-size:15px}
+.btn:hover{background:rgb(20 23 28/.22)}
+.btn[aria-pressed=true],.btn.solid{background:#14171c;color:#fff}
+.band :focus-visible{outline-color:#14171c}
+
+/* ---------- library index ---------- */
+.lib{display:grid;grid-template-columns:270px minmax(0,1fr) 330px;min-height:0;background:var(--sheet)}
+.secs{overflow:auto;padding:18px 12px 40px 16px;background:var(--wash)}
+.secs button{display:flex;width:100%;gap:10px;justify-content:space-between;align-items:baseline;border:0;background:none;text-align:left;padding:9px 10px;border-radius:7px;min-height:40px;line-height:1.3;font-size:15px}
+.secs button:hover{background:var(--sheet)}
+.secs button[aria-current]{background:var(--f);color:var(--onfolder);font-weight:700}
+.secs span{flex:none;color:var(--soft);font-size:14px;white-space:nowrap}
+.secs [aria-current] span{color:inherit}
+.idx{overflow:auto;scrollbar-gutter:stable}
+.tools{position:sticky;top:0;z-index:3;background:var(--sheet);display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:14px 20px 8px}
+.tools input,.tools select{min-height:42px;border:1.5px solid var(--line);border-radius:8px;background:var(--sheet);padding:0 12px;flex:1 1 170px;max-width:320px;font-size:16px}
+.tools input::placeholder{color:var(--soft);opacity:1}
+.tools select{display:none}
+.seg{display:flex;background:var(--wash);border-radius:9px;padding:3px}
+.seg button{border:0;background:none;min-height:38px;padding:0 12px;border-radius:7px;font-weight:600;font-size:15px;color:var(--soft)}
+.seg button[aria-pressed=true]{background:var(--sheet);color:var(--ink);box-shadow:0 1px 3px rgb(20 23 28/.18)}
+table.pages{border-collapse:collapse;width:100%;table-layout:fixed}
+.pages th{position:sticky;top:64px;z-index:2;background:var(--sheet);text-align:left;padding:0 20px;font-weight:600;font-size:14px;border-bottom:1.5px solid var(--ink)}
+.pages th button{border:0;background:none;padding:0;min-height:40px;font-weight:600;color:var(--soft)}
+.pages th button:hover,.pages th[aria-sort] button{color:var(--ink)}
+.pages th svg{margin-left:5px;visibility:hidden}.pages th[aria-sort] svg{visibility:visible}.pages th[aria-sort=descending] svg{transform:rotate(180deg)}
+.pages td{padding:0 20px;height:44px;border-bottom:1px solid var(--line);font-size:15px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pages td a{display:flex;align-items:center;height:44px;color:var(--ink);text-decoration:none;font-weight:600;font-size:17px;overflow:hidden;text-overflow:ellipsis}
+.pages tr{cursor:pointer}
+.pages tbody tr:hover td,.pages tbody tr.on td{background:var(--f);color:var(--onfolder)}
+.pages tbody tr:hover a,.pages tbody tr.on a{color:var(--onfolder)}
+.pages a:focus-visible{outline-offset:-3px}
+.pages tr.todo a{font-weight:400}
+.c2{width:27%}.c3{width:150px}.c4{width:130px}
+.stat{display:inline-flex;align-items:center;gap:7px}
+.none{padding:48px 20px;color:var(--soft)}
+.prev{overflow:auto;padding:26px 24px;border-left:1px solid var(--line)}
+.prev h2{font-size:28px;letter-spacing:-.015em;margin-bottom:12px}
+.prev p{margin-bottom:14px;line-height:1.5}
+.prev .hint{font-size:14px}
 </style>
-<section class="view" id="v-notes">
-<div class="note" id="note"></div>
-</section>
+<section class="view" id="v-lib" hidden aria-label="Library"><div class="open"><nav class="tabs" aria-label="Libraries"></nav><div class="band" id="lband"></div>
+<div class="lib"><nav class="secs" id="secs" aria-label="Sections"></nav>
+<div class="idx" id="idx"><div class="tools"><input id="flt" placeholder="Filter this folder" aria-label="Filter this folder" autocomplete="off"><select id="secsel" aria-label="Section"></select><div class="seg" role="group" aria-label="Show"><button data-f="done">Researched</button><button data-f="todo">Not yet</button><button data-f="all">All</button></div></div><div id="rows"></div></div>
+<aside class="prev" id="prev" aria-label="Preview"></aside></div></div></section>
 
 <style>
-.gwrap{position:relative;height:100%;min-height:420px;background:var(--paper)}
+/* ---------- note ---------- */
+.read{display:grid;grid-template-columns:270px minmax(0,1fr) 290px;min-height:0;background:var(--sheet)}
+.sibs{overflow:auto;padding:18px 12px 40px 16px;background:var(--wash)}
+.sibs h2,.out h2{font-size:16px;margin:0 0 8px}
+.sibs h2{padding:0 10px}
+.sibs a,.out a{display:block;text-decoration:none;padding:7px 10px;border-radius:7px;line-height:1.3;font-size:15px}
+.sibs a:hover,.out a:hover{background:var(--sheet)}
+.sibs a[aria-current]{background:var(--f);color:var(--onfolder);font-weight:700}
+.paper{overflow:auto;padding:44px 48px 90px;scroll-padding-top:20px}
+.art{max-width:70ch;margin:0 auto;font-size:18px;line-height:1.62}
+.art h1{font-size:clamp(36px,4.4vw,58px);letter-spacing:-.028em;line-height:1.02;margin:0 0 20px;overflow-wrap:anywhere}
+.lead{font-size:22px;line-height:1.42;margin:0 0 30px;text-wrap:pretty}
+.art h2{font-size:28px;letter-spacing:-.012em;margin:46px 0 12px}
+.art h3{font-size:21px;margin:30px 0 8px}
+.art p,.art ul,.art ol,.art table,.art blockquote,.art pre{margin:0 0 18px}
+.art ul,.art ol{padding-left:24px}.art li{margin-bottom:6px}
+.art li::marker{color:var(--m)}
+.art a,.lead a,.prev a:not(.btn){color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+.art a:hover{text-decoration-thickness:2px}
+.art a.missing{color:var(--soft);text-decoration-style:dashed;cursor:default}
+.art mark,.pal mark{background:#e9b13c;color:#14171c;border-radius:2px;padding:0 1px}
+.art code{font-size:.88em;background:var(--wash);padding:2px 5px;border-radius:4px}
+.art pre{background:var(--wash);padding:14px 16px;border-radius:8px;overflow:auto;line-height:1.45}
+.art table{display:block;overflow:auto;border-collapse:collapse;font-size:16px}
+.art th,.art td{text-align:left;padding:8px 16px 8px 0;border-bottom:1px solid var(--line)}
+.art blockquote{padding:14px 18px;background:var(--wash);border-radius:8px}
+.art hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+ul.time{list-style:none;padding:0;position:relative}
+ul.time::before{content:"";position:absolute;left:138px;top:12px;bottom:12px;width:2px;background:var(--line)}
+ul.time li{display:grid;grid-template-columns:122px minmax(0,1fr);gap:34px;position:relative;margin-bottom:14px;line-height:1.5}
+ul.time li>strong{text-align:right;font-family:var(--display);line-height:1.4}
+ul.time li::before{content:"";position:absolute;left:133px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--m);box-shadow:0 0 0 4px var(--sheet)}
+ul.words{list-style:none;padding:0;border-top:1px solid var(--line)}
+ul.words li{display:grid;grid-template-columns:minmax(110px,30%) minmax(0,1fr);gap:18px;padding:10px 0;margin:0;border-bottom:1px solid var(--line);line-height:1.45}
+.todo-box{background:var(--wash);border-radius:12px;padding:24px 26px;margin:0 0 28px}
+.todo-box h2{margin:0 0 8px;font-size:24px}.todo-box p{margin-bottom:16px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:56px}
+.pn a{background:var(--wash);border-radius:10px;padding:14px 18px;text-decoration:none!important;color:var(--ink)!important;line-height:1.3;font:700 18px/1.25 var(--display)}
+.pn a:hover{background:var(--f);color:var(--onfolder)!important}
+.pn small{display:block;font:400 14px/1.5 var(--body)}
+.pn a:last-child{text-align:right;grid-column:2}
+.out{overflow:auto;padding:30px 20px 60px 0}
+.out section{margin-bottom:30px}.out h2{padding:0 10px}
+.out a:hover{background:var(--wash)}
+.out a.here{font-weight:700;background:var(--wash)}
+.out p{padding:0 10px;font-size:15px;color:var(--soft)}
+.out button{padding:0 10px;font-size:15px}
+</style>
+<section class="view" id="v-note" hidden aria-label="Note"><div class="open"><nav class="tabs" aria-label="Libraries"></nav><div class="band" id="nband"></div><div class="read" id="read"><nav class="sibs" id="sibs" aria-label="Pages in this section"></nav><div class="paper" id="paper" tabindex="-1"><article class="art" id="art"></article></div><aside class="out" id="out" aria-label="Outline and links"></aside></div></div></section>
+
+<style>
+/* ---------- graph ---------- */
+#v-graph{overflow:hidden}
 #cv{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
-.gbar{position:absolute;top:12px;left:12px;right:12px;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}
-.key{display:flex;flex-wrap:wrap;gap:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:13px;pointer-events:auto}
-.key span{display:inline-flex;align-items:center;gap:6px}
-.key span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
-.ginfo{position:absolute;bottom:12px;left:12px;right:12px;font-size:13px;color:var(--pencil)}
-.gtip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:14px;box-shadow:0 8px 20px rgb(16 24 39/.15);white-space:nowrap;z-index:5}
+.key{position:absolute;left:24px;top:8px;display:grid;gap:2px;background:var(--sheet);border-radius:12px;padding:10px;max-height:calc(100% - 90px);overflow:auto}
+.key button{display:flex;gap:10px;align-items:center;border:0;background:none;min-height:38px;padding:0 10px;border-radius:7px;text-align:left;font-size:15px}
+.key button:hover{background:var(--wash)}
+.key button[aria-pressed=false]{color:var(--soft);text-decoration:line-through}.key button[aria-pressed=false] .dot{opacity:.25}
+.key label{display:flex;gap:10px;align-items:center;font-size:15px;padding:10px 10px 6px;border-top:1px solid var(--line);margin-top:6px;cursor:pointer;max-width:230px;line-height:1.3}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--link);flex:none}
+.zoom{position:absolute;right:24px;bottom:24px;display:flex;background:var(--sheet);border-radius:12px;padding:4px}
+.gsay{position:absolute;left:24px;bottom:24px;font-size:15px;color:var(--soft);background:var(--ground);padding:4px 8px;border-radius:6px;max-width:calc(100% - 230px)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--ground);font-weight:600;font-size:15px;border-radius:7px;padding:6px 11px;z-index:5;max-width:300px}
+
+/* ---------- progress ---------- */
+.prog{max-width:1240px;margin:0 auto;padding:26px 24px 80px}
+.prog h1{font-size:clamp(34px,5vw,64px);letter-spacing:-.03em;max-width:19ch;line-height:1.02}
+.prog>p{margin:16px 0 30px;font-size:18px;max-width:62ch;color:var(--soft)}
+.lr{display:grid;grid-template-columns:210px minmax(0,1fr) 190px;gap:20px;align-items:center;min-height:56px;padding:0 18px;text-decoration:none;border-radius:8px}
+.lr:hover{background:var(--wash)}
+.lr b{font:700 19px/1.2 var(--display)}
+.track{display:block;height:16px;border-radius:4px;background:var(--wash);overflow:hidden}
+.lr:hover .track{background:var(--line)}
+.track i{display:block;height:100%;background:var(--m);width:var(--p);border-radius:0 4px 4px 0}
+.lr span.num{text-align:right;color:var(--soft)}.lr span.num strong{color:var(--ink)}
+.pbox{background:var(--sheet);border-radius:14px;padding:12px 0;margin-bottom:36px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;margin-bottom:40px}
+.prog h2{font-size:26px;margin-bottom:14px}
+.cols{display:flex;align-items:flex-end;gap:2px;height:210px;border-bottom:1.5px solid var(--soft)}
+.cols div{flex:1;max-width:84px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-weight:600}
+.cols i{display:block;width:62%;max-width:40px;background:var(--link);border-radius:4px 4px 0 0;height:var(--h)}
+.days{display:flex;gap:2px;font-size:14px;color:var(--soft);padding-top:6px}.days span{flex:1;max-width:84px;text-align:center}
+.log{list-style:none;margin:0;padding:0}
+.log li{display:grid;grid-template-columns:120px 190px minmax(0,1fr);gap:18px;padding:12px 0;border-top:1px solid var(--line);line-height:1.5}
+.log li>span{color:var(--soft);display:flex;gap:8px;align-items:center;align-self:start}
 </style>
-<section class="view" id="v-graph" hidden>
-<div class="gwrap" id="gwrap">
-<canvas id="cv" role="img" aria-label="Graph of notes and the links between them. Click a dot to open a note."></canvas>
-<div class="gbar"><div class="key" id="key"></div></div>
-<div class="ginfo" id="ginfo"></div>
-<div class="gtip" id="gtip" hidden></div>
-</div>
-</section>
+<section class="view" id="v-graph" hidden aria-label="Graph"><canvas id="cv" role="img" aria-label="Graph of notes and the links between them. Use search or the folders to open notes with a keyboard."></canvas><div class="key" id="key"></div><p class="gsay" id="gsay"></p><div class="zoom"><button class="icon" id="zo" aria-label="Zoom out"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"/></svg></button><button class="icon" id="zf" aria-label="Fit the whole graph"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button class="icon" id="zi" aria-label="Zoom in"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></button></div><div class="tip" id="tip" hidden></div></section>
+<section class="view" id="v-progress" hidden aria-label="Progress"><div class="prog" id="prog"></div></section>
+</main>
 
 <style>
-.prog{max-width:1120px;margin:0 auto;padding:32px 24px 72px}
-.prog h1{font-size:clamp(30px,4.4vw,46px);line-height:1.08;margin:0 0 8px;letter-spacing:-.01em}
-.prog .lead{color:var(--pencil);margin:0 0 26px;font-size:17px;max-width:62ch}
-.meter{position:relative;height:56px;border-radius:8px;background:var(--card);border:1px solid var(--line);overflow:hidden;margin-bottom:10px}
-.meter i{position:absolute;inset:0 auto 0 0;background:var(--hl);min-width:6px}
-.meter b{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:20px;font-variant-numeric:tabular-nums;background:var(--card);color:var(--ink);padding:2px 12px;border-radius:6px}
-.facts{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--pencil);font-size:15px;margin:0 0 30px;font-variant-numeric:tabular-nums}
-.facts strong{color:var(--ink)}
-.grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px}
-.panel h2{font-size:18px;margin:0 0 12px}
-.ar{display:grid;grid-template-columns:minmax(110px,160px) minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px;text-decoration:none;color:var(--ink)}
-.ar:last-child{border-bottom:0}
-.ar .tr{height:10px;border-radius:5px;background:var(--rule);overflow:hidden}
-.ar .tr i{display:block;height:100%;background:var(--hl);min-width:3px}
-.ar em{font-style:normal;color:var(--pencil);font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.next a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
-.next a:last-child{border-bottom:0}
-.next small{color:var(--pencil);font-size:13px}
-.log div{display:grid;grid-template-columns:100px 90px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.45}
-.log div:last-child{border-bottom:0}
-.log span{color:var(--pencil);font-size:14px}
-@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.log div{grid-template-columns:minmax(0,1fr);gap:2px}.ar{grid-template-columns:minmax(0,1fr) auto}.ar .tr{grid-column:1/-1;order:3}}
-</style>
-<section class="view" id="v-progress" hidden>
-<div class="prog">
-<h1>How much your brain knows</h1>
-<p class="lead" id="p-lead"></p>
-<div class="meter" aria-hidden="true"><i id="p-bar"></i><b id="p-pct"></b></div>
-<p class="facts" id="p-facts"></p>
-<div class="grid2">
-<div class="panel"><h2>Libraries</h2><div id="p-areas"></div></div>
-<div class="panel next"><h2>Next pages to research</h2><div id="p-next"></div></div>
-</div>
-<div class="panel" style="margin-top:22px"><h2>What was learned, newest first</h2><div class="log" id="p-log"></div></div>
-</div>
-</section>
-</div>
-</div>
+/* ---------- search ---------- */
+.pal{border:0;padding:0;border-radius:14px;background:var(--sheet);color:var(--ink);width:min(680px,calc(100vw - 24px));margin:9vh auto auto;box-shadow:0 30px 80px rgb(0 0 0/.35);overflow:hidden}
+.pal::backdrop{background:rgb(20 23 28/.5)}
+.pal[open]{animation:pal .28s var(--ease)}
+@keyframes pal{from{transform:translateY(-14px);clip-path:inset(0 0 40% 0 round 14px)}to{clip-path:inset(0 0 0 0 round 14px)}}
+.pal input{width:100%;border:0;background:none;font-size:20px;padding:0 20px;height:64px;outline:0;border-bottom:1px solid var(--line)}
+.pal input::placeholder{color:var(--soft);opacity:1}
+.hits{max-height:min(56vh,520px);overflow:auto;padding:8px}
+.hits h3{font-size:15px;color:var(--soft);padding:10px 12px 4px}
+.hit{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:3px 12px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:9px 12px;border-radius:8px;min-height:44px}
+.hit[aria-selected=true]{background:var(--wash);box-shadow:inset 0 0 0 1.5px var(--soft)}
+.hit b{font-weight:600}
+.hit small{color:var(--soft);font-size:14px}
+.hit p{grid-column:2/-1;font-size:14px;color:var(--soft);line-height:1.4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pfoot{border-top:1px solid var(--line);padding:10px 20px;font-size:14px;color:var(--soft);display:flex;gap:18px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:var(--ground);font-weight:600;padding:12px 20px;border-radius:10px;z-index:50;max-width:90vw}
 
-<style>
-@media(max-width:860px){
-.menu{display:inline-flex}
-.brand{display:none}
-.main{grid-template-columns:minmax(0,1fr)}
-.side{position:fixed;top:65px;bottom:0;left:0;width:min(330px,88vw);z-index:25;box-shadow:12px 0 40px rgb(16 24 39/.25);transform:translateX(-105%);transition:transform .2s ease-out;background:var(--paper)}
-.side.open{transform:none}
-.note{grid-template-columns:minmax(0,1fr);padding:18px 12px 60px}
-.cardnote{padding:22px 18px 30px 40px;background-position:0 22px}
-.cardnote::before{left:24px}
-.search kbd{display:none}
-.search input{padding-right:12px}
-.tabs button{padding:0 10px}
+/* ---------- smaller screens ---------- */
+@media(max-width:1280px){.lib{grid-template-columns:250px minmax(0,1fr)}.prev{display:none}.read{grid-template-columns:minmax(0,1fr) 270px}.sibs{display:none}}
+@media(max-width:900px){
+.fcard{grid-template-columns:minmax(0,1fr);gap:30px}
+.fline{grid-template-columns:minmax(0,1fr) 110px}.fline .last{display:none}
+.lib{grid-template-columns:minmax(0,1fr)}.secs{display:none}.tools select{display:block;max-width:none}.tools input{max-width:none}
+.read{display:block;overflow:auto}.paper,.out{overflow:visible}.paper{padding:30px 20px 20px}.out{padding:20px 10px 60px}
+.out .toc{display:none}
+.two{grid-template-columns:minmax(0,1fr)}.log li{grid-template-columns:minmax(0,1fr);gap:4px}
+.lr{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:12px 16px}.track{grid-column:1/-1;order:3}
 }
-@media(max-width:480px){.top{gap:8px;padding:8px 10px;flex-wrap:wrap}.search{order:3;flex-basis:100%;max-width:none}.tabs{margin-left:auto}.side{top:113px}}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:8px;font-size:15px;z-index:40;max-width:90vw}
+@media(max-width:680px){
+.top{flex-wrap:wrap;padding:10px 12px;gap:6px}
+.brand span,.find kbd{display:none}
+.find{order:5;flex-basis:100%;max-width:none}
+.nav{flex:1;justify-content:center;gap:0}
+.drawer{padding:4px 0 0}.folder .tab{margin-left:calc(16px + (100% - 235px)*var(--x))}.front .tab{margin-left:16px}
+.fcard{padding:24px 20px 48px}
+.tabs{padding:6px 14px 0}.band{padding:10px 16px}.crumbs{flex-basis:100%}#lband .act{display:none}
+.pages .c2,.pages .c4,.pages td:nth-child(2),.pages td:nth-child(4){display:none}.pages td,.pages th{padding:0 14px}.c3{width:132px}.pages th{top:112px}
+.tools{padding:12px 14px 8px}.seg{flex:1 1 100%}.seg button{flex:1}
+.art{font-size:17px}.lead{font-size:20px}
+ul.time::before{left:5px}ul.time li{display:block;padding-left:28px}ul.time li>strong{display:block;text-align:left}ul.time li::before{left:0}
+ul.words li{grid-template-columns:minmax(0,1fr);gap:2px}
+.key{left:12px;right:12px;top:4px;display:flex;flex-wrap:wrap;gap:0;padding:4px;max-height:none}.key button{padding:0 8px;font-size:14px}.key label{border:0;margin:0;padding:8px;max-width:none}
+.gsay{left:12px;bottom:80px;max-width:calc(100% - 24px)}.zoom{right:12px;bottom:16px}
+.pfoot{display:none}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{body{display:block;overflow:visible;height:auto}.top,.tabs,.band,.sibs,.out,.pn{display:none!important}.view,.open,.read,.paper{display:block;overflow:visible;height:auto}}
 </style>
+<dialog class="pal" id="pal" aria-label="Search"><input id="q" placeholder="Search notes, folders and text" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="hits" aria-label="Search notes, folders and text"><div class="hits" id="hits" role="listbox" aria-label="Results"></div><div class="pfoot"><span>Arrow keys to move</span><span>Enter to open</span><span>Esc to close</span></div></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
 {
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const rx = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const fmt = (n) => Number(n).toLocaleString('en-IN');
+const plural = (n, w) => `${fmt(n)} ${w}${n === 1 ? '' : 's'}`;
 const store = {get(k, d) { try { const v = localStorage.getItem('sb.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('sb.' + k, JSON.stringify(v)); } catch (e) {} }};
-const VIEWS = ['notes', 'graph', 'progress'];
-const GROUPS = [
-  ['me', 'You and your projects', '#d64545'], ['world', 'World', '#1f8a8a'], ['trading', 'Trading', '#1f5fbf'],
-  ['medicine', 'Medicine', '#9b4dca'], ['health', 'Health', '#3f9a4b'], ['games', 'Games', '#d99a00'],
-  ['history', 'History', '#8a5a3c'], ['other', 'Other', '#8b93a3']
-];
-const COLORS = Object.fromEntries(GROUPS.map((g) => [g[0], g[2]]));
+
+/* f = folder colour (dark text on it), m = mark colour for dots and bars (checked for colour-blind readers) */
 const LIBS = [
-  ['World Topics', '00-world-topics-index'], ['World Encyclopedia', '00-world-index'], ['Trading Stocks', '00-trading-index'],
-  ['Medicine', '00-medicine-index'], ['Health', '00-health-index'], ['Games', '00-games-index'], ['History', '00-history-index']
+  {k: 'world-topics', n: 'World Topics', dir: '05-Resources/World-Topics', f: '#5dbe8c', m: '#1f8a5b', x: 0},
+  {k: 'world', n: 'World Encyclopedia', dir: '05-Resources/World-Encyclopedia', f: '#bb98f2', m: '#a273e8', x: .34},
+  {k: 'trading', n: 'Trading Stocks', dir: '05-Resources/Trading-Stocks', f: '#e9b13c', m: '#c98a10', x: .72},
+  {k: 'medicine', n: 'Medicine', dir: '05-Resources/Medicine', f: '#6fb8e8', m: '#3591cf', x: .16},
+  {k: 'health', n: 'Health', dir: '05-Resources/Health', f: '#b4cb4e', m: '#7e9a1b', x: .55},
+  {k: 'games', n: 'Games', dir: '05-Resources/Games', f: '#8c97f2', m: '#5865dc', x: .9},
+  {k: 'history', n: 'History', dir: '05-Resources/History', f: '#f28570', m: '#e0573d', x: .4},
+  {k: 'you', n: 'You', dir: '', f: '#c3cad3', m: '#7d8795', x: 0}
 ];
-const notes = new Map();
-const back = new Map();
-let V = null;
-let st = {view: 'notes', cur: 'Home', stubs: false};
-let lastQuery = '';
+const LIB = Object.fromEntries(LIBS.map((l) => [l.k, l]));
+const vars = (l) => `--f:${l.f};--m:${l.m}`;
+const DIRS = {'01-Me': 'About you', '02-Projects': 'Projects', '03-Areas': 'Areas', '04-People': 'People', '00-Inbox': 'Inbox', '06-Archive': 'Archive', '.': 'Start here', Agents: 'Agents', Daily: 'Daily notes', Log: 'Learning log', Templates: 'Templates'};
+const LOGAREA = {'world-encyclopedia': 'world', trade: 'trading'};
+const notes = new Map(), back = new Map(), byLib = new Map();
+let V = null, st = {view: 'drawer', cur: null, lib: 'world-topics', sec: '', f: 'done', sort: 't', dir: 1, stubs: false, off: []}, hitWord = '';
 
-function group(n) {
-  const p = n.p;
-  if (/^0[1-4]-/.test(p)) return 'me';
-  if (p.includes('World-Topics') || p.includes('World-Encyclopedia')) return 'world';
-  if (p.includes('Trading')) return 'trading';
-  if (p.includes('Medicine')) return 'medicine';
-  if (p.includes('Health')) return 'health';
-  if (p.includes('Games')) return 'games';
-  if (p.includes('History')) return 'history';
-  return 'other';
-}
+const nice = (s) => s.replace(/^\d\d-/, '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
 const isStub = (n) => n.st === 'to-research';
-const nice = (s) => s.replace(/^\d\d-/, '').replace(/-/g, ' ');
-
-function bodyOf(n) {
-  if (n.b != null) return n.b;
-  return `# ${n.t}\n\nPart of ${n.x ? `[[${n.x}]]` : 'the library'}${n.sec ? ' · ' + n.sec : ''}\n\n## In one line\n\n## How it started\n\n## Timeline\n\n## Where it is now\n\n## Words to know\n`;
-}
+const isIndex = (n) => n.s.startsWith('00-');
+const libOf = (n) => LIB[n.lib];
+const day = (d) => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(d || ''); return m ? `${+m[3]} ${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m[2] - 1]}` : ''; };
+const oneLine = (n) => { const m = /\*\*In one line:?\*\*:?\s*(.+)/.exec(n.b || ''); return m ? m[1] : ''; };
+const cap = (s) => s.replace(/^./, (c) => c.toUpperCase());
+const plain = (s) => s.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, a, b) => b || notes.get(a)?.t || a).replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`#>|]/g, '').replace(/\s+/g, ' ').trim();
+const link = (n, inner) => `<a href="#${esc(n.id)}" data-go="${esc(n.id)}">${inner ?? `<span class="dot" style="${vars(libOf(n))}"></span>${esc(n.t)}`}</a>`;
+const DONE = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="currentColor"/><path d="m4.5 8.2 2.4 2.4 4.6-5" fill="none" stroke="var(--sheet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const TODO = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2.5"/></svg>';
 
 /* ---------- markdown ---------- */
 function inline(s) {
-  let t = esc(s);
   const codes = [];
-  t = t.replace(/`([^`]+)`/g, (m, c) => { codes.push(c); return `\u0000${codes.length - 1}\u0000`; });
-  t = t.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, slug, label) => {
-    const k = slug.trim(), n = notes.get(k);
-    const text = label || (n ? esc(n.t) : k);
-    return n ? `<a href="#${esc(k)}" class="wl" data-go="${esc(k)}">${text}</a>` : `<a class="wl missing" aria-disabled="true">${text}</a>`;
-  });
+  let t = esc(s).replace(/`([^`]+)`/g, (m, c) => `\u0000${codes.push(c) - 1}\u0000`);
+  t = t.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, slug, label) => { const n = notes.get(slug.trim()); return n ? `<a href="#${esc(n.id)}" data-go="${esc(n.id)}">${label || esc(n.t)}</a>` : `<a class="missing" title="This page does not exist yet">${label || slug}</a>`; });
   t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   t = t.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
-  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-  t = t.replace(/(^|[^*\w])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
-  t = t.replace(/(^|[^_\w])_([^_\s][^_]*)_/g, '$1<em>$2</em>');
-  t = t.replace(/\u0000(\d+)\u0000/g, (m, i) => `<code>${codes[i]}</code>`);
-  return t;
+  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>').replace(/(^|[^_\w/])_([^_\s][^_]*)_(?!\w)/g, '$1<em>$2</em>');
+  return t.replace(/\u0000(\d+)\u0000/g, (m, i) => `<code>${codes[i]}</code>`);
 }
 function md(src) {
-  const lines = src.replace(/\r/g, '').split('\n');
-  const out = [];
-  let i = 0;
-  while (i < lines.length) {
-    const l = lines[i];
-    if (/^```/.test(l)) {
-      const buf = []; i++;
-      while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]);
-      i++; out.push(`<pre><code>${esc(buf.join('\n'))}</code></pre>`); continue;
-    }
-    let m;
-    if ((m = l.match(/^(#{1,4}) (.*)$/))) { out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); i++; continue; }
+  const L = src.replace(/\r/g, '').split('\n'), out = []; let i = 0, h = '', hn = 0;
+  const li = /^\s*([-*]|\d+\.) /;
+  while (i < L.length) {
+    const l = L[i]; let m;
+    if (/^```/.test(l)) { const b = []; i++; while (i < L.length && !/^```/.test(L[i])) b.push(L[i++]); i++; out.push(`<pre><code>${esc(b.join('\n'))}</code></pre>`); continue; }
+    if ((m = l.match(/^(#{1,4}) (.*)$/))) { const d = m[1].length; if (d <= 2) h = m[2]; out.push(`<h${d}${d === 2 ? ` id="h-${hn++}"` : ''}>${inline(m[2])}</h${d}>`); i++; continue; }
     if (/^---+\s*$/.test(l)) { out.push('<hr>'); i++; continue; }
     if (/^\|/.test(l)) {
-      const rows = [];
-      while (i < lines.length && /^\|/.test(lines[i])) rows.push(lines[i++]);
-      const cells = (r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
-      const body = rows.filter((r, k) => !(k === 1 && /^\|[\s:|-]+\|?$/.test(r)));
-      out.push('<table>' + body.map((r, k) => '<tr>' + cells(r).map((c) => k === 0 ? `<th>${inline(c)}</th>` : `<td>${inline(c)}</td>`).join('') + '</tr>').join('') + '</table>');
+      const r = []; while (i < L.length && /^\|/.test(L[i])) r.push(L[i++]);
+      const cells = (x) => x.trim().replace(/^\||\|$/g, '').split(/(?<!\\)\|(?![^[]*\]\])/).map((c) => inline(c.trim().replace(/\\\|/g, '|')));
+      out.push('<table>' + r.filter((x, k) => !(k === 1 && /^\|[\s:|-]+$/.test(x))).map((x, k) => '<tr>' + cells(x).map((c) => k ? `<td>${c}</td>` : `<th>${c}</th>`).join('') + '</tr>').join('') + '</table>'); continue;
+    }
+    if (/^>\s?/.test(l)) { const b = []; while (i < L.length && /^>\s?/.test(L[i])) b.push(L[i++].replace(/^>\s?/, '')); out.push(`<blockquote>${inline(b.join(' '))}</blockquote>`); continue; }
+    if (li.test(l)) {
+      const ord = /^\s*\d/.test(l), it = [];
+      while (i < L.length && li.test(L[i])) { let x = L[i++].replace(li, ''); while (i < L.length && /^\s{2,}\S/.test(L[i]) && !li.test(L[i])) x += ' ' + L[i++].trim(); it.push(x); }
+      const pair = it.map((x) => /^\*\*(.+?)\*\*\s*(?:[-–—:]\s*)?(.*)$/.exec(x)), all = !ord && pair.every(Boolean);
+      const cls = all && /^timeline/i.test(h) ? 'time' : all && /^words to know/i.test(h) ? 'words' : '';
+      if (cls) out.push(`<ul class="${cls}">` + pair.map((p) => `<li><strong>${inline(p[1].replace(/:$/, ''))}</strong><span>${inline(p[2])}</span></li>`).join('') + '</ul>');
+      else out.push((ord ? '<ol>' : '<ul>') + it.map((x) => `<li>${inline(x)}</li>`).join('') + (ord ? '</ol>' : '</ul>'));
       continue;
     }
-    if (/^>\s?/.test(l)) {
-      const buf = [];
-      while (i < lines.length && /^>\s?/.test(lines[i])) buf.push(lines[i++].replace(/^>\s?/, ''));
-      out.push(`<blockquote>${inline(buf.join(' '))}</blockquote>`); continue;
-    }
-    if (/^\s*([-*]|\d+\.) /.test(l)) {
-      const ordered = /^\s*\d+\. /.test(l);
-      const items = [];
-      while (i < lines.length && /^\s*([-*]|\d+\.) /.test(lines[i])) {
-        let item = lines[i++].replace(/^\s*([-*]|\d+\.) /, '');
-        while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s*([-*]|\d+\.) /.test(lines[i])) item += ' ' + lines[i++].trim();
-        item = item.replace(/^\[ \] /, '☐ ').replace(/^\[x\] /i, '☑ ');
-        items.push(`<li>${inline(item)}</li>`);
-      }
-      out.push(ordered ? `<ol>${items.join('')}</ol>` : `<ul>${items.join('')}</ul>`); continue;
-    }
     if (!l.trim()) { i++; continue; }
-    const buf = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{1,4} |```|\||>|\s*([-*]|\d+\.) |---+\s*$)/.test(lines[i])) buf.push(lines[i++]);
-    out.push(`<p>${inline(buf.join(' '))}</p>`);
+    const b = [L[i++]]; while (i < L.length && L[i].trim() && !/^(#{1,4} |```|\||>|---+\s*$)/.test(L[i]) && !li.test(L[i])) b.push(L[i++]);
+    out.push(`<p>${inline(b.join(' '))}</p>`);
   }
   return out.join('\n');
 }
-function highlight(html, q) {
-  if (!q || q.length < 2) return html;
-  const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
-  return html.replace(/>([^<]+)</g, (m, txt) => '>' + txt.replace(re, '<mark>$1</mark>') + '<');
-}
+const markWord = (html, q) => !q || q.length < 2 ? html : html.replace(/>([^<]+)</g, (m, t) => '>' + t.replace(new RegExp('(' + rx(esc(q)) + ')', 'gi'), '<mark>$1</mark>') + '<');
 
-/* ---------- sidebar ---------- */
-function libStats() {
-  const by = new Map((V.progress.areas || []).map((a) => [a.area, a]));
-  return LIBS.map(([name, idx]) => ({name, idx, a: by.get(name)})).filter((x) => x.a);
-}
-function buildLibs() {
-  $('#libs').innerHTML = libStats().map(({name, idx, a}) => {
-    const p = a.total ? (100 * a.researched / a.total) : 0;
-    return `<a class="lib" href="#${esc(idx)}" data-go="${esc(idx)}" aria-label="${esc(name)}: ${fmt(a.researched)} of ${fmt(a.total)} researched"><b>${esc(name)}</b><span>${fmt(a.researched)} / ${fmt(a.total)}</span><i style="--p:${p.toFixed(2)}%"></i></a>`;
+/* ---------- drawer ---------- */
+function count(k) { const a = byLib.get(k).filter((n) => !isIndex(n)); return {all: a.length, done: a.filter((n) => !isStub(n)).length}; }
+function newest(k, c) { return byLib.get(k).filter((n) => n.st === 'researched' && !isIndex(n) && oneLine(n)).sort((a, b) => (b.u || '').localeCompare(a.u || '')).slice(0, c); }
+function drawer() {
+  const folders = LIBS.filter((l) => l.k !== 'you').map((l) => {
+    const c = count(l.k), nw = newest(l.k, 3);
+    return `<a class="folder" style="${vars(l)};--x:${l.x}" href="#lib-${l.k}" data-go="lib-${l.k}" aria-label="${esc(l.n)}, ${fmt(c.done)} of ${fmt(c.all)} pages researched"><span class="tab">${esc(l.n)}</span><span class="fbody"><span class="fline"><span class="num"><b>${fmt(c.done)}</b> of ${fmt(c.all)} researched</span><span class="last">${nw[0] ? 'Newest: ' + esc(nw[0].t) : ''}</span><span class="bar"><i style="--p:${100 * c.done / c.all}%"></i></span></span><span class="peek" aria-hidden="true"><span>${nw.map((n) => `<span class="slip"><strong>${esc(n.t)}</strong><em>${esc(plain(oneLine(n)))}</em></span>`).join('')}</span></span></span></a>`;
   }).join('');
+  const recent = store.get('recent', []).map((s) => notes.get(s)).filter(Boolean).slice(0, 6);
+  const pins = store.get('pins', []).map((s) => notes.get(s)).filter(Boolean);
+  const mine = byLib.get('you').filter((n) => /^0[1-4]-/.test(n.p));
+  const ul = (a) => `<ul class="list">${a.map((n) => `<li>${link(n)}</li>`).join('')}</ul>`;
+  const start = recent.length ? recent : LIBS.slice(0, 6).map((l) => newest(l.k, 1)[0]).filter(Boolean);
+  $('#drawer').innerHTML = folders + `<div class="front"><span class="tab">Your desk</span><div class="fcard"><section><h2>${recent.length ? 'Carry on reading' : 'Good places to start'}</h2>${ul(start)}</section><section>${pins.length ? `<h2>Pinned</h2>${ul(pins)}<br>` : ''}<h2>About you</h2>${ul(mine)}<button class="more" data-go="lib-you">All your notes</button></section><section><h2>Just learned</h2><div class="learn">${(V.progress.log || []).slice(0, 4).map((e) => { const l = logLib(e); return `<div><small><span class="dot" style="${vars(l)}"></span>${esc(l.k === 'you' ? nice(e.area) : l.n)}, ${esc(day(e.date))}</small><p>${esc(cap(plain(e.learned)))}</p></div>`; }).join('')}</div><button class="more" data-go="progress">Everything learned</button></section></div></div>`;
 }
-function buildTree() {
-  const root = {d: {}, f: []};
-  for (const n of notes.values()) {
-    if (!st.stubs && isStub(n)) continue;
-    let node = root;
-    if (n.p !== '.') for (const part of n.p.split('/')) node = node.d[part] ||= {d: {}, f: []};
-    node.f.push(n);
-  }
-  const count = (node) => node.f.length + Object.values(node.d).reduce((a, c) => a + count(c), 0);
-  const tree = $('#tree');
-  tree.replaceChildren();
-  const fill = (el, node) => {
-    for (const name of Object.keys(node.d).sort()) {
-      const det = document.createElement('details');
-      const sum = document.createElement('summary');
-      sum.textContent = nice(name);
-      const c = document.createElement('span'); c.textContent = fmt(count(node.d[name])); sum.appendChild(c);
-      det.appendChild(sum);
-      let done = false;
-      det.addEventListener('toggle', () => { if (det.open && !done) { done = true; fill(det, node.d[name]); markCur(); } });
-      el.appendChild(det);
-    }
-    node.f.sort((a, b) => (b.s.startsWith('00-') - a.s.startsWith('00-')) || a.t.localeCompare(b.t));
-    for (const n of node.f) {
-      const a = document.createElement('a');
-      a.href = '#' + n.s; a.dataset.go = n.s; a.textContent = n.t;
-      if (isStub(n)) { a.className = 'stub'; a.title = 'Not researched yet'; }
-      el.appendChild(a);
-    }
-  };
-  fill(tree, root);
-  markCur();
+const logLib = (e) => LIB[LOGAREA[e.area] || e.area] || LIB.you;
+
+/* ---------- library ---------- */
+function tabs(k) {
+  document.querySelectorAll('.tabs').forEach((el) => { el.innerHTML = LIBS.map((l) => `<a class="tab" style="${vars(l)}" href="#lib-${l.k}" data-go="lib-${l.k}" ${l.k === k ? 'aria-current="page"' : ''}>${esc(l.n)}</a>`).join(''); const c = el.querySelector('[aria-current]'); if (c && el.clientWidth) el.scrollLeft = c.offsetLeft - (el.clientWidth - c.offsetWidth) / 2; });
 }
-function markCur() {
-  for (const a of document.querySelectorAll('.tree a')) { const on = a.dataset.go === st.cur; a.classList.toggle('cur', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+function library() {
+  const l = LIB[st.lib], c = count(l.k), pages = byLib.get(l.k).filter((n) => !isIndex(n));
+  $('#v-lib').style.cssText = vars(l);
+  tabs(l.k);
+  $('#lband').innerHTML = `<h1>${esc(l.n)}</h1><div class="bmeta"><span class="num"><b>${fmt(c.done)}</b> of ${fmt(c.all)} pages written</span><span class="bar"><i style="--p:${100 * c.done / c.all}%"></i></span></div><div class="act" style="margin-left:auto"><button class="btn" data-act="random">Open a random page</button></div>`;
+  const secs = new Map();
+  for (const n of pages) { const s = secs.get(n.section) || [0, 0]; s[1]++; if (!isStub(n)) s[0]++; secs.set(n.section, s); }
+  if (st.sec && !secs.has(st.sec)) st.sec = '';
+  const names = [...secs.keys()]; if (l.k !== 'you') names.sort((a, b) => a.localeCompare(b));
+  const row = (s, a, b) => `<button data-sec="${esc(s)}" ${s === st.sec ? 'aria-current="true"' : ''}>${esc(s || 'All sections')}<span class="num">${a === b ? fmt(b) : `${fmt(a)} of ${fmt(b)}`}</span></button>`;
+  $('#secs').innerHTML = row('', c.done, c.all) + names.map((s) => row(s, ...secs.get(s))).join('');
+  $('#secsel').innerHTML = ['', ...names].map((s) => `<option value="${esc(s)}" ${s === st.sec ? 'selected' : ''}>${esc(s || 'All sections')}</option>`).join('');
+  rows();
+}
+function rows() {
+  const q = $('#flt').value.trim().toLowerCase(), l = LIB[st.lib];
+  document.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === st.f)));
+  const key = {t: (n) => n.t.toLowerCase(), section: (n) => n.section, st: (n) => isStub(n) ? 1 : 0, u: (n) => n.u || ''}[st.sort];
+  const a = byLib.get(st.lib).filter((n) => !isIndex(n) && (!st.sec || n.section === st.sec) && (st.f === 'all' || isStub(n) === (st.f === 'todo')) && (!q || n.t.toLowerCase().includes(q)));
+  a.sort((x, y) => { const p = key(x), r = key(y); return (p < r ? -1 : p > r ? 1 : 0) * st.dir || x.t.localeCompare(y.t); });
+  if (!a.length) { $('#rows').innerHTML = `<div class="none"><p>${q ? `No page here matches “${esc(q)}”.` : st.f === 'todo' ? 'Every page here is researched.' : 'Nothing here is researched yet.'}</p><button class="more" id="clr">Show every page in ${esc(l.n)}</button></div>`; $('#prev').innerHTML = ''; return; }
+  const th = (k, t, c) => `<th class="${c}" ${st.sort === k ? `aria-sort="${st.dir > 0 ? 'ascending' : 'descending'}"` : ''}><button data-sort="${k}">${t}<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 2 9 8H1z" fill="currentColor"/></svg></button></th>`;
+  $('#rows').innerHTML = `<table class="pages"><thead><tr>${th('t', plural(a.length, 'page'), 'c1')}${th('section', 'Section', 'c2')}${th('st', 'Status', 'c3')}${th('u', 'Updated', 'c4')}</tr></thead><tbody>${a.map((n) => `<tr class="${isStub(n) ? 'todo' : ''}" data-row="${esc(n.id)}"><td><a href="#${esc(n.id)}" data-go="${esc(n.id)}">${esc(n.t)}</a></td><td>${esc(n.section)}</td><td><span class="stat">${isStub(n) ? TODO + 'Not yet' : DONE + (n.st === 'researched' ? 'Researched' : 'Written')}</span></td><td class="num">${esc(day(n.u))}</td></tr>`).join('')}</tbody></table>`;
+  preview(a[0]);
+}
+function preview(n) {
+  if (!n || preview.id === n.id && $('#prev').innerHTML) return; preview.id = n.id;
+  document.querySelectorAll('.pages tr.on').forEach((r) => r.classList.remove('on'));
+  document.querySelector(`.pages tr[data-row="${CSS.escape(n.id)}"]`)?.classList.add('on');
+  const one = oneLine(n), heads = [...(n.b || '').matchAll(/^## (.+)$/gm)].map((m) => m[1]).filter((h) => !/^(links|sources)$/i.test(h));
+  $('#prev').innerHTML = `<h2>${esc(n.t)}</h2>` + (isStub(n) ? `<p>This page is waiting to be researched.</p><button class="btn" data-act="ask" data-id="${esc(n.id)}">Copy research request</button>` : `<p>${one ? inline(one) : esc(plain((n.b || '').replace(/^# .*$/m, '')).slice(0, 260))}</p>${heads.length ? `<p class="hint">Inside: ${esc(heads.map(plain).join(', '))}</p>` : ''}<p class="hint">Linked from ${plural((back.get(n.id) || new Set()).size, 'note')}</p>`);
 }
 
 /* ---------- note ---------- */
-function requestText(n) { return `Research the topic "${n.t}" for my second brain and fill its page.`; }
-function showNote(slug) {
-  const n = notes.get(slug) || notes.get('Home');
-  if (!n) return;
-  st.cur = n.s; store.set('cur', n.s);
-  const chips = [];
-  if (isStub(n)) chips.push('<span class="chip todo">Not researched yet</span>');
-  else if (n.st === 'researched') chips.push('<span class="chip ok">Researched</span>');
-  if (n.u) chips.push(`<span class="chip">Updated ${esc(n.u)}</span>`);
-  if (Array.isArray(n.tg)) n.tg.slice(0, 4).forEach((t) => chips.push(`<span class="chip">#${esc(t)}</span>`));
-  const parts = n.p === '.' ? [] : n.p.split('/');
-  const crumb = `<nav class="crumb" aria-label="Folder"><span><a href="#Home" data-go="Home">Brain</a></span>${parts.map((p) => `<span>${esc(nice(p))}</span>`).join('')}</nav>`;
-  const bl = [...(back.get(n.s) || [])].map((s) => notes.get(s)).filter(Boolean).sort((a, b) => isStub(a) - isStub(b));
-  const outl = (n.l || []).filter((s) => notes.has(s) && s !== n.s).map((s) => notes.get(s));
-  const list = (arr, empty) => arr.length ? arr.slice(0, 50).map((x) => `<a href="#${esc(x.s)}" data-go="${esc(x.s)}">${esc(x.t)}</a>`).join('') + (arr.length > 50 ? `<p>and ${fmt(arr.length - 50)} more</p>` : '') : `<p>${empty}</p>`;
-  let body = md(bodyOf(n));
-  if (isStub(n)) body = body.replace(/(<\/h1>)/, `$1<div class="stubnote"><b>This page is waiting to be researched.</b> Copy the request and send it to Claude, or switch the research agents back on to fill it for you.</div>`);
-  body = highlight(body, lastQuery);
-  $('#note').innerHTML = `<article>${crumb}<div class="cardnote"><div class="chips">${chips.join('')}</div><div class="md">${body}</div></div></article>
-  <aside class="aside" aria-label="Note tools and links"><div class="btns">${isStub(n) ? '<button class="btn pri" id="copyreq">Copy research request</button>' : ''}<button class="btn" id="copymd">Copy note text</button><button class="btn" id="rand">Open a random note</button></div>
-  <div class="box"><h3>Linked from ${fmt(bl.length)} notes</h3>${list(bl, 'No notes link here yet.')}</div>
-  <div class="box"><h3>Links to ${fmt(outl.length)} notes</h3>${list(outl, 'This note has no links yet.')}</div></aside>`;
-  $('#copymd').onclick = () => copy(bodyOf(n), 'Note text copied');
-  $('#rand').onclick = () => { const pool = [...notes.values()].filter((x) => !isStub(x)); const r = pool[Math.floor(Math.random() * pool.length)]; if (r) { lastQuery = ''; open(r.s); } };
-  const cr = $('#copyreq'); if (cr) cr.onclick = () => copy(requestText(n), 'Request copied. Paste it to Claude.');
-  $('#v-notes').scrollTop = 0;
-  markCur();
-  if (st.view === 'notes' && location.hash !== '#' + n.s) history.replaceState(null, '', '#' + n.s);
+function note(id) {
+  const n = notes.get(id); if (!n) return go('drawer');
+  const l = libOf(n), sib = byLib.get(n.lib).filter((x) => !isIndex(x) && x.section === n.section).sort((a, b) => isStub(a) - isStub(b) || a.t.localeCompare(b.t));
+  st.cur = n.id; $('#v-note').style.cssText = vars(l); tabs(l.k);
+  if (!isStub(n)) store.set('recent', [n.id, ...store.get('recent', []).filter((s) => s !== n.id)].slice(0, 12));
+  const pinned = store.get('pins', []).includes(n.id);
+  $('#nband').innerHTML = `<nav class="crumbs" aria-label="Where this page is"><button data-go="lib-${l.k}" data-sec="">${esc(l.n)}</button><span aria-hidden="true">/</span><button data-go="lib-${l.k}" data-sec="${esc(n.section)}">${esc(n.section)}</button>${n.u ? `<span>Updated ${esc(day(n.u))}</span>` : ''}</nav><div class="act"><button class="btn" data-act="pin" aria-pressed="${pinned}">${pinned ? 'Pinned' : 'Pin'}</button>${isStub(n) ? '' : '<button class="btn" data-act="copy">Copy text</button>'}<button class="btn" data-act="random">Random page</button></div>`;
+  let html, body = n.b || '';
+  if (isStub(n)) {
+    const near = sib.filter((x) => !isStub(x)).slice(0, 6);
+    html = `<h1>${esc(n.t)}</h1><div class="todo-box"><h2>Not researched yet</h2><p>Copy the request, paste it to Claude, and this page gets written: how it started, a timeline, where it is now and words to know.</p><button class="btn solid" data-act="ask" data-id="${esc(n.id)}">Copy research request</button></div>${near.length ? `<h2>Ready to read in ${esc(n.section)}</h2><ul class="list">${near.map((x) => `<li>${link(x)}</li>`).join('')}</ul>` : ''}`;
+  } else {
+    const one = oneLine(n);
+    if (one) body = body.replace(/^\*\*In one line:?\*\*:?.*$/m, '').replace(/^Part of \[\[.*$/m, '');
+    html = md(body); if (!/<h1/.test(html)) html = `<h1>${esc(n.t)}</h1>` + html;
+    if (one) html = html.replace('</h1>', () => `</h1><p class="lead">${inline(one)}</p>`);
+    html = markWord(html, hitWord);
+  }
+  const i = sib.indexOf(n), p = sib[i - 1], x = sib[i + 1];
+  if (p || x) html += `<nav class="pn" aria-label="Next and previous page">${p ? link(p, `<small>Previous</small>${esc(p.t)}`) : ''}${x ? link(x, `<small>Next</small>${esc(x.t)}`) : ''}</nav>`;
+  $('#art').innerHTML = html;
+  $('#sibs').innerHTML = `<h2>${esc(n.section)}</h2>` + sib.filter((s) => !isStub(s) || s === n).map((s) => `<a href="#${esc(s.id)}" data-go="${esc(s.id)}" ${s === n ? 'aria-current="page"' : ''}>${esc(s.t)}</a>`).join('');
+  const heads = [...document.querySelectorAll('#art h2[id]')];
+  const inn = [...(back.get(n.id) || [])].map((s) => notes.get(s)).filter((y) => y && !isIndex(y)).sort((a, b) => a.t.localeCompare(b.t));
+  const outl = [...new Set((n.l || []).map((s) => notes.get(s)).filter((y) => y && y !== n && !isIndex(y)))];
+  const sec = (t, a, none) => `<section><h2>${t}</h2>${a.length ? a.slice(0, 10).map((y) => link(y, esc(y.t))).join('') + (a.length > 10 ? `<button class="more" data-act="more">Show ${a.length - 10} more</button><div hidden>${a.slice(10).map((y) => link(y, esc(y.t))).join('')}</div>` : '') : `<p>${none}</p>`}</section>`;
+  $('#out').innerHTML = (heads.length > 1 ? `<section class="toc"><h2>On this page</h2>${heads.map((h) => `<a href="#${h.id}" data-h="${h.id}">${esc(h.textContent)}</a>`).join('')}</section>` : '') + sec('Links to', outl, 'No links to other pages.') + sec('Linked from', inn, 'No other pages link here yet.');
+  $('#paper').scrollTop = 0; $('#read').scrollTop = 0; spy();
+  const cur = $('#sibs [aria-current]'); if (cur) $('#sibs').scrollTop = cur.offsetTop - $('#sibs').offsetTop - 160;
   document.title = n.t + ' · Second brain';
 }
-function copy(text, msg) {
-  try { navigator.clipboard.writeText(text).then(() => toast(msg), () => toast('Copying is blocked here. Select the text and copy it yourself.')); } catch (e) { toast('Copying is blocked here. Select the text and copy it yourself.'); }
-}
-function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 2200); }
-
-/* ---------- search ---------- */
-let hi = 0;
-function search(q) {
-  const res = $('#res');
-  const raw = q.trim(); q = raw.toLowerCase();
-  if (!q) { res.hidden = true; $('#q').setAttribute('aria-expanded', 'false'); return; }
-  const scored = [];
-  for (const n of notes.values()) {
-    const t = n.t.toLowerCase();
-    let s = t === q ? 100 : t.startsWith(q) ? 60 : t.includes(q) ? 40 : 0;
-    if (!s && n.b && n.b.toLowerCase().includes(q)) s = 10;
-    if (s) scored.push([s + (isStub(n) ? 0 : 5), n]);
-  }
-  scored.sort((a, b) => b[0] - a[0] || a[1].t.localeCompare(b[1].t));
-  const hits = scored.slice(0, 30).map((x) => x[1]); hi = 0;
-  const re = new RegExp('(' + esc(raw).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
-  res.innerHTML = hits.length
-    ? hits.map((n, k) => `<button role="option" data-go="${esc(n.s)}" data-q="1" class="${k === 0 ? 'on' : ''}" aria-selected="${k === 0}">${esc(n.t).replace(re, '<mark>$1</mark>')}<small>${esc(n.p === '.' ? 'Brain' : nice(n.p.split('/').pop()))}${isStub(n) ? ' · not researched yet' : ''}</small></button>`).join('')
-    : `<button disabled>No notes match “${esc(raw)}”. Try a shorter word.</button>`;
-  res.hidden = false; $('#q').setAttribute('aria-expanded', 'true');
-}
+function spy() { const top = $('#paper').getBoundingClientRect().top + 90; let h = null; for (const e of document.querySelectorAll('#art h2[id]')) if (e.getBoundingClientRect().top <= top) h = e.id; document.querySelectorAll('.toc a').forEach((a) => a.classList.toggle('here', a.dataset.h === h)); }
 
 /* ---------- graph ---------- */
-let sim = null, gNodes = [], gLinks = [], tf = d3.zoomIdentity, hover = null, gAll = null;
-function graph() {
-  const cv = $('#cv'), wrap = $('#gwrap');
-  const W = wrap.clientWidth, H = wrap.clientHeight, dpr = window.devicePixelRatio || 1;
-  cv.width = W * dpr; cv.height = H * dpr;
-  const ctx = cv.getContext('2d');
-  const wantAll = st.stubs;
-  if (!sim || gAll !== wantAll) {
-    gAll = wantAll;
-    const keep = [...notes.values()].filter((n) => wantAll || !isStub(n));
-    const ids = new Set(keep.map((n) => n.s));
-    gNodes = keep.map((n) => ({id: n.s, t: n.t, g: group(n), stub: isStub(n), deg: 0}));
-    const byId = new Map(gNodes.map((d) => [d.id, d]));
-    gLinks = [];
-    for (const n of keep) for (const l of n.l || []) if (ids.has(l) && l !== n.s) { gLinks.push({source: n.s, target: l}); byId.get(n.s).deg++; byId.get(l).deg++; }
-    if (sim) sim.stop();
-    sim = d3.forceSimulation(gNodes)
-      .force('link', d3.forceLink(gLinks).id((d) => d.id).distance(wantAll ? 16 : 42).strength(0.4))
-      .force('charge', d3.forceManyBody().strength(wantAll ? -7 : -48))
-      .force('x', d3.forceX(0).strength(0.05)).force('y', d3.forceY(0).strength(0.05))
-      .alphaDecay(wantAll ? 0.05 : 0.025);
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { sim.stop(); for (let k = 0; k < 220; k++) sim.tick(); }
-    tf = d3.zoomIdentity.translate(W / 2, H / 2).scale(wantAll ? 0.45 : 0.9);
-    d3.select(cv).call(zoom.transform, tf);
-    $('#ginfo').textContent = `${fmt(gNodes.length)} notes and ${fmt(gLinks.length)} links.${wantAll ? '' : ' Tick “Show pages not researched yet” in the sidebar to see every topic.'} Point at a dot to see its name, click to open it.`;
+let sim, G = [], E = [], tf, hover = null, near = null, zoom, built, drawG = () => {}, d3p;
+const needD3 = () => d3p ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'lib/d3.min.js'; s.onload = ok; s.onerror = () => { d3p = null; no(); }; document.head.append(s); });
+const paint = (name) => { const e = document.createElement('i'); e.style.color = `var(${name})`; document.body.append(e); const c = getComputedStyle(e).color; e.remove(); return c; };
+async function graph() {
+  if (!window.d3) { $('#gsay').textContent = 'Drawing the graph…'; try { await needD3(); } catch (e) { $('#gsay').textContent = 'The graph could not load. Reload the page to try again.'; return; } }
+  if (st.view !== 'graph') return;
+  const cv = $('#cv'), W = $('#v-graph').clientWidth, H = $('#v-graph').clientHeight, r = devicePixelRatio || 1;
+  cv.width = W * r; cv.height = H * r; const c = cv.getContext('2d');
+  $('#key').innerHTML = LIBS.map((l) => `<button data-off="${l.k}" aria-pressed="${!st.off.includes(l.k)}"><span class="dot" style="${vars(l)}"></span>${esc(l.k === 'you' ? 'You and the rest' : l.n)}</button>`).join('') + `<label><input type="checkbox" id="stubs" ${st.stubs ? 'checked' : ''}>Show pages not researched yet</label>`;
+  const want = st.stubs + '|' + st.off.join();
+  if (!zoom) { zoom = d3.zoom().scaleExtent([.08, 8]).on('zoom', (e) => { tf = e.transform; drawG(); }); d3.select(cv).call(zoom).on('dblclick.zoom', null); tf = d3.zoomIdentity; }
+  if (built !== want) {
+    built = want; sim?.stop(); hover = near = null;
+    const keep = [...notes.values()].filter((n) => (st.stubs || !isStub(n)) && !st.off.includes(n.lib)), old = new Map(G.map((d) => [d.id, d]));
+    G = keep.map((n) => { const o = old.get(n.id); return {id: n.id, t: n.t, m: libOf(n).m, stub: isStub(n), deg: 0, nb: new Set(), ...(o ? {x: o.x, y: o.y} : {})}; });
+    const by = new Map(G.map((d) => [d.id, d])); E = [];
+    for (const n of keep) for (const s of new Set(n.l || [])) { const a = by.get(n.id), b = by.get(notes.get(s)?.id); if (b && a !== b) { E.push({source: a, target: b}); a.deg++; b.deg++; a.nb.add(b); b.nb.add(a); } }
+    sim = d3.forceSimulation(G).force('l', d3.forceLink(E).distance(st.stubs ? 18 : 44).strength(.35)).force('c', d3.forceManyBody().strength(st.stubs ? -9 : -55).distanceMax(700)).force('x', d3.forceX().strength(.05)).force('y', d3.forceY().strength(.06)).alphaDecay(.04).stop();
+    sim.tick(st.stubs ? 40 : 120); fit(W, H);
+    if (matchMedia('(prefers-reduced-motion:reduce)').matches) sim.tick(120); else sim.on('tick', () => drawG()).restart();
+    $('#gsay').textContent = `${plural(G.length, 'note')}, ${plural(E.length, 'link')}. Point at a dot to see its name, click to open it.`;
   }
-  const css = getComputedStyle(document.documentElement);
-  const line = css.getPropertyValue('--line').trim() || '#c9d6e8';
-  const ink = css.getPropertyValue('--ink').trim() || '#1b2a4a';
-  const card = css.getPropertyValue('--card').trim() || '#fff';
-  const short = (s) => s.length > 16 ? s.slice(0, 15).trimEnd() + '…' : s;
-  const draw = () => {
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, W, H);
-    ctx.translate(tf.x, tf.y); ctx.scale(tf.k, tf.k);
-    ctx.strokeStyle = line; ctx.lineWidth = 0.7 / tf.k; ctx.globalAlpha = 0.8;
-    ctx.beginPath();
-    for (const l of gLinks) { ctx.moveTo(l.source.x, l.source.y); ctx.lineTo(l.target.x, l.target.y); }
-    ctx.stroke(); ctx.globalAlpha = 1;
-    for (const d of gNodes) {
-      const r = (d.stub ? 1.6 : 3.2) + Math.sqrt(d.deg) * (d.stub ? 0.3 : 0.9);
-      ctx.beginPath(); ctx.arc(d.x, d.y, r, 0, 6.283);
-      ctx.fillStyle = COLORS[d.g]; ctx.globalAlpha = d.stub ? 0.4 : 1; ctx.fill();
-      if (d.id === st.cur || d === hover) { ctx.globalAlpha = 1; ctx.lineWidth = 2.2 / tf.k; ctx.strokeStyle = ink; ctx.stroke(); }
-    }
-    // Names show only on hover (in the tooltip). The open note keeps a short label.
-    ctx.globalAlpha = 1; ctx.font = `700 ${12 / tf.k}px "Atkinson Hyperlegible", sans-serif`; ctx.lineWidth = 3 / tf.k; ctx.strokeStyle = card; ctx.fillStyle = ink; ctx.lineJoin = 'round';
-    for (const d of gNodes) if (d.id === st.cur && d !== hover) { const x = d.x + 7 / tf.k, y = d.y + 4 / tf.k, s = short(d.t); ctx.strokeText(s, x, y); ctx.fillText(s, x, y); }
+  const ink = paint('--ink'), soft = paint('--soft'), ground = paint('--ground');
+  drawG = () => {
+    c.setTransform(r, 0, 0, r, 0, 0); c.clearRect(0, 0, W, H); c.translate(tf.x, tf.y); c.scale(tf.k, tf.k);
+    const lines = (f, a, w, col) => { c.beginPath(); for (const e of E) if (f(e)) { c.moveTo(e.source.x, e.source.y); c.lineTo(e.target.x, e.target.y); } c.globalAlpha = a; c.lineWidth = w / tf.k; c.strokeStyle = col; c.stroke(); };
+    lines(() => true, hover ? .07 : st.stubs ? .12 : .2, .8, soft);
+    if (hover) lines((e) => e.source === hover || e.target === hover, .85, 1.4, ink);
+    for (const d of G) { const R = (d.stub ? 2 : 3.6) + Math.min(16, Math.sqrt(d.deg) * (d.stub ? .3 : .85)); d.r = R; c.beginPath(); c.arc(d.x, d.y, R, 0, 7); c.globalAlpha = hover && d !== hover && !hover.nb.has(d) ? .18 : d.stub ? .5 : 1; c.fillStyle = d.m; c.fill(); if (d === hover || d.id === st.cur) { c.globalAlpha = 1; c.lineWidth = 2.5 / tf.k; c.strokeStyle = ink; c.stroke(); } }
+    /* names show only on hover, in the tooltip; the open note keeps a short label */
+    const d = G.find((g) => g.id === st.cur); c.globalAlpha = 1;
+    if (d && d !== hover) { const s = d.t.length > 16 ? d.t.slice(0, 15).trimEnd() + '…' : d.t; c.font = `700 ${14 / tf.k}px "Familjen Grotesk",sans-serif`; c.lineJoin = 'round'; c.lineWidth = 4 / tf.k; c.strokeStyle = ground; c.fillStyle = ink; const x = d.x + d.r + 6 / tf.k, y = d.y + 5 / tf.k; c.strokeText(s, x, y); c.fillText(s, x, y); }
   };
-  graph.draw = draw;
-  sim.on('tick', draw);
-  draw();
+  drawG();
 }
-const zoom = d3.zoom().scaleExtent([0.1, 8]).on('zoom', (e) => { tf = e.transform; if (graph.draw) graph.draw(); });
-function nodeAt(ev) {
-  const r = $('#cv').getBoundingClientRect();
-  const [x, y] = tf.invert([ev.clientX - r.left, ev.clientY - r.top]);
-  return sim ? sim.find(x, y, 14 / tf.k) : null;
+function fit(W, H) {
+  if (!G.length) return; const q = (k, p) => { const a = G.map((d) => d[k]).sort((x, y) => x - y); return a[Math.floor((a.length - 1) * p)]; };
+  const x0 = q('x', .01), x1 = q('x', .99), y0 = q('y', .01), y1 = q('y', .99), left = W > 700 ? 230 : 0, k = Math.min((W - left - 60) / (x1 - x0 + 40), (H - 90) / (y1 - y0 + 40), 2.5);
+  d3.select($('#cv')).call(zoom.transform, d3.zoomIdentity.translate(left + (W - left) / 2, H / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
 }
+const at = (e) => { if (!sim) return null; const b = $('#cv').getBoundingClientRect(), [x, y] = tf.invert([e.clientX - b.left, e.clientY - b.top]); return sim.find(x, y, 16 / tf.k) || null; };
 
 /* ---------- progress ---------- */
-function progress() {
-  const p = V.progress, t = p.totals;
-  const pct = t.topics ? (100 * t.researched / t.topics) : 0;
-  $('#p-lead').textContent = `${fmt(t.researched)} of ${fmt(t.topics)} topics have a full page. The rest are starter pages, ready for the research agents when you switch them back on.`;
-  $('#p-bar').style.width = pct.toFixed(2) + '%';
-  $('#p-pct').textContent = (pct < 10 ? pct.toFixed(1) : Math.round(pct)) + '% researched';
-  $('#p-facts').innerHTML = `<span><strong>${fmt(t.words)}</strong> words learned</span><span><strong>${fmt(t.log_entries)}</strong> things logged</span><span><strong>${fmt(t.personal_notes)}</strong> notes about you</span><span>Counted ${esc(p.updated)}</span>`;
-  $('#p-areas').innerHTML = libStats().map(({name, idx, a}) => { const q = a.total ? 100 * a.researched / a.total : 0; return `<a class="ar" href="#${esc(idx)}" data-go="${esc(idx)}"><span>${esc(name)}</span><div class="tr" aria-hidden="true"><i style="width:${q.toFixed(2)}%"></i></div><em>${fmt(a.researched)} of ${fmt(a.total)}</em></a>`; }).join('');
-  const next = [];
-  for (const g of ['world', 'trading', 'medicine', 'health', 'games', 'history']) {
-    const n = [...notes.values()].find((x) => isStub(x) && group(x) === g);
-    if (n) next.push(n);
-  }
-  $('#p-next').innerHTML = next.length ? next.map((n) => `<a href="#${esc(n.s)}" data-go="${esc(n.s)}"><span>${esc(n.t)}</span><small>${esc(nice(n.p.split('/')[1] || ''))}</small></a>`).join('') : '<p>Everything is researched.</p>';
-  $('#p-log').innerHTML = (p.log || []).slice(0, 25).map((e) => `<div><span>${esc(e.date)}</span><span>${esc(e.area)}</span>${esc(e.learned)}</div>`).join('') || '<p>Nothing logged yet.</p>';
+function progress(all) {
+  const p = V.progress, t = p.totals, pct = 100 * t.researched / t.topics, days = (p.log_per_day || []).slice(-14), mx = Math.max(1, ...days.map((d) => d.entries)), log = p.log || [];
+  const next = LIBS.filter((l) => l.k !== 'you').map((l) => byLib.get(l.k).find((n) => isStub(n))).filter(Boolean);
+  $('#prog').innerHTML = `<h1>${fmt(t.researched)} pages written, ${fmt(t.topics - t.researched)} to go</h1><p>${pct < 10 ? pct.toFixed(1) : Math.round(pct)}% of your topics have a full page. Together they hold ${fmt(t.words)} words. Counted on ${esc(day(p.updated))}.</p>
+  <div class="pbox">${LIBS.filter((l) => l.k !== 'you').map((l) => { const c = count(l.k); return `<a class="lr" style="${vars(l)}" href="#lib-${l.k}" data-go="lib-${l.k}"><b>${esc(l.n)}</b><span class="track" aria-hidden="true"><i style="--p:${100 * c.done / c.all}%"></i></span><span class="num"><strong>${Math.round(100 * c.done / c.all)}%</strong>, ${fmt(c.done)} of ${fmt(c.all)}</span></a>`; }).join('')}</div>
+  <div class="two"><section><h2>Things learned each day</h2><div class="cols">${days.map((d) => `<div title="${esc(day(d.date))}: ${plural(d.entries, 'entry').replace('entrys', 'entries')}">${d.entries}<i style="--h:${82 * d.entries / mx}%"></i></div>`).join('')}</div><div class="days">${days.map((d) => `<span>${esc(day(d.date))}</span>`).join('')}</div></section><section><h2>Next pages to research</h2><ul class="list">${next.map((n) => `<li>${link(n)}</li>`).join('')}</ul></section></div>
+  <h2>Everything learned</h2><ul class="log">${(all ? log : log.slice(0, 15)).map((e) => { const l = logLib(e); return `<li><span class="num">${esc(day(e.date))}</span><span><i class="dot" style="${vars(l)}"></i>${esc(l.k === 'you' ? nice(e.area) : l.n)}</span><div>${esc(cap(plain(e.learned)))}</div></li>`; }).join('')}</ul>${!all && log.length > 15 ? `<button class="more" data-act="alllog">Show ${log.length - 15} more</button>` : ''}`;
 }
 
-/* ---------- views ---------- */
-function setView(v, push) {
-  st.view = v;
-  for (const k of VIEWS) { $('#v-' + k).hidden = k !== v; $('#t-' + k).setAttribute('aria-selected', String(k === v)); }
-  if (v === 'graph') requestAnimationFrame(graph);
-  if (v === 'progress') progress();
-  if (v === 'notes') showNote(st.cur);
-  if (push !== false) history.replaceState(null, '', '#' + (v === 'notes' ? st.cur : v));
-  closeSide();
+/* ---------- search ---------- */
+let sel = 0;
+function search() {
+  const raw = $('#q').value.trim(), q = raw.toLowerCase(); sel = 0;
+  const hit = (n, body) => `<button class="hit" role="option" tabindex="-1" data-go="${esc(n.id)}" data-q="1"><span class="dot" style="${vars(libOf(n))}"></span><b>${hl(n.t)}</b><small>${isStub(n) ? 'Not researched yet' : esc(libOf(n).n)}</small>${body ? `<p>${hl(body)}</p>` : ''}</button>`;
+  const re = q && new RegExp('(' + rx(esc(raw)) + ')', 'gi'), hl = (s) => re ? esc(s).replace(re, '<mark>$1</mark>') : esc(s);
+  let h = '';
+  if (!q) {
+    const rec = store.get('recent', []).map((s) => notes.get(s)).filter(Boolean).slice(0, 5);
+    if (rec.length) h += '<h3>Recent</h3>' + rec.map((n) => hit(n)).join('');
+    h += '<h3>Folders</h3>' + LIBS.map((l) => `<button class="hit" role="option" tabindex="-1" data-go="lib-${l.k}"><span class="dot" style="${vars(l)}"></span><b>${esc(l.n)}</b><small class="num">${plural(count(l.k).all, 'page')}</small></button>`).join('');
+  } else {
+    const T = [], B = [];
+    for (const n of notes.values()) {
+      if (isIndex(n)) continue; const t = n.t.toLowerCase();
+      const s = t === q ? 100 : t.startsWith(q) ? 60 : new RegExp('\\b' + rx(q)).test(t) ? 45 : t.includes(q) ? 30 : 0;
+      if (s) T.push([s + (isStub(n) ? 0 : 20) - t.length / 100, n]);
+      else if (q.length > 2 && n.b) { const i = (n.lc ||= n.b.toLowerCase()).indexOf(q); if (i >= 0) B.push([n, i]); }
+    }
+    const libs = LIBS.filter((l) => l.n.toLowerCase().includes(q));
+    if (T.length) h += '<h3>Pages</h3>' + T.sort((a, b) => b[0] - a[0]).slice(0, 12).map(([, n]) => hit(n)).join('');
+    if (libs.length) h += '<h3>Folders</h3>' + libs.map((l) => `<button class="hit" role="option" tabindex="-1" data-go="lib-${l.k}"><span class="dot" style="${vars(l)}"></span><b>${hl(l.n)}</b><small class="num">${plural(count(l.k).all, 'page')}</small></button>`).join('');
+    if (B.length) h += `<h3>Inside pages</h3>` + B.slice(0, 14).map(([n, i]) => hit(n, plain(n.b.slice(Math.max(0, i - 40), i + 110).replace(/^\S*\s/, '')))).join('');
+    if (!h) h = `<p class="none">Nothing matches “${esc(raw)}”. Try a shorter word.</p>`;
+  }
+  $('#hits').innerHTML = h; $('#hits').scrollTop = 0; choose(0);
 }
-function open(slug) { st.cur = slug; setView('notes'); }
-function route() {
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (h === 'graph' || h === 'progress') setView(h, false);
-  else { if (h && notes.has(h)) st.cur = h; setView('notes', false); }
+function choose(i) { const b = [...document.querySelectorAll('.hit')]; if (!b.length) { $('#q').removeAttribute('aria-activedescendant'); return; } sel = (i + b.length) % b.length; b.forEach((x, k) => { x.id = 'hit-' + k; x.setAttribute('aria-selected', String(k === sel)); }); $('#q').setAttribute('aria-activedescendant', 'hit-' + sel); if (i) b[sel].scrollIntoView({block: 'nearest'}); }
+function openSearch() { if (!V) return; if (!$('#pal').open) $('#pal').showModal(); $('#q').value = ''; search(); $('#q').focus(); }
+
+/* ---------- moving around ---------- */
+function show(v) {
+  st.view = v; if (v !== 'graph') sim?.stop();
+  for (const k of ['drawer', 'lib', 'note', 'graph', 'progress']) $('#v-' + k).hidden = k !== v;
+  const on = v === 'graph' || v === 'progress' ? v : 'drawer';
+  for (const k of ['drawer', 'graph', 'progress']) $('#n-' + k).toggleAttribute('aria-current', k === on);
+  $('#n-' + on).setAttribute('aria-current', 'page');
+  if (v !== 'note') document.title = 'Second brain';
 }
-function closeSide() { $('#side').classList.remove('open'); $('#menu').setAttribute('aria-expanded', 'false'); }
+function go(to, push = true) {
+  const ix = notes.get(to); if (ix && isIndex(ix)) to = 'lib-' + ix.lib;
+  if (to.startsWith('lib-') && LIB[to.slice(4)]) { const k = to.slice(4); if (k !== st.lib) { st.lib = k; st.sec = ''; $('#flt').value = ''; } if (k === 'you' || !count(k).done) st.f = 'all'; else if (push) st.f = st.f === 'all' && st.view !== 'lib' ? 'done' : st.f; show('lib'); library(); $('#idx').scrollTop = 0; }
+  else if (to === 'graph') { show('graph'); graph(); if (sim && sim.alpha() > .02) sim.restart(); }
+  else if (to === 'progress') { show('progress'); progress(); }
+  else if (notes.has(to)) { show('note'); note(to); }
+  else { to = 'drawer'; show('drawer'); drawer(); }
+  if (push) try { history.pushState(null, '', '#' + to); } catch (e) {}
+}
+const route = () => { let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} if (h !== 'main' && !/^h-\d+$/.test(h)) go(h || 'drawer', false); };
+function toast(m) { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 2600); }
+async function copy(text, ok) { try { await navigator.clipboard.writeText(text); toast(ok); } catch (e) { toast('Copying is blocked here. Select the text and copy it yourself.'); } }
+const ACT = {
+  random() { const pool = [...notes.values()].filter((n) => n.st === 'researched' && !isIndex(n) && (st.view !== 'lib' || st.lib === 'you' || n.lib === st.lib)); const n = pool[Math.floor(Math.random() * pool.length)]; if (n) go(n.id); },
+  copy() { copy(notes.get(st.cur).b, 'Page text copied'); },
+  ask(b) { copy(`Research the topic "${notes.get(b.dataset.id).t}" for my second brain and fill its page.`, 'Request copied. Paste it to Claude.'); },
+  pin(b) { const p = store.get('pins', []), on = !p.includes(st.cur); store.set('pins', on ? [st.cur, ...p] : p.filter((s) => s !== st.cur)); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Pinned' : 'Pin'; toast(on ? 'Pinned to your desk' : 'Taken off your desk'); },
+  more(b) { b.nextElementSibling.hidden = false; b.remove(); },
+  alllog() { progress(true); }
+};
+const ICON = {auto: '<circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 0 0 0-16" fill="currentColor"/>', light: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/>', dark: '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5"/>'};
+const hostTheme = document.documentElement.getAttribute('data-theme');
+function theme(t) { const r = document.documentElement; if (t !== 'auto') r.setAttribute('data-theme', t); else if (hostTheme) r.setAttribute('data-theme', hostTheme); else r.removeAttribute('data-theme'); const b = $('#theme'); b.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[t]}</svg>`; b.title = {auto: 'Colours follow your device', light: 'Light colours', dark: 'Dark colours'}[t]; b.setAttribute('aria-label', b.title + '. Change'); store.set('theme', t); if (st.view === 'graph') graph(); }
 
 /* ---------- events ---------- */
 document.addEventListener('click', (e) => {
-  const go = e.target.closest('[data-go]');
-  if (go) { e.preventDefault(); lastQuery = go.dataset.q ? $('#q').value.trim() : ''; $('#res').hidden = true; if (go.dataset.q) $('#q').value = ''; open(go.dataset.go); return; }
-  if (!e.target.closest('.search')) $('#res').hidden = true;
+  const t = e.target.closest('[data-act],[data-go],[data-sort],[data-f],[data-sec],[data-off],[data-h],[data-row],#clr,#skip'); if (!t || !V) return;
+  if (t.matches('a') && (e.ctrlKey || e.metaKey || e.shiftKey)) return;
+  const d = t.dataset;
+  if (t.id === 'skip') { e.preventDefault(); $('#main').focus(); }
+  else if (d.act) ACT[d.act](t);
+  else if (d.go) { e.preventDefault(); hitWord = d.q ? $('#q').value.trim() : ''; if ($('#pal').open) $('#pal').close(); if (d.sec != null) { st.lib = d.go.slice(4); st.sec = d.sec; } go(d.go); }
+  else if (d.sort) { st.dir = st.sort === d.sort ? -st.dir : d.sort === 'u' ? -1 : 1; st.sort = d.sort; preview.id = 0; rows(); document.querySelector(`[data-sort=${d.sort}]`)?.focus(); }
+  else if (d.f) { st.f = d.f; preview.id = 0; rows(); }
+  else if (d.sec != null) { st.sec = d.sec; preview.id = 0; library(); $('#idx').scrollTop = 0; $('#secs [aria-current]')?.focus(); }
+  else if (d.off) { st.off = st.off.includes(d.off) ? st.off.filter((k) => k !== d.off) : [...st.off, d.off]; graph(); document.querySelector(`[data-off=${d.off}]`)?.focus(); }
+  else if (d.h) { e.preventDefault(); document.getElementById(d.h).scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); }
+  else if (d.row) go(d.row);
+  else if (t.id === 'clr') { st.f = 'all'; st.sec = ''; $('#flt').value = ''; library(); }
 });
-for (const v of VIEWS) $('#t-' + v).addEventListener('click', () => setView(v));
-$('#menu').addEventListener('click', () => { const o = $('#side').classList.toggle('open'); $('#menu').setAttribute('aria-expanded', String(o)); });
-$('#q').addEventListener('input', (e) => search(e.target.value));
-$('#q').addEventListener('keydown', (e) => {
-  const btns = [...document.querySelectorAll('#res button[data-go]')];
-  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!btns.length) return; hi = (hi + (e.key === 'ArrowDown' ? 1 : -1) + btns.length) % btns.length; btns.forEach((b, k) => { b.classList.toggle('on', k === hi); b.setAttribute('aria-selected', String(k === hi)); }); btns[hi].scrollIntoView({block: 'nearest'}); }
-  if (e.key === 'Enter' && btns[hi]) btns[hi].click();
-  if (e.key === 'Escape') { $('#res').hidden = true; e.target.blur(); }
-});
-document.addEventListener('keydown', (e) => {
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); $('#q').focus(); $('#q').select(); }
-  if (e.key === 'Escape') closeSide();
-});
-$('#stubs').addEventListener('change', (e) => { st.stubs = e.target.checked; store.set('stubs', st.stubs); buildTree(); if (st.view === 'graph') graph(); });
-window.addEventListener('hashchange', route);
-const cv = $('#cv');
-d3.select(cv).call(zoom);
-cv.addEventListener('mousemove', (e) => {
-  const d = nodeAt(e); const tip = $('#gtip');
-  if (d !== hover) { hover = d; if (graph.draw) graph.draw(); }
-  if (d) { const r = $('#gwrap').getBoundingClientRect(); tip.textContent = d.t + (d.stub ? ' (not researched yet)' : ''); tip.style.left = Math.max(8, Math.min(e.clientX - r.left + 14, r.width - 240)) + 'px'; tip.style.top = (e.clientY - r.top + 14) + 'px'; tip.hidden = false; cv.style.cursor = 'pointer'; }
-  else { tip.hidden = true; cv.style.cursor = 'grab'; }
-});
-cv.addEventListener('mouseleave', () => { $('#gtip').hidden = true; hover = null; if (graph.draw) graph.draw(); });
-cv.addEventListener('click', (e) => { const d = nodeAt(e); if (d) open(d.id); });
-const gro = new ResizeObserver(() => { if (st.view === 'graph' && sim) graph(); });
-gro.observe($('#gwrap'));
-$('#key').innerHTML = GROUPS.map(([k, label, c]) => `<span style="--c:${c}">${esc(label)}</span>`).join('');
+$('#find').onclick = openSearch;
+$('#q').oninput = search;
+$('#q').onkeydown = (e) => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); choose(sel + (e.key === 'ArrowDown' ? 1 : -1)); } else if (e.key === 'Enter') { e.preventDefault(); document.querySelectorAll('.hit')[sel]?.click(); } };
+$('#hits').onmousemove = (e) => { const b = e.target.closest('.hit'); if (b && b.getAttribute('aria-selected') !== 'true') { const a = [...document.querySelectorAll('.hit')]; a.forEach((x) => x.setAttribute('aria-selected', String(x === b))); sel = a.indexOf(b); } };
+$('#pal').onclick = (e) => { if (e.target === $('#pal')) $('#pal').close(); };
+document.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k' || e.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); } });
+$('#flt').oninput = () => { preview.id = 0; rows(); };
+$('#secsel').onchange = (e) => { st.sec = e.target.value; preview.id = 0; library(); };
+for (const ev of ['mouseover', 'focusin']) $('#rows').addEventListener(ev, (e) => { const r = e.target.closest('[data-row]'); if (r) preview(notes.get(r.dataset.row)); });
+$('#key').onchange = (e) => { st.stubs = e.target.checked; store.set('stubs', st.stubs); graph(); $('#stubs').focus(); };
+$('#paper').onscroll = spy;
+const cv = $('#cv'), tip = $('#tip');
+cv.onmousemove = (e) => { const d = at(e); if (d !== hover) { hover = d; drawG(); } cv.style.cursor = d ? 'pointer' : 'grab'; tip.hidden = !d; if (d) { const b = $('#v-graph').getBoundingClientRect(); tip.textContent = d.t + (d.stub ? ' (not researched yet)' : ''); tip.style.left = Math.min(e.clientX - b.left + 14, b.width - tip.offsetWidth - 10) + 'px'; tip.style.top = Math.min(e.clientY - b.top + 16, b.height - 50) + 'px'; } };
+cv.onmouseleave = () => { hover = null; tip.hidden = true; drawG(); };
+cv.onclick = (e) => { const d = at(e); if (d) { tip.hidden = true; go(d.id); } };
+const zb = (k) => () => zoom && d3.select(cv).transition().duration(200).call(zoom.scaleBy, k);
+$('#zi').onclick = zb(1.5); $('#zo').onclick = zb(1 / 1.5); $('#zf').onclick = () => zoom && fit(cv.clientWidth, cv.clientHeight);
+new ResizeObserver(() => { if (st.view === 'graph' && sim) graph(); }).observe($('#v-graph'));
+$('#theme').onclick = () => theme({auto: 'light', light: 'dark', dark: 'auto'}[store.get('theme', 'auto')] || 'auto');
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => { if (st.view === 'graph') graph(); });
+addEventListener('popstate', () => { if (V) route(); });
+theme(store.get('theme', 'auto'));
 
 /* ---------- load ---------- */
 async function load() {
-  const status = $('#loading');
-  try {
-    const res = await fetch('vault.json');
-    if (!res.ok) throw new Error(res.status);
-    const reader = res.body.getReader();
-    const chunks = []; let got = 0;
-    for (;;) { const {done, value} = await reader.read(); if (done) break; chunks.push(value); got += value.length; status.textContent = `Opening your notes… ${fmt(Math.round(got / 1024))} KB`; }
-    const buf = new Uint8Array(got); let o = 0; for (const c of chunks) { buf.set(c, o); o += c.length; }
-    V = JSON.parse(new TextDecoder().decode(buf));
-  } catch (e) { status.textContent = 'Your notes could not be opened. Reload the page to try again.'; return; }
-  for (const n of V.notes) notes.set(n.s, n);
-  for (const n of V.notes) for (const l of n.l || []) { if (!back.has(l)) back.set(l, new Set()); back.get(l).add(n.s); }
-  $('#q').placeholder = `Search ${fmt(notes.size)} notes`;
-  const saved = window.claude?.hot?.data || {};
-  st.stubs = saved.stubs ?? store.get('stubs', false);
-  st.cur = saved.cur || store.get('cur', 'Home');
-  $('#stubs').checked = st.stubs;
-  buildLibs();
-  buildTree();
-  if (location.hash) route(); else setView(saved.view || 'notes');
-  window.claude?.hot?.snapshot?.(() => ({view: st.view, cur: st.cur, stubs: st.stubs}));
+  try { const r = await fetch('vault.json'); if (!r.ok) throw 0; V = await r.json(); } catch (e) { $('#loading').textContent = 'Your notes could not be opened. Reload the page to try again.'; return; }
+  for (const l of LIBS) byLib.set(l.k, []);
+  for (const n of V.notes) {
+    /* two notes can share a file name (daily reports do), so the second one gets its folder in its id */
+    n.id = notes.has(n.s) ? (n.p + '-' + n.s).replace(/[^\w-]+/g, '-') : n.s; notes.set(n.id, n);
+    n.lib = (LIBS.find((l) => l.dir && (n.p + '/').startsWith(l.dir + '/')) || LIB.you).k;
+    n.section = n.lib === 'you' ? (n.p.split('/')[1] ? nice(n.p.split('/')[1]) : DIRS[n.p.split('/')[0]] || nice(n.p.split('/')[0])) : n.sec || 'First pages';
+    byLib.get(n.lib).push(n);
+  }
+  for (const n of V.notes) for (const s of n.l || []) { const t = notes.get(s); if (t && t !== n) (back.get(t.id) || back.set(t.id, new Set()).get(t.id)).add(n.id); }
+  $('#findtext').textContent = `Search ${fmt(V.notes.length)} notes`;
+  const hot = window.claude?.hot?.data || {};
+  st.stubs = hot.stubs ?? store.get('stubs', false); if (hot.lib && LIB[hot.lib]) { st.lib = hot.lib; st.sec = hot.sec || ''; st.f = hot.f || 'done'; }
+  if (hot.at) go(hot.at, false); else route();
+  window.claude?.hot?.snapshot?.(() => ({at: st.view === 'note' ? st.cur : st.view === 'lib' ? 'lib-' + st.lib : st.view, lib: st.lib, sec: st.sec, f: st.f, stubs: st.stubs}));
 }
 if (window.claude?.hot?.ready) window.claude.hot.ready(load); else load();
 }

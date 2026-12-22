@@ -33,7 +33,11 @@ Whenever Claude learns or searches anything for Groot:
 7. Commit and push to GitHub.
 
 ## The app
-`app/index.html` is Groot's own second-brain app: folder tree, search (Ctrl+K), rendered notes with clickable [[links]], backlinks, a link graph and a progress view. It reads `app/vault.json`, which `scripts/build_app.py` makes from the notes. To run it on a computer: `cd app` then `python -m http.server`, and open http://localhost:8000.
+`app/index.html` is Groot's own second-brain app. It looks like a drawer of coloured folders, one per library, with a white "Your desk" in front. It has a sortable page index for each folder, a note reader (timeline, outline, links), search (Ctrl+K), a link graph and a progress view. In the graph, note names show only on hover.
+- It reads `app/vault.json`, which `scripts/build_app.py` makes from the notes. It also needs `app/fonts/` and `app/lib/d3.min.js`, which are uploaded with it.
+- A page's first lines matter: the app shows the `**In one line:**` text as the intro, `## Timeline` as a timeline and `## Words to know` as a word list.
+- Library colours are in the `LIBS` list at the top of the script.
+- To run it on a computer: `cd app` then `python -m http.server`, and open http://localhost:8000.
 
 ## Filling topic pages
 - The topic libraries in `05-Resources/` have starter pages marked `status: to-research`.
