@@ -2,53 +2,53 @@
   "updated": "2026-12-22",
   "totals": {
     "topics": 4029,
-    "researched": 724,
-    "words": 381103,
+    "researched": 774,
+    "words": 409898,
     "personal_notes": 9,
-    "log_entries": 108
+    "log_entries": 116
   },
   "areas": [
     {
       "area": "World Topics",
       "total": 500,
-      "researched": 150,
-      "words": 73537
+      "researched": 160,
+      "words": 79799
     },
     {
       "area": "Trading Stocks",
       "total": 503,
-      "researched": 92,
-      "words": 52079
+      "researched": 98,
+      "words": 55385
     },
     {
       "area": "Medicine",
       "total": 501,
-      "researched": 86,
-      "words": 47444
+      "researched": 92,
+      "words": 51150
     },
     {
       "area": "Health",
       "total": 520,
-      "researched": 86,
-      "words": 44574
+      "researched": 92,
+      "words": 48358
     },
     {
       "area": "Games",
       "total": 500,
-      "researched": 84,
-      "words": 43296
+      "researched": 90,
+      "words": 46502
     },
     {
       "area": "History",
       "total": 500,
-      "researched": 86,
-      "words": 45503
+      "researched": 92,
+      "words": 48651
     },
     {
       "area": "World Encyclopedia",
       "total": 1005,
-      "researched": 140,
-      "words": 74670
+      "researched": 150,
+      "words": 80053
     }
   ],
   "sections": [
@@ -80,7 +80,7 @@
       "area": "World Topics",
       "section": "Future and emerging tech",
       "total": 50,
-      "researched": 0
+      "researched": 10
     },
     {
       "area": "World Topics",
@@ -152,7 +152,7 @@
       "area": "Trading Stocks",
       "section": "Market history and crashes",
       "total": 50,
-      "researched": 38
+      "researched": 44
     },
     {
       "area": "Trading Stocks",
@@ -230,7 +230,7 @@
       "area": "Medicine",
       "section": "The human body",
       "total": 50,
-      "researched": 31
+      "researched": 37
     },
     {
       "area": "Health",
@@ -242,7 +242,7 @@
       "area": "Health",
       "section": "Exercise and fitness",
       "total": 50,
-      "researched": 33
+      "researched": 39
     },
     {
       "area": "Health",
@@ -308,7 +308,7 @@
       "area": "Games",
       "section": "Consoles and hardware",
       "total": 49,
-      "researched": 30
+      "researched": 36
     },
     {
       "area": "Games",
@@ -368,7 +368,7 @@
       "area": "History",
       "section": "Classical world",
       "total": 50,
-      "researched": 30
+      "researched": 36
     },
     {
       "area": "History",
@@ -422,7 +422,7 @@
       "area": "World Encyclopedia",
       "section": "Countries",
       "total": 195,
-      "researched": 140
+      "researched": 150
     },
     {
       "area": "World Encyclopedia",
@@ -480,6 +480,54 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-22",
+      "area": "world",
+      "learned": "researched 10 pages: Luca Niculescu became Romania's PM (Oct 2026); Godwin Friday's NDP ended 24 years of ULP rule in Saint Vincent (Nov 2025); Rwanda set up a minerals ministry (Dec 2026)",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-22",
+      "area": "world-topics",
+      "learned": "researched 10 pages: Waymo passed 500,000 paid rides a week (Apr 2026); no passenger hyperloop runs anywhere; 8 US states ban lab-grown meat",
+      "notes": 10
+    },
+    {
+      "date": "2026-12-22",
+      "area": "games",
+      "learned": "researched 6 pages: 32 GB DDR5 in India rose from about \u20b96,500 to \u20b940,000 (2025-26); RTX 50 Super on hold over memory costs; Steam Machine launched at $1,049 (Jun 2026)",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "health",
+      "learned": "researched 6 pages: 1 in 4 teens had no active day in a week (WHO/Lancet, Nov 2026); about half of Indian adults are not active enough; standing more didn't lower heart risk in a big UK study",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "history",
+      "learned": "researched 6 pages: Sarnath became India's 45th UNESCO World Heritage Site (Jul 2026); historians split on whether Chanakya and Kautilya were one person; Kanishka's dates moved to about 127 CE",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "medicine",
+      "learned": "researched 6 pages: Japan's tooth-regrowing drug moved to phase 2 (Jun 2026); India's fertility rate fell to 1.9 (SRS 2023); Supreme Court ordered free pads in schools (Jan 2026)",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "trading",
+      "learned": "researched 6 pages: Nasdaq and NYSE moved to 23-hour trading (Dec 2026); FTSE 100 record close of 10,978 (9 Dec 2026); Anthropic joined the Nasdaq-100 (21 Dec 2026)",
+      "notes": 6
+    },
+    {
+      "date": "2026-12-22",
+      "area": "github",
+      "learned": "pretrain-index (AI training library), Darkline (free PDF reader), skyphone (AI controls an Android phone)",
+      "notes": 1
+    },
     {
       "date": "2026-12-22",
       "area": "world",
@@ -1148,7 +1196,7 @@
     },
     {
       "date": "2026-12-22",
-      "entries": 7
+      "entries": 15
     }
   ]
 }

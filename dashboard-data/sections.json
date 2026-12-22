@@ -27,7 +27,7 @@
     "area": "World Topics",
     "section": "Future and emerging tech",
     "total": 50,
-    "researched": 0
+    "researched": 10
   },
   {
     "area": "World Topics",
@@ -99,7 +99,7 @@
     "area": "Trading Stocks",
     "section": "Market history and crashes",
     "total": 50,
-    "researched": 38
+    "researched": 44
   },
   {
     "area": "Trading Stocks",
@@ -177,7 +177,7 @@
     "area": "Medicine",
     "section": "The human body",
     "total": 50,
-    "researched": 31
+    "researched": 37
   },
   {
     "area": "Health",
@@ -189,7 +189,7 @@
     "area": "Health",
     "section": "Exercise and fitness",
     "total": 50,
-    "researched": 33
+    "researched": 39
   },
   {
     "area": "Health",
@@ -255,7 +255,7 @@
     "area": "Games",
     "section": "Consoles and hardware",
     "total": 49,
-    "researched": 30
+    "researched": 36
   },
   {
     "area": "Games",
@@ -315,7 +315,7 @@
     "area": "History",
     "section": "Classical world",
     "total": 50,
-    "researched": 30
+    "researched": 36
   },
   {
     "area": "History",
@@ -369,7 +369,7 @@
     "area": "World Encyclopedia",
     "section": "Countries",
     "total": 195,
-    "researched": 140
+    "researched": 150
   },
   {
     "area": "World Encyclopedia",

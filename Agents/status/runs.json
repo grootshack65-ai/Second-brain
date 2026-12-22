@@ -746,5 +746,61 @@
     "sources": 10,
     "problems": 3,
     "note": "Daily brief: pretrain-index, darkline, skyphone top 3; 13 kinds of spam/fake-star/malware repos left out; GitHub repo API blocked so commit counts came from Crawl4AI; no run on 21 Dec"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-world",
+    "status": "ok",
+    "items": 10,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-world-topics",
+    "status": "ok",
+    "items": 10,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits; WebFetch permission timeouts, read via Crawl4AI"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-games",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-health",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits; one WebFetch timed out, used PubMed abstract"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-history",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits; one WebFetch timed out, used Crawl4AI"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-medicine",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-trading",
+    "status": "ok",
+    "items": 6,
+    "problems": "Crawl4AI rate-limited (2 at a time), retried; Firecrawl out of credits"
+  },
+  {
+    "date": "2026-12-22",
+    "agent": "research-lead",
+    "status": "ok",
+    "items": 50,
+    "problems": "Second run today: 50 new pages, all passed checks; fixed one fund-buying figure on Nasdaq page"
   }
 ]
