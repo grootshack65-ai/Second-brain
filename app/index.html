@@ -403,7 +403,9 @@ function graph() {
       if (d.id === st.cur) { ctx.globalAlpha = 1; ctx.lineWidth = 2 / tf.k; ctx.strokeStyle = ink; ctx.stroke(); }
     }
     ctx.globalAlpha = 1; ctx.fillStyle = ink; ctx.font = `${12 / tf.k}px Manrope, sans-serif`;
-    for (const d of gNodes) if ((!d.stub && d.deg > (tf.k > 1.6 ? 2 : 10)) || d === hover) ctx.fillText(d.t, d.x + 6 / tf.k, d.y + 4 / tf.k);
+    // Names show only on hover (in the tooltip). The open note keeps a short label.
+    const short = (s) => s.length > 16 ? s.slice(0, 15).trimEnd() + '…' : s;
+    for (const d of gNodes) if (d.id === st.cur && d !== hover) ctx.fillText(short(d.t), d.x + 6 / tf.k, d.y + 4 / tf.k);
   };
   graph.draw = draw;
   sim.on('tick', draw);
