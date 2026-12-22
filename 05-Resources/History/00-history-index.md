@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **86 of 500**
+Researched so far: **92 of 500**
 
 ## Prehistory and ancient world
 
@@ -95,12 +95,12 @@ Researched so far: **86 of 500**
 - ✅ [[mahajanapadas|Mahajanapadas]]
 - ✅ [[buddha|Buddha]]
 - ✅ [[mahavira|Mahavira]]
-- [[maurya-empire|Maurya Empire]]
-- [[chandragupta-maurya|Chandragupta Maurya]]
-- [[chanakya|Chanakya]]
-- [[ashoka|Ashoka]]
-- [[kushan-empire|Kushan Empire]]
-- [[gupta-empire|Gupta Empire]]
+- ✅ [[maurya-empire|Maurya Empire]]
+- ✅ [[chandragupta-maurya|Chandragupta Maurya]]
+- ✅ [[chanakya|Chanakya]]
+- ✅ [[ashoka|Ashoka]]
+- ✅ [[kushan-empire|Kushan Empire]]
+- ✅ [[gupta-empire|Gupta Empire]]
 - [[kalidasa|Kalidasa]]
 - [[satavahanas|Satavahanas]]
 - [[sangam-age|Sangam age]]

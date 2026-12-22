@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **84 of 500**
+Researched so far: **90 of 500**
 
 ## Game history
 
@@ -95,12 +95,12 @@ Researched so far: **84 of 500**
 - ✅ [[vr-headsets|VR headsets]]
 - ✅ [[meta-quest|Meta Quest]]
 - ✅ [[playstation-vr|PlayStation VR]]
-- [[apple-vision-pro-and-games|Apple Vision Pro and games]]
-- [[gaming-pcs|Gaming PCs]]
-- [[gaming-laptops|Gaming laptops]]
-- [[graphics-cards|Graphics cards]]
-- [[cpus-for-gaming|CPUs for gaming]]
-- [[ram-for-gaming|RAM for gaming]]
+- ✅ [[apple-vision-pro-and-games|Apple Vision Pro and games]]
+- ✅ [[gaming-pcs|Gaming PCs]]
+- ✅ [[gaming-laptops|Gaming laptops]]
+- ✅ [[graphics-cards|Graphics cards]]
+- ✅ [[cpus-for-gaming|CPUs for gaming]]
+- ✅ [[ram-for-gaming|RAM for gaming]]
 - [[ssds-and-load-times|SSDs and load times]]
 - [[monitors-and-refresh-rates|Monitors and refresh rates]]
 - [[gaming-mice|Gaming mice]]

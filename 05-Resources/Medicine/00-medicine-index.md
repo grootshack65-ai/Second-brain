@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **86 of 501**
+Researched so far: **92 of 501**
 
 ## History of medicine
 
@@ -96,12 +96,12 @@ Researched so far: **86 of 501**
 - ✅ [[the-ears|The ears]]
 - ✅ [[the-nose-and-smell|The nose and smell]]
 - ✅ [[the-tongue-and-taste|The tongue and taste]]
-- [[teeth|Teeth]]
-- [[the-reproductive-system|The reproductive system]]
-- [[puberty|Puberty]]
-- [[growth-and-development|Growth and development]]
-- [[metabolism|Metabolism]]
-- [[body-temperature-control|Body temperature control]]
+- ✅ [[teeth|Teeth]]
+- ✅ [[the-reproductive-system|The reproductive system]]
+- ✅ [[puberty|Puberty]]
+- ✅ [[growth-and-development|Growth and development]]
+- ✅ [[metabolism|Metabolism]]
+- ✅ [[body-temperature-control|Body temperature control]]
 - [[fluid-balance|Fluid balance]]
 - [[bones-and-growth-plates|Bones and growth plates]]
 - [[joints|Joints]]

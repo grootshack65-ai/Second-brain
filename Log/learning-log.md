@@ -1,6 +1,6 @@
 ---
 type: log
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 # Learning log
@@ -8,6 +8,13 @@ updated: 2026-12-20
 Every session where we learn or search something gets an entry here. Newest first. Format: `- YYYY-MM-DD | area | what was learned | notes changed`
 
 ## Entries
+- 2026-12-22 | world | researched 10 pages: Luca Niculescu became Romania's PM (Oct 2026); Godwin Friday's NDP ended 24 years of ULP rule in Saint Vincent (Nov 2025); Rwanda set up a minerals ministry (Dec 2026) | [[qatar]], [[romania]], [[russia]], [[rwanda]], [[saint-kitts-and-nevis]], [[saint-lucia]], [[saint-vincent-and-the-grenadines]], [[samoa]], [[san-marino]], [[sao-tome-and-principe]]
+- 2026-12-22 | world-topics | researched 10 pages: Waymo passed 500,000 paid rides a week (Apr 2026); no passenger hyperloop runs anywhere; 8 US states ban lab-grown meat | [[artificial-general-intelligence]], [[ai-agents]], [[robotaxis]], [[humanoid-robots]], [[gene-editing-future]], [[lab-grown-meat]], [[vertical-farming]], [[smart-cities]], [[hyperloop]], [[flying-cars]]
+- 2026-12-22 | games | researched 6 pages: 32 GB DDR5 in India rose from about ₹6,500 to ₹40,000 (2025-26); RTX 50 Super on hold over memory costs; Steam Machine launched at $1,049 (Jun 2026) | [[apple-vision-pro-and-games]], [[gaming-pcs]], [[gaming-laptops]], [[graphics-cards]], [[cpus-for-gaming]], [[ram-for-gaming]]
+- 2026-12-22 | health | researched 6 pages: 1 in 4 teens had no active day in a week (WHO/Lancet, Nov 2026); about half of Indian adults are not active enough; standing more didn't lower heart risk in a big UK study | [[speed-and-agility]], [[exercise-for-teens]], [[how-much-exercise-you-need]], [[sitting-too-long]], [[standing-desks]], [[exercise-and-the-brain]]
+- 2026-12-22 | history | researched 6 pages: Sarnath became India's 45th UNESCO World Heritage Site (Jul 2026); historians split on whether Chanakya and Kautilya were one person; Kanishka's dates moved to about 127 CE | [[maurya-empire]], [[chandragupta-maurya]], [[chanakya]], [[ashoka]], [[kushan-empire]], [[gupta-empire]]
+- 2026-12-22 | medicine | researched 6 pages: Japan's tooth-regrowing drug moved to phase 2 (Jun 2026); India's fertility rate fell to 1.9 (SRS 2023); Supreme Court ordered free pads in schools (Jan 2026) | [[teeth]], [[the-reproductive-system]], [[puberty]], [[growth-and-development]], [[metabolism]], [[body-temperature-control]]
+- 2026-12-22 | trading | researched 6 pages: Nasdaq and NYSE moved to 23-hour trading (Dec 2026); FTSE 100 record close of 10,978 (9 Dec 2026); Anthropic joined the Nasdaq-100 (21 Dec 2026) | [[magnificent-seven-stocks]], [[history-of-nasdaq]], [[history-of-the-nyse]], [[history-of-the-london-stock-exchange]], [[history-of-the-tokyo-stock-exchange]], [[history-of-the-shanghai-stock-exchange]]
 - 2026-12-22 | github | pretrain-index (AI training library), Darkline (free PDF reader), skyphone (AI controls an Android phone) | [[2026-12-22]]
 - 2026-12-22 | world | researched 10 pages: Keiko Fujimori sworn in as Peru's first elected woman president (Jul 2026); Sara Duterte removed as Philippine VP (17 Dec 2026); Panama took over the canal ports from CK Hutchison (Feb 2026) | [[pakistan]], [[palau]], [[palestine]], [[panama]], [[papua-new-guinea]], [[paraguay]], [[peru]], [[philippines]], [[poland]], [[portugal]]
 - 2026-12-22 | world-topics | researched 10 pages: World Happiness Report 2026 puts Finland 1st and India 116th; India's four labour codes replaced 29 laws (Nov 2025); Amul's brand turnover crossed ₹1 lakh crore (2025-26) | [[reparations-debate]], [[philanthropy]], [[volunteerism]], [[social-movements]], [[protest]], [[trade-unions-today]], [[cooperatives]], [[wikipedia]], [[effective-altruism]], [[measuring-happiness]]

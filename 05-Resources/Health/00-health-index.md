@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **86 of 522**
+Researched so far: **92 of 522**
 
 ## Nutrition
 
@@ -98,12 +98,12 @@ Researched so far: **86 of 522**
 - ✅ [[balance|Balance]]
 - ✅ [[heart-rate-zones|Heart rate zones]]
 - ✅ [[endurance|Endurance]]
-- [[speed-and-agility|Speed and agility]]
-- [[exercise-for-teens|Exercise for teens]]
-- [[how-much-exercise-you-need|How much exercise you need]]
-- [[sitting-too-long|Sitting too long]]
-- [[standing-desks|Standing desks]]
-- [[exercise-and-the-brain|Exercise and the brain]]
+- ✅ [[speed-and-agility|Speed and agility]]
+- ✅ [[exercise-for-teens|Exercise for teens]]
+- ✅ [[how-much-exercise-you-need|How much exercise you need]]
+- ✅ [[sitting-too-long|Sitting too long]]
+- ✅ [[standing-desks|Standing desks]]
+- ✅ [[exercise-and-the-brain|Exercise and the brain]]
 - [[exercise-and-sleep|Exercise and sleep]]
 - [[exercise-in-hot-weather|Exercise in hot weather]]
 - [[exercise-and-air-pollution|Exercise and air pollution]]

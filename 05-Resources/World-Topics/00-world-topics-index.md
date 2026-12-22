@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **150 of 500**
+Researched so far: **160 of 500**
 
 ## Core topics
 
@@ -171,16 +171,16 @@ Researched so far: **150 of 500**
 
 ## Future and emerging tech
 
-- [[artificial-general-intelligence|Artificial general intelligence]]
-- [[ai-agents|AI agents]]
-- [[robotaxis|Robotaxis]]
-- [[humanoid-robots|Humanoid robots]]
-- [[gene-editing-future|Gene editing future]]
-- [[lab-grown-meat|Lab-grown meat]]
-- [[vertical-farming|Vertical farming]]
-- [[smart-cities|Smart cities]]
-- [[hyperloop|Hyperloop]]
-- [[flying-cars|Flying cars]]
+- ✅ [[artificial-general-intelligence|Artificial general intelligence]]
+- ✅ [[ai-agents|AI agents]]
+- ✅ [[robotaxis|Robotaxis]]
+- ✅ [[humanoid-robots|Humanoid robots]]
+- ✅ [[gene-editing-future|Gene editing future]]
+- ✅ [[lab-grown-meat|Lab-grown meat]]
+- ✅ [[vertical-farming|Vertical farming]]
+- ✅ [[smart-cities|Smart cities]]
+- ✅ [[hyperloop|Hyperloop]]
+- ✅ [[flying-cars|Flying cars]]
 - [[space-tourism|Space tourism]]
 - [[moon-bases|Moon bases]]
 - [[mars-colonies|Mars colonies]]

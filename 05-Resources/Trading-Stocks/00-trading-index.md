@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **92 of 503**
+Researched so far: **98 of 503**
 
 ## Market basics
 
@@ -103,12 +103,12 @@ Researched so far: **92 of 503**
 - ✅ [[tariff-shock-april-2025|Tariff shock April 2025]]
 - ✅ [[stock-markets-in-2026|Stock markets in 2026]]
 - ✅ [[dow-crosses-50000|Dow crosses 50000]]
-- [[magnificent-seven-stocks|Magnificent Seven stocks]]
-- [[history-of-nasdaq|History of NASDAQ]]
-- [[history-of-the-nyse|History of the NYSE]]
-- [[history-of-the-london-stock-exchange|History of the London Stock Exchange]]
-- [[history-of-the-tokyo-stock-exchange|History of the Tokyo Stock Exchange]]
-- [[history-of-the-shanghai-stock-exchange|History of the Shanghai Stock Exchange]]
+- ✅ [[magnificent-seven-stocks|Magnificent Seven stocks]]
+- ✅ [[history-of-nasdaq|History of NASDAQ]]
+- ✅ [[history-of-the-nyse|History of the NYSE]]
+- ✅ [[history-of-the-london-stock-exchange|History of the London Stock Exchange]]
+- ✅ [[history-of-the-tokyo-stock-exchange|History of the Tokyo Stock Exchange]]
+- ✅ [[history-of-the-shanghai-stock-exchange|History of the Shanghai Stock Exchange]]
 - [[history-of-mutual-funds-in-india|History of mutual funds in India]]
 - [[uti-and-us-64|UTI and US-64]]
 - [[rise-of-index-investing|Rise of index investing]]

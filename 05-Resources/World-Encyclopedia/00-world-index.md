@@ -8,7 +8,7 @@ updated: 2026-12-19
 
 ✅ = full page written. The rest are starter pages with the same layout, ready to fill in.
 
-Researched so far: **141 of 1006**
+Researched so far: **151 of 1006**
 
 ## Countries
 
@@ -152,16 +152,16 @@ Researched so far: **141 of 1006**
 - ✅ [[philippines|Philippines]]
 - ✅ [[poland|Poland]]
 - ✅ [[portugal|Portugal]]
-- [[qatar|Qatar]]
-- [[romania|Romania]]
-- [[russia|Russia]]
-- [[rwanda|Rwanda]]
-- [[saint-kitts-and-nevis|Saint Kitts and Nevis]]
-- [[saint-lucia|Saint Lucia]]
-- [[saint-vincent-and-the-grenadines|Saint Vincent and the Grenadines]]
-- [[samoa|Samoa]]
-- [[san-marino|San Marino]]
-- [[sao-tome-and-principe|Sao Tome and Principe]]
+- ✅ [[qatar|Qatar]]
+- ✅ [[romania|Romania]]
+- ✅ [[russia|Russia]]
+- ✅ [[rwanda|Rwanda]]
+- ✅ [[saint-kitts-and-nevis|Saint Kitts and Nevis]]
+- ✅ [[saint-lucia|Saint Lucia]]
+- ✅ [[saint-vincent-and-the-grenadines|Saint Vincent and the Grenadines]]
+- ✅ [[samoa|Samoa]]
+- ✅ [[san-marino|San Marino]]
+- ✅ [[sao-tome-and-principe|Sao Tome and Principe]]
 - [[saudi-arabia|Saudi Arabia]]
 - [[senegal|Senegal]]
 - [[serbia|Serbia]]
