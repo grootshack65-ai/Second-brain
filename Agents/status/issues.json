@@ -163,5 +163,12 @@
     "problem": "GitHub repo detail API (commits, contributors, repo pages) is blocked for repos outside this session's scope; hn.algolia.com is blocked from the shell",
     "fix": "Used the GitHub search API for star counts, Crawl4AI for repo pages, commit counts and Show HN, and raw README files for reading",
     "fixed": true
+  },
+  {
+    "date": "2026-12-23",
+    "agent": "github-gems",
+    "problem": "GitHub repo detail API (stargazer dates, commits, contributors) blocked for repos outside this session's scope",
+    "fix": "Used search API star totals, PR and issue counts, and raw README files; growth for new finds shown as average per day",
+    "fixed": true
   }
 ]

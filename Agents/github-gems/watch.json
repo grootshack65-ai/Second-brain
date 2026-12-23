@@ -29,6 +29,13 @@
   },
   "status": "watching"
  },
+ "0xh0ll0w/ChartDesk": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 32
+  },
+  "status": "watching"
+ },
  "0xMassi/webclaw": {
   "first_seen": "2026-12-20",
   "stars": {
@@ -76,7 +83,8 @@
  "11charts/11charts-app": {
   "first_seen": "2026-12-20",
   "stars": {
-   "2026-12-20": 1007
+   "2026-12-20": 1007,
+   "2026-12-23": 1157
   },
   "status": "watching"
  },
@@ -94,6 +102,13 @@
    "2026-12-20": 855
   },
   "status": "watching"
+ },
+ "1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 170
+  },
+  "status": "dropped"
  },
  "1molchuan/Trizano": {
   "first_seen": "2026-12-22",
@@ -139,9 +154,17 @@
   "stars": {
    "2026-12-19": 1187,
    "2026-12-20": 1194,
-   "2026-12-22": 1221
+   "2026-12-22": 1221,
+   "2026-12-23": 1224
   },
-  "status": "watching"
+  "status": "dropped"
+ },
+ "51bodila/awesome-grokbot-trading": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 56
+  },
+  "status": "dropped"
  },
  "51bodila/jailbreak-ai": {
   "first_seen": "2026-12-22",
@@ -168,6 +191,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 74
+  },
+  "status": "watching"
+ },
+ "85599/options-strategy-radar": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 62
   },
   "status": "watching"
  },
@@ -298,6 +328,13 @@
   },
   "status": "watching"
  },
+ "Agenord/crypto-ai-trading-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 165
+  },
+  "status": "dropped"
+ },
  "AgentExams/OlympicBench": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -339,6 +376,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 104
+  },
+  "status": "watching"
+ },
+ "ahaan-shah/opentern": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 111
   },
   "status": "watching"
  },
@@ -390,10 +434,24 @@
   },
   "status": "watching"
  },
+ "akari-sora/aave-oracle-lag-arb": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 40
+  },
+  "status": "watching"
+ },
  "akosuak463/prometheus": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 191
+  },
+  "status": "watching"
+ },
+ "Alan-su712/PrismQuant": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 73
   },
   "status": "watching"
  },
@@ -445,6 +503,13 @@
   },
   "status": "watching"
  },
+ "algorover/algorover-hub": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 259
+  },
+  "status": "watching"
+ },
  "AlibabaResearch/SparkDiffusion": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -480,6 +545,13 @@
    "2026-12-22": 168
   },
   "status": "watching"
+ },
+ "AlphaPilotHQ/apilot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 206
+  },
+  "status": "briefed"
  },
  "Alzaden/PrisimBrowser": {
   "first_seen": "2026-12-22",
@@ -562,6 +634,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 185
+  },
+  "status": "watching"
+ },
+ "andyboss1995/ritmex-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 54
   },
   "status": "watching"
  },
@@ -765,6 +844,13 @@
   },
   "status": "watching"
  },
+ "awesome-hyperliquid-agents/awesome-hyperliquid-agents": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 34
+  },
+  "status": "watching"
+ },
  "axisbytecapture/minecraft-fabric-launcher": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -815,6 +901,13 @@
    "2026-12-22": 288
   },
   "status": "watching"
+ },
+ "BaNGRaTiM/crypto-trading-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 109
+  },
+  "status": "dropped"
  },
  "basedanarki/swapdrive": {
   "first_seen": "2026-12-22",
@@ -902,6 +995,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 393
+  },
+  "status": "dropped"
+ },
+ "bharinosha/stock-research": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 521
   },
   "status": "dropped"
  },
@@ -994,6 +1094,20 @@
   },
   "status": "watching"
  },
+ "blackbanquett/ai-grid-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 34
+  },
+  "status": "watching"
+ },
+ "blsssdsavip/ai-trading-desk": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 133
+  },
+  "status": "watching"
+ },
  "BludosG/Rustudio-Android": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -1058,6 +1172,13 @@
   },
   "status": "watching"
  },
+ "Bozkurt2002/hedge": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 189
+  },
+  "status": "watching"
+ },
  "brainfish-ai/motion": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -1081,6 +1202,13 @@
   },
   "status": "watching"
  },
+ "BrawEmbed123/bybit-signal-trading-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 165
+  },
+  "status": "dropped"
+ },
  "brenpoly/CardboardXR": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -1092,6 +1220,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 197
+  },
+  "status": "watching"
+ },
+ "brokersocket/brokersocket-node": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 92
   },
   "status": "watching"
  },
@@ -1188,6 +1323,34 @@
   },
   "status": "watching"
  },
+ "byigorduvanov/claude-adaptive-orchestration": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 20
+  },
+  "status": "watching"
+ },
+ "BYTEX-TRADE/bytex": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 989
+  },
+  "status": "watching"
+ },
+ "byttrade-org/bytx": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 182
+  },
+  "status": "watching"
+ },
+ "byttrade-org/free-crypto-trading-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 54
+  },
+  "status": "watching"
+ },
  "CabreraDTM/repdix-telegram-database-bot": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -1206,6 +1369,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 273
+  },
+  "status": "watching"
+ },
+ "caelangleason-spec/Grandmaster": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 48
   },
   "status": "watching"
  },
@@ -1236,6 +1406,13 @@
    "2026-12-22": 205
   },
   "status": "watching"
+ },
+ "Carm1ne6/quant-strategies": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 452
+  },
+  "status": "dropped"
  },
  "casoukmilert/stock-market-crash": {
   "first_seen": "2026-12-22",
@@ -1360,6 +1537,13 @@
    "2026-12-22": 227
   },
   "status": "watching"
+ },
+ "classinspectorseam/mt5-gold-scalper-ea": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 136
+  },
+  "status": "dropped"
  },
  "clipy-recorder/claude-code-screen-recorder": {
   "first_seen": "2026-12-19",
@@ -1593,6 +1777,13 @@
   },
   "status": "watching"
  },
+ "crtl-moneybags/pumpbot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 44
+  },
+  "status": "dropped"
+ },
  "CrushCraneModify/poker-tiltguard": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -1622,6 +1813,13 @@
    "2026-12-22": 592
   },
   "status": "watching"
+ },
+ "CycloneGrouse/Multicharts-Backtesting-Desktop-Install-Premium": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 22
+  },
+  "status": "dropped"
  },
  "d1g4odev/painel-crm-sites": {
   "first_seen": "2026-12-22",
@@ -1750,10 +1948,31 @@
   },
   "status": "watching"
  },
+ "deepentropy/opentrader": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 68
+  },
+  "status": "watching"
+ },
  "dellarb/registreasy": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 132
+  },
+  "status": "watching"
+ },
+ "DelphiMan68/QuantTech4D": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 19
+  },
+  "status": "watching"
+ },
+ "dennisyang1986/polymarket-proxy": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 171
   },
   "status": "watching"
  },
@@ -1814,6 +2033,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 51
+  },
+  "status": "watching"
+ },
+ "DipperPol/quant-formulas-trading": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 204
   },
   "status": "watching"
  },
@@ -1902,6 +2128,13 @@
   },
   "status": "watching"
  },
+ "DRiaton/china-multi-asset-quant": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 117
+  },
+  "status": "watching"
+ },
  "dropshelf/dropshelf": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -1954,6 +2187,20 @@
   },
   "status": "watching"
  },
+ "e-yang6/jen-street": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 84
+  },
+  "status": "briefed"
+ },
+ "ea-forexlab/open-source-forex-ea": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 89
+  },
+  "status": "watching"
+ },
  "Eas00000n/OpenFish": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -1965,6 +2212,20 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 192
+  },
+  "status": "watching"
+ },
+ "ECTRO1/purffle-copy-trading-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 161
+  },
+  "status": "dropped"
+ },
+ "EdoMarto/momentum-vs-index": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 53
   },
   "status": "watching"
  },
@@ -2054,6 +2315,20 @@
    "2026-12-19": 101,
    "2026-12-20": 101,
    "2026-12-22": 101
+  },
+  "status": "watching"
+ },
+ "Emran403/binance-trading-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 164
+  },
+  "status": "dropped"
+ },
+ "emshare/emshare": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 19
   },
   "status": "watching"
  },
@@ -2231,6 +2506,13 @@
   },
   "status": "watching"
  },
+ "fidetolabs/qanat": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 342
+  },
+  "status": "watching"
+ },
  "fiercenursekindle/wemod-premium": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -2328,6 +2610,13 @@
   },
   "status": "watching"
  },
+ "funnest-xyz/funnest-charts": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 137
+  },
+  "status": "watching"
+ },
  "fxfall/ZWRT": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -2388,6 +2677,13 @@
   },
   "status": "watching"
  },
+ "Get455by/crypto-trading-bots": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 155
+  },
+  "status": "dropped"
+ },
  "getcheap-dev/get-cheap-ai": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -2423,6 +2719,20 @@
   },
   "status": "watching"
  },
+ "GigLaboCom/gpui-kit-grid": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 99
+  },
+  "status": "watching"
+ },
+ "git-wallet/gitwallet": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 39
+  },
+  "status": "watching"
+ },
  "githubnext/pdd-kit": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -2430,6 +2740,13 @@
    "2026-12-22": 609
   },
   "status": "watching"
+ },
+ "gkshitij299-ship-it/polymarket-trading-arbitrage-bot-desalan": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 169
+  },
+  "status": "dropped"
  },
  "GleamCashierCutters/whatsapp-group-finder": {
   "first_seen": "2026-12-22",
@@ -2530,6 +2847,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 115
+  },
+  "status": "watching"
+ },
+ "GSX-Eis/alphakiln": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 34
   },
   "status": "watching"
  },
@@ -2652,6 +2976,13 @@
   },
   "status": "watching"
  },
+ "Hesvm/easytrader-mcp": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 15
+  },
+  "status": "watching"
+ },
  "hevnsnt/CVEngine": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -2665,6 +2996,20 @@
   "stars": {
    "2026-12-19": 615,
    "2026-12-20": 617
+  },
+  "status": "watching"
+ },
+ "heysanjeevv/market-lab": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 447
+  },
+  "status": "briefed"
+ },
+ "heysanjeevv/mws-charts": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 83
   },
   "status": "watching"
  },
@@ -2706,6 +3051,13 @@
   },
   "status": "watching"
  },
+ "Hithink-Tech-Org/ThsFund-Skill": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 72
+  },
+  "status": "watching"
+ },
  "hitxueliang/cancel-without-pain": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -2724,6 +3076,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 231
+  },
+  "status": "watching"
+ },
+ "HMphysics/Strategies-OMA-Quant": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 50
   },
   "status": "watching"
  },
@@ -2868,7 +3227,8 @@
  "HZXJason/Locus": {
   "first_seen": "2026-12-22",
   "stars": {
-   "2026-12-22": 72
+   "2026-12-22": 72,
+   "2026-12-23": 84
   },
   "status": "watching"
  },
@@ -2957,6 +3317,13 @@
   },
   "status": "watching"
  },
+ "is5t5ya/QuantRivals": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 67
+  },
+  "status": "watching"
+ },
  "IsentoxP/clearTV": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -3002,11 +3369,26 @@
   },
   "status": "watching"
  },
+ "jackson-cmd/risk-aware-trading-agents": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 572
+  },
+  "status": "briefed"
+ },
  "jackson-cmd/zeus-options-terminal": {
   "first_seen": "2026-12-19",
   "stars": {
    "2026-12-19": 727,
-   "2026-12-20": 736
+   "2026-12-20": 736,
+   "2026-12-23": 777
+  },
+  "status": "briefed"
+ },
+ "jackson-video-resources/claude-chart-analyst": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 31
   },
   "status": "watching"
  },
@@ -3022,6 +3404,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 93
+  },
+  "status": "watching"
+ },
+ "jangviktor-web/NiuCap": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 54
   },
   "status": "watching"
  },
@@ -3092,6 +3481,13 @@
   },
   "status": "watching"
  },
+ "jgt87/quant-terminal": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 29
+  },
+  "status": "watching"
+ },
  "jidouqie/goldcage": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -3116,6 +3512,13 @@
    "2026-12-22": 228
   },
   "status": "briefed"
+ },
+ "jm4teo26/Tradingview-Indicators": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 50
+  },
+  "status": "watching"
  },
  "jmanico/grim-prompter": {
   "first_seen": "2026-12-19",
@@ -3163,6 +3566,13 @@
    "2026-12-19": 555,
    "2026-12-20": 567,
    "2026-12-22": 605
+  },
+  "status": "watching"
+ },
+ "joranemla/hotd0g-files": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 628
   },
   "status": "watching"
  },
@@ -3297,10 +3707,24 @@
   },
   "status": "watching"
  },
+ "keenlocation/ai-dca-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 32
+  },
+  "status": "watching"
+ },
  "kendrekaran/glide": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 174
+  },
+  "status": "watching"
+ },
+ "kennnyz/sandchart": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 28
   },
   "status": "watching"
  },
@@ -3316,6 +3740,20 @@
   "stars": {
    "2026-12-19": 580,
    "2026-12-22": 581
+  },
+  "status": "watching"
+ },
+ "keptaduona/wickline": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 526
+  },
+  "status": "briefed"
+ },
+ "Kernel-Hunter/kandle": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 83
   },
   "status": "watching"
  },
@@ -3356,6 +3794,13 @@
    "2026-12-22": 390
   },
   "status": "watching"
+ },
+ "khalid5060/fin-maestro-web-app": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 110
+  },
+  "status": "dropped"
  },
  "khang99kl/dow-jones": {
   "first_seen": "2026-12-22",
@@ -3444,6 +3889,13 @@
   },
   "status": "watching"
  },
+ "KuroHere/NoLineLimit": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 33
+  },
+  "status": "watching"
+ },
  "l0K1ngg/how-to-train-your-gpt-zh": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -3497,6 +3949,13 @@
   },
   "status": "watching"
  },
+ "leftamber/grid-dca-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 51
+  },
+  "status": "watching"
+ },
  "lefttosolve2/open-math-agents": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -3532,6 +3991,13 @@
   },
   "status": "watching"
  },
+ "LieutenantSteeple/algo-trade-automation-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 71
+  },
+  "status": "watching"
+ },
  "LightningTruss/Uncensored-AI-Generation": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -3561,6 +4027,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 125
+  },
+  "status": "watching"
+ },
+ "Linus-Ma/CryptoPerpML": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 355
   },
   "status": "watching"
  },
@@ -3627,6 +4100,13 @@
    "2026-12-22": 47
   },
   "status": "watching"
+ },
+ "LOOSER113/gocryptotrader-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 110
+  },
+  "status": "dropped"
  },
  "LoserDenji/Bitchord-Desktop-Revived": {
   "first_seen": "2026-12-22",
@@ -3748,6 +4228,13 @@
   },
   "status": "watching"
  },
+ "marketcalls/tickpipe": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 22
+  },
+  "status": "watching"
+ },
  "Mars-CRM-Agent/OpenSkydive": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -3844,6 +4331,13 @@
    "2026-12-22": 61
   },
   "status": "watching"
+ },
+ "maxdeg0/awesome-astra-trading": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 240
+  },
+  "status": "dropped"
  },
  "MaxInGaussian/all-in-1-swarm": {
   "first_seen": "2026-12-22",
@@ -4095,9 +4589,10 @@
   "stars": {
    "2026-12-19": 596,
    "2026-12-20": 635,
-   "2026-12-22": 682
+   "2026-12-22": 682,
+   "2026-12-23": 742
   },
-  "status": "watching"
+  "status": "dropped"
  },
  "mocasus/relay-hub": {
   "first_seen": "2026-12-22",
@@ -4126,6 +4621,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 215
+  },
+  "status": "watching"
+ },
+ "moolish-com/td-sequential-pine-script": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 29
   },
   "status": "watching"
  },
@@ -4185,10 +4687,24 @@
   },
   "status": "watching"
  },
+ "mrakramamir/ethereum-anomaly-detection": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 163
+  },
+  "status": "dropped"
+ },
  "mrdarrengriffin/seedcraft": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 37
+  },
+  "status": "watching"
+ },
+ "MrDunum9/stock-ai-lab": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 33
   },
   "status": "watching"
  },
@@ -4294,6 +4810,13 @@
   },
   "status": "watching"
  },
+ "narirysu1971/tallyforge": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 119
+  },
+  "status": "watching"
+ },
  "narmi924/slipwing": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -4304,9 +4827,10 @@
  "Naton1/printer": {
   "first_seen": "2026-12-22",
   "stars": {
-   "2026-12-22": 79
+   "2026-12-22": 79,
+   "2026-12-23": 90
   },
-  "status": "watching"
+  "status": "briefed"
  },
  "nau4nayarota-oss/claude-guard": {
   "first_seen": "2026-12-22",
@@ -4334,7 +4858,8 @@
  "nazribenla/jastxmarket": {
   "first_seen": "2026-12-22",
   "stars": {
-   "2026-12-22": 220
+   "2026-12-22": 220,
+   "2026-12-23": 220
   },
   "status": "watching"
  },
@@ -4356,7 +4881,8 @@
  "nekt0/free-trading-apis": {
   "first_seen": "2026-12-22",
   "stars": {
-   "2026-12-22": 263
+   "2026-12-22": 263,
+   "2026-12-23": 286
   },
   "status": "watching"
  },
@@ -4406,6 +4932,13 @@
    "2026-12-22": 88
   },
   "status": "watching"
+ },
+ "NicolasClemente/tonpo-telegram-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 109
+  },
+  "status": "dropped"
  },
  "nikhils4/github-unwrapped": {
   "first_seen": "2026-12-22",
@@ -4573,6 +5106,13 @@
   },
   "status": "watching"
  },
+ "ObsidianPacker/crypto-grid-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 126
+  },
+  "status": "dropped"
+ },
  "ObsidianPacker/Stirling-PDF": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -4598,6 +5138,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 62
+  },
+  "status": "watching"
+ },
+ "oilcorporatebarn/aegis-skinfees": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 33
   },
   "status": "watching"
  },
@@ -4733,6 +5280,13 @@
   },
   "status": "watching"
  },
+ "OpenQML-org/OpenQML": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 132
+  },
+  "status": "watching"
+ },
  "opensetlabs/openset-llm": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -4754,6 +5308,13 @@
    "2026-12-19": 264,
    "2026-12-20": 270,
    "2026-12-22": 282
+  },
+  "status": "watching"
+ },
+ "openwickhq/OpenWick": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 20
   },
   "status": "watching"
  },
@@ -4800,6 +5361,13 @@
    "2026-12-22": 84
   },
   "status": "watching"
+ },
+ "Palomoysua0509/hyperliquid-trade-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 110
+  },
+  "status": "dropped"
  },
  "panxxpan/Tela-H3-Studio": {
   "first_seen": "2026-12-19",
@@ -4873,10 +5441,31 @@
   },
   "status": "watching"
  },
+ "pgmergulhao75-dot/openbb-calvona-market-research": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 41
+  },
+  "status": "watching"
+ },
+ "phadmahadev-ops/monetery-terminal": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 25
+  },
+  "status": "watching"
+ },
  "philippdubach/gocounter": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 29
+  },
+  "status": "watching"
+ },
+ "PhoenixYin13/quant-stack": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 26
   },
   "status": "watching"
  },
@@ -4885,6 +5474,13 @@
   "stars": {
    "2026-12-19": 875,
    "2026-12-20": 874
+  },
+  "status": "watching"
+ },
+ "Phosphenq/astra-bloomberg-terminal": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 19
   },
   "status": "watching"
  },
@@ -4957,10 +5553,24 @@
   },
   "status": "watching"
  },
+ "piyushverse001/quantconnect-lean-selvon-research": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 41
+  },
+  "status": "watching"
+ },
  "PlayLoader/PlayLoader": {
   "first_seen": "2026-12-19",
   "stars": {
    "2026-12-19": 349
+  },
+  "status": "watching"
+ },
+ "polishquant/pq-journal": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 28
   },
   "status": "watching"
  },
@@ -4977,6 +5587,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 141
+  },
+  "status": "watching"
+ },
+ "PolyscriptsOfficial/best-polymarket-analytics-dashboard": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 66
   },
   "status": "watching"
  },
@@ -5023,6 +5640,13 @@
   },
   "status": "watching"
  },
+ "privEgem/open-quant-trading-lab": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 21
+  },
+  "status": "watching"
+ },
  "priyankavergadia/fde-cookbook": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -5044,6 +5668,13 @@
   },
   "status": "watching"
  },
+ "pspomyl2020/Hyperliquid-Trade-Bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 68
+  },
+  "status": "watching"
+ },
  "QazSmartVision-AI/ALPR-SDK-Android-iOS": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -5055,6 +5686,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 292
+  },
+  "status": "watching"
+ },
+ "quant-scraper/Quant-Internships-New-Grad-2027": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 27
   },
   "status": "watching"
  },
@@ -5090,6 +5728,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 213
+  },
+  "status": "watching"
+ },
+ "Ramesh1Bafna/quant-trading-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 226
   },
   "status": "watching"
  },
@@ -5141,6 +5786,13 @@
   "first_seen": "2026-12-19",
   "stars": {
    "2026-12-19": 339
+  },
+  "status": "watching"
+ },
+ "reddygopalkrishna/trading-skills": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 17
   },
   "status": "watching"
  },
@@ -5203,6 +5855,13 @@
   },
   "status": "watching"
  },
+ "Revelio-Trading/hermes-vibecoding": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 26
+  },
+  "status": "watching"
+ },
  "reylosql/kyber": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -5224,6 +5883,20 @@
   },
   "status": "watching"
  },
+ "ricky12808/kronos-autotrader-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 110
+  },
+  "status": "dropped"
+ },
+ "ricky5932TW/market-terminal": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 166
+  },
+  "status": "watching"
+ },
  "righrasliastif1987/quadsmith": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -5239,6 +5912,13 @@
    "2026-12-22": 73
   },
   "status": "watching"
+ },
+ "RitOnchain/awesome-gpt-6.3-astra-trading": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 97
+  },
+  "status": "dropped"
  },
  "RitOnchain/opentick": {
   "first_seen": "2026-12-20",
@@ -5267,6 +5947,20 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 91
+  },
+  "status": "watching"
+ },
+ "roan-maverick/ai-trading-strategy-agents": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 83
+  },
+  "status": "watching"
+ },
+ "roan-maverick/Grok-Bot-Trader": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 231
   },
   "status": "watching"
  },
@@ -5311,6 +6005,13 @@
   },
   "status": "watching"
  },
+ "runqiwang777/QuantGlean": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 25
+  },
+  "status": "watching"
+ },
  "rustyardorg/rustyard": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -5319,6 +6020,13 @@
    "2026-12-22": 1042
   },
   "status": "briefed"
+ },
+ "ruuOnChain/HedgeFund-Skills": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 22
+  },
+  "status": "watching"
  },
  "ryslavy/matcher": {
   "first_seen": "2026-12-22",
@@ -5660,6 +6368,20 @@
   },
   "status": "watching"
  },
+ "simonlin1212/Vibe-Quant": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 66
+  },
+  "status": "watching"
+ },
+ "simonro/edge-trader-for-schwab": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 168
+  },
+  "status": "watching"
+ },
  "simpsoka/zigzag": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -5667,6 +6389,13 @@
    "2026-12-20": 1495
   },
   "status": "watching"
+ },
+ "siroapqsef-sudo/metatrader-5-bot": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 109
+  },
+  "status": "dropped"
  },
  "ski043/marshal-factory-v2": {
   "first_seen": "2026-12-22",
@@ -5950,6 +6679,13 @@
   },
   "status": "watching"
  },
+ "sumedhkumar/sumedhkumarQP": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 63
+  },
+  "status": "watching"
+ },
  "sunbird-tools/sunbird": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -5988,10 +6724,24 @@
   },
   "status": "watching"
  },
+ "Sven-LI-sankyuu/QRS": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 28
+  },
+  "status": "watching"
+ },
  "swarmcns/swarmcns": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 180
+  },
+  "status": "watching"
+ },
+ "swen-chan/trader-trainer": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 59
   },
   "status": "watching"
  },
@@ -6021,6 +6771,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 160
+  },
+  "status": "watching"
+ },
+ "TalyxTerminal/TalyxTerminal": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 395
   },
   "status": "watching"
  },
@@ -6126,6 +6883,13 @@
   },
   "status": "watching"
  },
+ "theonetrade/pynecore-strategies": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 113
+  },
+  "status": "watching"
+ },
  "therandomsecurityguy/aperture": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -6168,6 +6932,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 440
+  },
+  "status": "watching"
+ },
+ "thogard785/monad-execution-skills": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 47
   },
   "status": "watching"
  },
@@ -6293,12 +7064,26 @@
   },
   "status": "watching"
  },
+ "Touhid-HZ/xauusd-tick-data-2026": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 18
+  },
+  "status": "watching"
+ },
  "Tracktercharge/RustyFiles-X": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 226
   },
   "status": "watching"
+ },
+ "tradoor-terminal/tradoor": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 605
+  },
+  "status": "briefed"
  },
  "traumzip/Ounce2NX": {
   "first_seen": "2026-12-19",
@@ -6497,6 +7282,20 @@
   },
   "status": "watching"
  },
+ "Viomh42/a-w-strategies-indicator": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 163
+  },
+  "status": "dropped"
+ },
+ "Viprasol-Tech/tradingview-indicators": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 47
+  },
+  "status": "watching"
+ },
  "vittoriocompagno/antigravity-kit": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -6551,6 +7350,13 @@
   },
   "status": "briefed"
  },
+ "voyager67/JaneStreet-Agentic-Skills": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 54
+  },
+  "status": "watching"
+ },
  "VRonGitHub/RustCord": {
   "first_seen": "2026-12-19",
   "stars": {
@@ -6579,7 +7385,8 @@
   "stars": {
    "2026-12-19": 1145,
    "2026-12-20": 1145,
-   "2026-12-22": 1144
+   "2026-12-22": 1144,
+   "2026-12-23": 1143
   },
   "status": "watching"
  },
@@ -6705,6 +7512,13 @@
   },
   "status": "watching"
  },
+ "wzhmtldswz/CosmosAlpha": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 18
+  },
+  "status": "watching"
+ },
  "x86sim/x86sim": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -6812,6 +7626,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 70
+  },
+  "status": "watching"
+ },
+ "yanstd888/institutional-smc-scalper-mt5": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 102
   },
   "status": "watching"
  },
@@ -6933,6 +7754,13 @@
   },
   "status": "watching"
  },
+ "yyexee/ai-stock-screener": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 416
+  },
+  "status": "dropped"
+ },
  "yyexee/nasdaq": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -6943,7 +7771,8 @@
  "yyexee/stocks-agent": {
   "first_seen": "2026-12-22",
   "stars": {
-   "2026-12-22": 199
+   "2026-12-22": 199,
+   "2026-12-23": 200
   },
   "status": "dropped"
  },
@@ -6967,6 +7796,13 @@
    "2026-12-19": 653,
    "2026-12-20": 654,
    "2026-12-22": 659
+  },
+  "status": "watching"
+ },
+ "zandy700/Ultimater": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 524
   },
   "status": "watching"
  },
@@ -6999,10 +7835,24 @@
   },
   "status": "watching"
  },
+ "zeeekh35k/ai-trading-agent": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 295
+  },
+  "status": "dropped"
+ },
  "zeeekh35k/nvidia-stock": {
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 392
+  },
+  "status": "dropped"
+ },
+ "zeeekh35k/stock-signals": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 200
   },
   "status": "dropped"
  },
@@ -7041,6 +7891,13 @@
   },
   "status": "watching"
  },
+ "ziyangliu-666/FastMM": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 58
+  },
+  "status": "watching"
+ },
  "zjmdong/studypal": {
   "first_seen": "2026-12-22",
   "stars": {
@@ -7063,6 +7920,13 @@
    "2026-12-19": 1694,
    "2026-12-20": 1693,
    "2026-12-22": 1692
+  },
+  "status": "watching"
+ },
+ "zostaff/gromo": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 32
   },
   "status": "watching"
  },
@@ -7093,6 +7957,13 @@
   "first_seen": "2026-12-22",
   "stars": {
    "2026-12-22": 95
+  },
+  "status": "watching"
+ },
+ "zzxscodes/pitlane": {
+  "first_seen": "2026-12-23",
+  "stars": {
+   "2026-12-23": 18
   },
   "status": "watching"
  }

@@ -19,6 +19,7 @@ Part of [[00-trading-index]] · Strategies and styles
 ## Timeline
 
 ## Where it is now
+- 2026-12-23: student project Jen Street built an exchange and trading bot on an FPGA chip that reacts in 40 nanoseconds, the way big HFT firms do. See [[2026-12-23]].
 
 ## Words to know
 

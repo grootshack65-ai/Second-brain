@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23",
+    "agent": "github-gems",
+    "problem": "GitHub repo detail API (stargazer dates, commits, contributors) blocked for repos outside this session's scope",
+    "fix": "Used search API star totals, PR and issue counts, and raw README files; growth for new finds shown as average per day",
+    "fixed": true
+  },
+  {
     "date": "2026-12-22",
     "agent": "research-lead",
     "problem": "Firecrawl daily credits were already used up at the start of the run, and Crawl4AI's 2-at-a-time limit slowed 7 parallel agents",

@@ -19,6 +19,7 @@ Part of [[00-trading-index]] · Strategies and styles
 ## Timeline
 
 ## Where it is now
+- 2026-12-23: new free open-source tools are spreading, such as apilot (backtests with delisted stocks to avoid survivorship bias) and Printer (AI agents trading with risk limits in code). See [[2026-12-23]].
 
 ## Words to know
 
