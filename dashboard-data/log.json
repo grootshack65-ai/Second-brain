@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-26",
+    "area": "github",
+    "learned": "free Higgsfield-style video tools for Claude/GPT: Hugging Face MCP (5 free GPU minutes a day), code-drawn video skills, ComfyUI with MCP for strong GPUs",
+    "notes": 1
+  },
+  {
+    "date": "2026-12-23",
+    "area": "github",
+    "learned": "trading repos: apilot (free quant data incl. delisted stocks), Printer (AI trading agents with code-enforced risk limits), risk-aware-trading-agents (fair AI trading leaderboard)",
+    "notes": 1
+  },
+  {
     "date": "2026-12-22",
     "area": "world",
     "learned": "researched 10 pages: Luca Niculescu became Romania's PM (Oct 2026); Godwin Friday's NDP ended 24 years of ULP rule in Saint Vincent (Nov 2025); Rwanda set up a minerals ministry (Dec 2026)",

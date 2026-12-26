@@ -1,6 +1,6 @@
 ---
 type: log
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # Learning log
@@ -8,6 +8,7 @@ updated: 2026-12-22
 Every session where we learn or search something gets an entry here. Newest first. Format: `- YYYY-MM-DD | area | what was learned | notes changed`
 
 ## Entries
+- 2026-12-26 | github | free Higgsfield-style video tools for Claude/GPT: Hugging Face MCP (5 free GPU minutes a day), code-drawn video skills, ComfyUI with MCP for strong GPUs | [[2026-12-26-free-higgsfield-alternatives]]
 - 2026-12-23 | github | trading repos: apilot (free quant data incl. delisted stocks), Printer (AI trading agents with code-enforced risk limits), risk-aware-trading-agents (fair AI trading leaderboard) | [[2026-12-23]]
 - 2026-12-22 | world | researched 10 pages: Luca Niculescu became Romania's PM (Oct 2026); Godwin Friday's NDP ended 24 years of ULP rule in Saint Vincent (Nov 2025); Rwanda set up a minerals ministry (Dec 2026) | [[qatar]], [[romania]], [[russia]], [[rwanda]], [[saint-kitts-and-nevis]], [[saint-lucia]], [[saint-vincent-and-the-grenadines]], [[samoa]], [[san-marino]], [[sao-tome-and-principe]]
 - 2026-12-22 | world-topics | researched 10 pages: Waymo passed 500,000 paid rides a week (Apr 2026); no passenger hyperloop runs anywhere; 8 US states ban lab-grown meat | [[artificial-general-intelligence]], [[ai-agents]], [[robotaxis]], [[humanoid-robots]], [[gene-editing-future]], [[lab-grown-meat]], [[vertical-farming]], [[smart-cities]], [[hyperloop]], [[flying-cars]]
